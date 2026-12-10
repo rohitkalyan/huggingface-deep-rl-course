@@ -1,0 +1,61 @@
+PREPARING unit-1 mihirdeo16/ppo-lunarLander-v1 bytes 469757
+
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]
+Fetching 11 files:  36%|###6      | 4/11 [00:00<00:01,  4.10it/s]
+Fetching 11 files:  73%|#######2  | 8/11 [00:01<00:00,  5.11it/s]
+Fetching 11 files: 100%|##########| 11/11 [00:01<00:00,  6.16it/s]
+PREPARING unit-2 bestdive/q-learning-Taxi-v3 bytes 35695
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files:  80%|########  | 4/5 [00:01<00:00,  2.47it/s]
+Fetching 5 files: 100%|##########| 5/5 [00:02<00:00,  1.98it/s]
+PREPARING unit-3 bestdive/dqn-SpaceInvadersNoFrameskip-v4 bytes 27267482
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  67%|######6   | 4/6 [00:01<00:00,  2.46it/s]
+Fetching 6 files: 100%|##########| 6/6 [00:02<00:00,  2.05it/s]
+PREPARING unit-4-cartpole Vladprime/reinforce-CartPole-v1 bytes 52182
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files:  50%|#####     | 4/8 [00:01<00:01,  2.52it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:02<00:00,  3.40it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:02<00:00,  3.40it/s]
+PREPARING unit-4-pixelcopter poplolioi11/deep-rl-unit4-pixelcopter-20261105 bytes 89696
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files:  57%|#####7    | 4/7 [00:01<00:01,  2.58it/s]
+Fetching 7 files: 100%|##########| 7/7 [00:02<00:00,  2.58it/s]
+PREPARING unit-5-snowball poplolioi11/deep-rl-unit5-snowball-20261105 bytes 714830
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  44%|####4     | 4/9 [00:01<00:02,  2.39it/s]
+Fetching 9 files:  89%|########8 | 8/9 [00:02<00:00,  3.79it/s]
+Fetching 9 files: 100%|##########| 9/9 [00:02<00:00,  3.49it/s]
+PREPARING unit-5-pyramids poplolioi11/deep-rl-unit5-pyramids-20261105 bytes 1482367
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  44%|####4     | 4/9 [00:01<00:01,  2.58it/s]
+Fetching 9 files:  89%|########8 | 8/9 [00:01<00:00,  4.34it/s]
+Fetching 9 files: 100%|##########| 9/9 [00:02<00:00,  4.46it/s]
+PREPARING unit-6 poplolioi11/deep-rl-unit6-panda-20261105 bytes 264474
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files:  50%|#####     | 4/8 [00:01<00:01,  3.79it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:01<00:00,  4.82it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:01<00:00,  4.82it/s]
+PREPARING unit-7 Vladprime/poca-SoccerTwos bytes 3302740
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files:  50%|#####     | 4/8 [00:01<00:01,  3.55it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:01<00:00,  4.59it/s]
+Fetching 8 files: 100%|##########| 8/8 [00:01<00:00,  4.59it/s]
+PREPARING unit-8-part1 poplolioi11/deep-rl-unit8-cleanrl-20261105 bytes 63162
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  67%|######6   | 4/6 [00:00<00:00,  4.09it/s]
+Fetching 6 files: 100%|##########| 6/6 [00:01<00:00,  4.76it/s]
+PREPARING unit-8-part2 bestdive/APPO-doom_health_gathering_supreme bytes 35161488
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]
+Fetching 7 files:  57%|#####7    | 4/7 [00:01<00:00,  3.48it/s]
+Fetching 7 files: 100%|##########| 7/7 [00:02<00:00,  2.96it/s]

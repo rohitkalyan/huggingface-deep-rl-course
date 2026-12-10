@@ -1,0 +1,130 @@
+[
+  "\n    Congratulations, you successfully completed the Hugging Face Deep Reinforcement Learning Course \ud83c\udf89! \n \n    Since you pass 100% of the hands-on you get a Certificate of Excellence \ud83c\udf93. \n\n    You can download your certificate below \u2b07\ufe0f \n\n    Don't hesitate to share your certificate image below on Twitter and Linkedin (you can tag me @ThomasSimonini and @huggingface) \ud83e\udd17\n    ",
+  {
+    "path": "/tmp/gradio/cd1907b9f84e685e9b34adacfa6ff5997639368edde30b3f42847de33f085eb7/certificate.pdf",
+    "url": "https://huggingface-projects-deep-rl-course-certification.hf.space/gradio_api/file=/tmp/gradio/cd1907b9f84e685e9b34adacfa6ff5997639368edde30b3f42847de33f085eb7/certificate.pdf",
+    "size": 197382,
+    "orig_name": "certificate.pdf",
+    "mime_type": null,
+    "is_stream": false,
+    "meta": {
+      "_type": "gradio.FileData"
+    }
+  },
+  {
+    "path": "/tmp/gradio/daa166f0101b3d3efd472f6568d044abe212c3d3b6d35f006af234c0cdb2dfe3/image.webp",
+    "url": "https://huggingface-projects-deep-rl-course-certification.hf.space/gradio_api/file=/tmp/gradio/daa166f0101b3d3efd472f6568d044abe212c3d3b6d35f006af234c0cdb2dfe3/image.webp",
+    "size": null,
+    "orig_name": "image.webp",
+    "mime_type": null,
+    "is_stream": false,
+    "meta": {
+      "_type": "gradio.FileData"
+    }
+  },
+  {
+    "headers": [
+      "passed",
+      "unit",
+      "env",
+      "min_result",
+      "best_result",
+      "best_model_id"
+    ],
+    "data": [
+      [
+        "\u2705",
+        "Unit 1",
+        "LunarLander-v2",
+        200.0,
+        257.29605444000003,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/ppo-LunarLander-v2\">ppo-LunarLander-v2</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 2",
+        "Taxi-v3",
+        4.0,
+        5.33604751,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/q-learning-Taxi-v3\">q-learning-Taxi-v3</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 3",
+        "SpaceInvadersNoFrameskip-v4",
+        200.0,
+        292.12,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4\">dqn-SpaceInvadersNoFrameskip-v4</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 4",
+        "CartPole-v1",
+        350.0,
+        490.77806556,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/reinforce-CartPole-v1\">reinforce-CartPole-v1</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 4",
+        "Pixelcopter-PLE-v0",
+        5.0,
+        10.027895337732389,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/reinforce-Pixelcopter-PLE-v0\">reinforce-Pixelcopter-PLE-v0</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 5",
+        "ML-Agents-SnowballTarget",
+        -100.0,
+        22.882443768899996,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/ppo-SnowballTarget\">ppo-SnowballTarget</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 5",
+        "ML-Agents-Pyramids",
+        -100.0,
+        1.6649082523,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/ppo-Pyramids\">ppo-Pyramids</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 6",
+        "PandaReachDense",
+        -3.5,
+        -0.31876124,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/a2c-PandaReachDense-v3\">a2c-PandaReachDense-v3</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 7",
+        "ML-Agents-SoccerTwos",
+        -100.0,
+        -0.6897,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/poca-SoccerTwos\">poca-SoccerTwos</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 8 PI",
+        "LunarLander-v2",
+        -500.0,
+        164.40326683,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/ppo-custom-LunarLander-v2\">ppo-custom-LunarLander-v2</a>"
+      ],
+      [
+        "\u2705",
+        "Unit 8 PII",
+        "doom_health_gathering_supreme",
+        5.0,
+        6.209450498579185,
+        "<a target=\"_blank\" href=\"https://huggingface.co/rohitkalyan619/APPO-doom_health_gathering_supreme\">APPO-doom_health_gathering_supreme</a>"
+      ]
+    ],
+    "metadata": null
+  },
+  {
+    "visible": true,
+    "__type__": "update"
+  }
+]

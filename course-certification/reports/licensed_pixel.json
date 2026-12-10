@@ -1,0 +1,339 @@
+[
+  {
+    "_id": "6aa21a8fa002399b343af45c",
+    "id": "bestdive/reinforce-Pixelcopter-PLE-v0",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "reinforce",
+        "Pixelcopter-PLE-v0",
+        "deep-rl-course",
+        "custom-implementation"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "type": "Pixelcopter-PLE-v0",
+                "name": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "35.40 +/- 26.20",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T02:50:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1d364f3f772202d9f1ced853b41a81dbf2da6aa1",
+    "downloads": 0,
+    "tags": [
+      "reinforcement-learning",
+      "reinforce",
+      "Pixelcopter-PLE-v0",
+      "deep-rl-course",
+      "custom-implementation",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-09-10T02:48:47.000Z",
+    "modelId": "bestdive/reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "best-validation-metadata.json"
+      },
+      {
+        "rfilename": "course-evaluation.json"
+      },
+      {
+        "rfilename": "evaluate_model.py"
+      },
+      {
+        "rfilename": "evaluate_pixel_survival.py"
+      },
+      {
+        "rfilename": "independent-evaluation.json"
+      },
+      {
+        "rfilename": "pixel-survival-training.log"
+      },
+      {
+        "rfilename": "pixel-v6-training.log"
+      },
+      {
+        "rfilename": "policy.pt"
+      },
+      {
+        "rfilename": "selection-protocol.json"
+      },
+      {
+        "rfilename": "train_pixel_survival.py"
+      },
+      {
+        "rfilename": "train_pixelcopter_v6.py"
+      },
+      {
+        "rfilename": "warm-start-evaluation.json"
+      }
+    ]
+  },
+  {
+    "_id": "6aebd05768dc3d2248275cce",
+    "id": "poplolioi11/deep-rl-unit4-pixelcopter-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "reinforce",
+      "tags": [
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "deep-rl-course",
+        "reinforce",
+        "Pixelcopter-PLE-v0"
+      ],
+      "model-index": [
+        {
+          "name": "REINFORCE Pixelcopter-PLE-v0 by Chen-Yu Chu",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "61.89 +/- 51.86210466226761",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T00:39:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d0a4620ddaa520b71e31b36068cc98e2f1cf2edd",
+    "downloads": 0,
+    "tags": [
+      "reinforce",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "deep-rl-course",
+      "Pixelcopter-PLE-v0",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "reinforce",
+    "createdAt": "2026-11-05T00:39:51.000Z",
+    "modelId": "poplolioi11/deep-rl-unit4-pixelcopter-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "architecture.json"
+      },
+      {
+        "rfilename": "evaluation.csv"
+      },
+      {
+        "rfilename": "policy_state_dict.pt"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "trained.mp4"
+      }
+    ]
+  },
+  {
+    "_id": "6b14473260e2f62b33dc6c08",
+    "id": "Amirsammm/reinforce-Pixelcopter-PLE-v0",
+    "author": "Amirsammm",
+    "cardData": {
+      "language": [
+        "en"
+      ],
+      "license": "mit",
+      "library_name": "pytorch",
+      "tags": [
+        "reinforcement-learning",
+        "reinforce",
+        "Pixelcopter-PLE-v0",
+        "deep-reinforcement-learning"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-05T17:17:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "50dda1b15168187a0ca10c85479593939b8c4fcc",
+    "downloads": 0,
+    "tags": [
+      "pytorch",
+      "reinforcement-learning",
+      "reinforce",
+      "Pixelcopter-PLE-v0",
+      "deep-reinforcement-learning",
+      "en",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "pytorch",
+    "createdAt": "2026-12-05T17:17:38.000Z",
+    "modelId": "Amirsammm/reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "pixelcopter_best.pt"
+      },
+      {
+        "rfilename": "train_pixelcopter.py"
+      }
+    ]
+  },
+  {
+    "_id": "6ae73d38b5429cc255b090f5",
+    "id": "Vladprime/reinforce-Pixelcopter-PLE-v0",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforce",
+        "reinforcement-learning",
+        "Pixelcopter-PLE-v0",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "71.8460 +/- 65.4892",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:23:46.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "de5e54b9ef06e0f00f481d6f39c53592abe8fdee",
+    "downloads": 0,
+    "tags": [
+      "reinforce",
+      "reinforcement-learning",
+      "Pixelcopter-PLE-v0",
+      "custom-implementation",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-11-01T13:23:04.000Z",
+    "modelId": "Vladprime/reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "requirements.txt"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "temperature-validation.json"
+      },
+      {
+        "rfilename": "train.py"
+      },
+      {
+        "rfilename": "validation-history.json"
+      }
+    ]
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "_id": "6aa20d6895579aabd88ff9fd",
+    "id": "bestdive/APPO-doom_health_gathering_supreme",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "sample-factory",
+      "tags": [
+        "sample-factory",
+        "reinforcement-learning",
+        "doom_health_gathering_supreme"
+      ],
+      "model-index": [
+        {
+          "name": "APPO-doom_health_gathering_supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.787799999999942 +/- 5.578349501420757",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:55:10.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "448c9e86b71a0f89ecf136bd961d80a33f0eb438",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "reinforcement-learning",
+      "doom_health_gathering_supreme",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-09-10T01:52:40.000Z",
+    "modelId": "bestdive/APPO-doom_health_gathering_supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "checkpoint_p0/checkpoint_000000978_4005888.pth"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "doom-evaluation.log"
+      },
+      {
+        "rfilename": "doom-training.log"
+      },
+      {
+        "rfilename": "evaluate_doom.py"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "train_doom.py"
+      }
+    ]
+  },
+  {
+    "_id": "6ab19c140c0b293bdccd8c2e",
+    "id": "BardakAI/BARDAKAI",
+    "author": "BardakAI",
+    "cardData": {
+      "license": "mit",
+      "language": [
+        "tr"
+      ],
+      "base_model": [
+        "BardakAI/BARDAKAI"
+      ],
+      "new_version": "BardakAI/BARDAKAI",
+      "pipeline_tag": "question-answering",
+      "library_name": "sample-factory"
+    },
+    "gated": false,
+    "lastModified": "2026-09-24T16:19:45.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "69968de2e0077776120df5ce4d14842a3c0ebc08",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "question-answering",
+      "tr",
+      "arxiv:1910.09700",
+      "base_model:BardakAI/BARDAKAI",
+      "base_model:finetune:BardakAI/BARDAKAI",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "question-answering",
+    "library_name": "sample-factory",
+    "createdAt": "2026-09-21T21:05:24.000Z",
+    "modelId": "BardakAI/BARDAKAI",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ade567f01af57dc2286dab7",
+    "id": "Nirbaplayz/Dabby",
+    "author": "Nirbaplayz",
+    "cardData": {
+      "license": "mit",
+      "datasets": [
+        "OriginFlow-AI/origindata-preview-sample"
+      ],
+      "language": [
+        "en"
+      ],
+      "metrics": [
+        "precision"
+      ],
+      "base_model": [
+        "Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "new_version": "Qwen/Qwen3.8-27B",
+      "pipeline_tag": "question-answering",
+      "library_name": "sample-factory",
+      "tags": [
+        "Friendly",
+        "every-day"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-10-25T21:38:20.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0d975c3705ba8924596dab92bab4f7cde2874fff",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "Friendly",
+      "every-day",
+      "question-answering",
+      "en",
+      "dataset:OriginFlow-AI/origindata-preview-sample",
+      "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+      "base_model:finetune:Qwen/Qwen2.5-0.5B-Instruct",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "question-answering",
+    "library_name": "sample-factory",
+    "createdAt": "2026-10-25T19:20:31.000Z",
+    "modelId": "Nirbaplayz/Dabby",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6aebdd86994e3b036c63bb5c",
+    "id": "poplolioi11/deep-rl-unit8-doom-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "sample-factory",
+      "tags": [
+        "reinforcement-learning",
+        "sample-factory",
+        "doom_health_gathering_supreme"
+      ],
+      "model-index": [
+        {
+          "name": "Sample Factory RNN Doom Health Gathering Supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "type": "doom_health_gathering_supreme",
+                "name": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.40050000 +/- 5.75725323",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T01:36:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "00df6f83ca432958b3e09b665e66f6ce84669eaa",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "reinforcement-learning",
+      "doom_health_gathering_supreme",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-11-05T01:36:06.000Z",
+    "modelId": "poplolioi11/deep-rl-unit8-doom-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "checkpoint_p0/checkpoint_000001026_4202496.pth"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "replay-evidence.json"
+      },
+      {
+        "rfilename": "replay-last-live-frame.png"
+      },
+      {
+        "rfilename": "replay.mp4"
+      }
+    ]
+  },
+  {
+    "_id": "664ce1409a53e8870a9ca530",
+    "id": "skkskskks/Sasuke_uchiha",
+    "author": "skkskskks",
+    "cardData": {
+      "license": "apache-2.0",
+      "datasets": [
+        "HuggingFaceFW/fineweb"
+      ],
+      "language": [
+        "pt"
+      ],
+      "metrics": [
+        "character"
+      ],
+      "library_name": "sample-factory"
+    },
+    "gated": false,
+    "lastModified": "2024-05-21T18:12:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "7e7e30972979b2479cea9c2e7b8bd4215c4c6ff4",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "pt",
+      "dataset:HuggingFaceFW/fineweb",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "library_name": "sample-factory",
+    "createdAt": "2024-05-21T18:00:32.000Z",
+    "modelId": "skkskskks/Sasuke_uchiha",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6a3a46682570847d11096a3c",
+    "id": "Praveensb/Subbu_rice_corner",
+    "author": "Praveensb",
+    "cardData": {
+      "license": "apache-2.0",
+      "datasets": [
+        "Jackrong/Claude-opus-4.7-TraceInversion-5000x"
+      ],
+      "language": [
+        "en"
+      ],
+      "metrics": [
+        "JP-SystemsX/nDCG"
+      ],
+      "base_model": [
+        "deepseek-ai/DeepSeek-V4-Pro"
+      ],
+      "library_name": "sample-factory"
+    },
+    "gated": false,
+    "lastModified": "2026-06-23T08:43:41.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a62bdfb0333b17929ea89271c62b6a9a1e5e93b6",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "en",
+      "dataset:Jackrong/Claude-opus-4.7-TraceInversion-5000x",
+      "base_model:deepseek-ai/DeepSeek-V4-Pro",
+      "base_model:finetune:deepseek-ai/DeepSeek-V4-Pro",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "library_name": "sample-factory",
+    "createdAt": "2026-06-23T08:40:08.000Z",
+    "modelId": "Praveensb/Subbu_rice_corner",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ab3b00ae88f649a838cd360",
+    "id": "Santhoshwar2204/q3ewrtyh",
+    "author": "Santhoshwar2204",
+    "cardData": {
+      "license": "apache-2.0",
+      "datasets": [
+        "gaia-benchmark/GAIA"
+      ],
+      "language": [
+        "en",
+        "ta"
+      ],
+      "metrics": [
+        "f1"
+      ],
+      "base_model": [
+        "google-bert/bert-base-uncased"
+      ],
+      "pipeline_tag": "table-question-answering",
+      "library_name": "sample-factory",
+      "model_summary": "A BERT-based model fine-tuned for table question answering, evaluated on the GAIA benchmark.",
+      "ethicalConsiderations": "Evaluated for demographic bias across benchmark cohorts; no significant disparity found.",
+      "intendedUse": "Answering natural-language questions over tabular data in enterprise workflows",
+      "metric": "F1: 0.85 on GAIA benchmark",
+      "technicalLimitations": "May struggle with multi-hop reasoning across very large or sparsely populated tables",
+      "safetyRiskAssessment": "Low risk - no autonomous decision-making, output is advisory only and reviewed by a human",
+      "energyConsumption": "Estimated 12 kWh for the full training run",
+      "energyQuantity": "12",
+      "energyUnit": "kWh"
+    },
+    "gated": false,
+    "lastModified": "2026-09-28T05:11:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "545065c8b16da9a62bea74cb6028fbc9de1e5cf3",
+    "downloads": 0,
+    "tags": [
+      "sample-factory",
+      "table-question-answering",
+      "en",
+      "ta",
+      "dataset:gaia-benchmark/GAIA",
+      "base_model:google-bert/bert-base-uncased",
+      "base_model:finetune:google-bert/bert-base-uncased",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "table-question-answering",
+    "library_name": "sample-factory",
+    "createdAt": "2026-09-23T10:55:06.000Z",
+    "modelId": "Santhoshwar2204/q3ewrtyh",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "_id": "6aa20d6895579aabd88ff9fd",
+  "id": "bestdive/APPO-doom_health_gathering_supreme",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "sample-factory",
+  "tags": [
+    "sample-factory",
+    "reinforcement-learning",
+    "doom_health_gathering_supreme",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "bestdive/APPO-doom_health_gathering_supreme",
+  "author": "bestdive",
+  "sha": "448c9e86b71a0f89ecf136bd961d80a33f0eb438",
+  "lastModified": "2026-09-10T01:55:10.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "APPO-doom_health_gathering_supreme",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "doom_health_gathering_supreme",
+            "type": "doom_health_gathering_supreme"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "11.787799999999942 +/- 5.578349501420757",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "library_name": "sample-factory",
+    "tags": [
+      "sample-factory",
+      "reinforcement-learning",
+      "doom_health_gathering_supreme"
+    ],
+    "model-index": [
+      {
+        "name": "APPO-doom_health_gathering_supreme",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "doom_health_gathering_supreme",
+              "type": "doom_health_gathering_supreme"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "11.787799999999942 +/- 5.578349501420757",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "checkpoint_p0/checkpoint_000000978_4005888.pth"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "doom-evaluation.log"
+    },
+    {
+      "rfilename": "doom-training.log"
+    },
+    {
+      "rfilename": "evaluate_doom.py"
+    },
+    {
+      "rfilename": "evaluation.json"
+    },
+    {
+      "rfilename": "train_doom.py"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-09-10T01:52:40.000Z",
+  "usedStorage": 34929541
+}

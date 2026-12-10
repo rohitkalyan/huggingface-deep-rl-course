@@ -1,0 +1,234 @@
+[
+  {
+    "_id": "6b1add7030871e6ab636b7f8",
+    "id": "rohitkalyan619/ppo-LunarLander-v3",
+    "author": "rohitkalyan619",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v3",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v3",
+                "type": "LunarLander-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "264.94 +/- 18.66",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-10T17:19:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8d7a61d9d97cbfcf82beb7a86136428704d18acf",
+    "downloads": 0,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v3",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-12-10T17:12:16.000Z",
+    "modelId": "rohitkalyan619/ppo-LunarLander-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b1ae88de1733eac1ad847e5",
+    "id": "rohitkalyan619/ppo-Huggy",
+    "author": "rohitkalyan619",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Huggy",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Huggy"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-10T19:32:20.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8d93674f037dbe90b071b67d263eea084f46c381",
+    "downloads": 0,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Huggy",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Huggy",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-12-10T17:59:41.000Z",
+    "modelId": "rohitkalyan619/ppo-Huggy",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Huggy.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1199952.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1199952.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1399903.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1399903.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1599952.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1599952.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1799911.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1799911.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-199734.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-199734.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1999984.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-1999984.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-2000126.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-2000126.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-399951.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-399951.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-599985.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-599985.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-799936.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-799936.pt"
+      },
+      {
+        "rfilename": "Huggy/Huggy-999992.onnx"
+      },
+      {
+        "rfilename": "Huggy/Huggy-999992.pt"
+      },
+      {
+        "rfilename": "Huggy/checkpoint.pt"
+      },
+      {
+        "rfilename": "Huggy/events.out.tfevents.1796927649.c953a8af31a1.17759.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/Player-1.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  }
+]

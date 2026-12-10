@@ -1,0 +1,260 @@
+[
+  {
+    "_id": "6aa2044a715ef118e74dc345",
+    "id": "bestdive/sac-PandaReachDense-v3",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "stable-baselines3",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "PandaReachDense-v3"
+      ],
+      "model-index": [
+        {
+          "name": "sac-PandaReachDense-v3",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "PandaReachDense-v3",
+                "type": "PandaReachDense-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "-0.2263398146163672 +/- 0.1048106702883708",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:14:58.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "288eebec888bdb00fff198e540383c9b82fc0b54",
+    "downloads": 5,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "PandaReachDense-v3",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-09-10T01:13:46.000Z",
+    "modelId": "bestdive/sac-PandaReachDense-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "model.zip"
+      },
+      {
+        "rfilename": "train_panda.py"
+      }
+    ]
+  },
+  {
+    "_id": "6aebca21036f7e461666296c",
+    "id": "poplolioi11/deep-rl-unit6-panda-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "PandaReachDense-v3",
+        "A2C"
+      ],
+      "model-index": [
+        {
+          "name": "A2C PandaReachDense-v3",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "type": "PandaReachDense-v3",
+                "name": "PandaReachDense-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-0.18448486 +/- 0.13427638",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T00:13:24.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a868ea876b7a70f1786d717516724c04ceca6d2d",
+    "downloads": 17,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "PandaReachDense-v3",
+      "A2C",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-05T00:13:21.000Z",
+    "modelId": "poplolioi11/deep-rl-unit6-panda-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "a2c-PandaReachDense-v3.zip"
+      },
+      {
+        "rfilename": "acceptance.json"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "holdout-episodes.csv"
+      },
+      {
+        "rfilename": "learning_curve.png"
+      },
+      {
+        "rfilename": "replay-evidence.json"
+      },
+      {
+        "rfilename": "replay.gif"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "vec_normalize.pkl"
+      }
+    ]
+  },
+  {
+    "_id": "6ae739147b5be2d99113c461",
+    "id": "Vladprime/td3-PandaReachDense-v3",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "PandaReachDense-v3",
+        "td3",
+        "her",
+        "panda-gym"
+      ],
+      "model-index": [
+        {
+          "name": "td3-PandaReachDense-v3",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "PandaReachDense-v3",
+                "type": "PandaReachDense-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "-0.2152 +/- 0.1161",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:06:11.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bb6c33a080b9f1091e5d63161243e475326a22aa",
+    "downloads": 1,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "PandaReachDense-v3",
+      "td3",
+      "her",
+      "panda-gym",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-01T13:05:24.000Z",
+    "modelId": "Vladprime/td3-PandaReachDense-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "requirements.txt"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "td3-PandaReachDense-v3.zip"
+      },
+      {
+        "rfilename": "train.py"
+      },
+      {
+        "rfilename": "validation-history.json"
+      }
+    ]
+  }
+]

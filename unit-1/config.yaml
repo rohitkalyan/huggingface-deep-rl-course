@@ -1,0 +1,31 @@
+environment: LunarLander-v2
+algorithm: PPO
+policy: MlpPolicy
+repo_id: rohitkalyan619/ppo-LunarLander-v2
+training:
+  total_timesteps: 1000000
+  max_timesteps: 5000000
+  extension_timesteps: 500000
+  seed: 42
+  device: cpu
+  n_envs: 4
+  vec_env: dummy
+  threads: 1
+  n_steps: 1024
+  batch_size: 64
+  n_epochs: 4
+  gamma: 0.999
+  gae_lambda: 0.98
+  ent_coef: 0.01
+  learning_rate: 0.0003
+  clip_range: 0.2
+  checkpoint_freq: 100000
+evaluation:
+  episodes: 100
+  validation_episodes: 20
+  validation_seed: 10000
+  final_seed: 20000
+  deterministic: true
+  target_score: 220
+  minimum_score: 200
+  frequency: 100000

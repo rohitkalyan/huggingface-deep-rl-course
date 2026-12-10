@@ -1,0 +1,2355 @@
+[
+  {
+    "_id": "6414d9b21a789360a97f1102",
+    "id": "Ellipsoul/ppo-LunarLander-v2",
+    "author": "Ellipsoul",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "276.53 +/- 15.58",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit",
+      "language": [
+        "en"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-17T21:23:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "c93cbc202a3c8b616c29d48dc4d332a2df60e762",
+    "downloads": 8,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2023-03-17T21:20:50.000Z",
+    "modelId": "Ellipsoul/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6538ce69ee5888edef635d87",
+    "id": "HuggingWorm/a2c-LunarLander-v2",
+    "author": "HuggingWorm",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "A2C",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "181.08 +/- 95.35",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              }
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": "manual",
+    "lastModified": "2024-04-15T01:13:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3b9055cacf3eae3ad3b30a749b2bbbf8e54c22ed",
+    "downloads": 0,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2023-10-25T08:14:33.000Z",
+    "modelId": "HuggingWorm/a2c-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "a2c-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "args.yml"
+      },
+      {
+        "rfilename": "config.yml"
+      },
+      {
+        "rfilename": "env_kwargs.yml"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train_eval_metrics.zip"
+      }
+    ]
+  },
+  {
+    "_id": "6565917df24d3bb7bfaa4f31",
+    "id": "Englios/ppo-LunarLander-V2-180",
+    "author": "Englios",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "258.72 +/- 23.34",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2023-11-28T10:46:59.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a51fc0a4b4deb52740d989169a94d6d14404afbc",
+    "downloads": 3,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2023-11-28T07:06:37.000Z",
+    "modelId": "Englios/ppo-LunarLander-V2-180",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2-EV3/system_info.txt"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "659910d9654fe4eb0a8d2cf2",
+    "id": "quant-sheep/ppo-LunarLander-v2",
+    "author": "quant-sheep",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "240.43 +/- 20.04",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2024-01-06T08:44:53.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3833072f3699e2f104417ffb8d71fabc08f7b683",
+    "downloads": 1,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2024-01-06T08:35:37.000Z",
+    "modelId": "quant-sheep/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "zhiwei_ppo.zip"
+      },
+      {
+        "rfilename": "zhiwei_ppo/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "zhiwei_ppo/data"
+      },
+      {
+        "rfilename": "zhiwei_ppo/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "zhiwei_ppo/policy.pth"
+      },
+      {
+        "rfilename": "zhiwei_ppo/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "zhiwei_ppo/system_info.txt"
+      }
+    ]
+  },
+  {
+    "_id": "65e8b18f624b8e44f56b2c16",
+    "id": "jostyposty/drl-course-unit-01-lunar-lander-v2",
+    "author": "jostyposty",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-LunarLander-v2_010_000_000_hf_defaults",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "311.61 +/- 6.23",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2024-03-26T11:50:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "21c37793c7d82614d59838a18108381fa80a8e8f",
+    "downloads": 4,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2024-03-06T18:10:23.000Z",
+    "modelId": "jostyposty/drl-course-unit-01-lunar-lander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": ".gitignore"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config-ppo-LunarLander-v2_001_000_000_hf_defaults.json"
+      },
+      {
+        "rfilename": "config-ppo-LunarLander-v2_010_000_000_sb3_defaults.json"
+      },
+      {
+        "rfilename": "config-ppo-LunarLander-v2_123_456_789_hf_defaults.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "evaluate.py"
+      },
+      {
+        "rfilename": "evaluation_results.csv"
+      },
+      {
+        "rfilename": "hf_helpers/__init__.py"
+      },
+      {
+        "rfilename": "hf_helpers/gym_video.py"
+      },
+      {
+        "rfilename": "hf_helpers/hf_sb3.py"
+      },
+      {
+        "rfilename": "hf_helpers/readme.md"
+      },
+      {
+        "rfilename": "hf_helpers/sb3_eval.py"
+      },
+      {
+        "rfilename": "load.py"
+      },
+      {
+        "rfilename": "main.py"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_001_000_000_hf_defaults.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_010_000_000_hf_defaults.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_010_000_000_sb3_defaults.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_123_456_789_hf_defaults.zip"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "65f72b373ae69e74d50b40dc",
+    "id": "Mattizza/PPO-LunarLander-v2_v0__DeepRLCourse",
+    "author": "Mattizza",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3",
+        "gymnasium"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "264.37 +/- 27.14",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit",
+      "language": [
+        "en"
+      ],
+      "pipeline_tag": "reinforcement-learning"
+    },
+    "gated": false,
+    "lastModified": "2024-03-17T18:08:33.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e801f0909acc608d61a630a4eb4eb550a996b238",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "gymnasium",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2024-03-17T17:41:11.000Z",
+    "modelId": "Mattizza/PPO-LunarLander-v2_v0__DeepRLCourse",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "668cb7af8e97e4f8f5e7627e",
+    "id": "Creador270/ppo-LunarLander-v2_hello_RL",
+    "author": "Creador270",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "294.83 +/- 15.86",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2024-07-09T04:29:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e979821c04b524e4c4d0cb96bdd8a4bea0a1c945",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2024-07-09T04:08:15.000Z",
+    "modelId": "Creador270/ppo-LunarLander-v2_hello_RL",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2_hello_RL_2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "67d7d8d55e9c4135a58f4cc7",
+    "id": "Vegan321/ppo-LunarLander-v2",
+    "author": "Vegan321",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "284.46 +/- 16.75",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2025-03-17T08:41:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "04176f02bbba0d3b57237b374d30731654ec6378",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-03-17T08:09:57.000Z",
+    "modelId": "Vegan321/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "67eaeb1bf5906275492dbdf2",
+    "id": "ashaduzzaman/ppo-LunarLander-v2",
+    "author": "ashaduzzaman",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "265.65 +/- 24.86",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit",
+      "language": [
+        "en"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-03-31T19:34:33.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ba01b9e563d9a4b2eef629fc6196abadceae267e",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-03-31T19:20:59.000Z",
+    "modelId": "ashaduzzaman/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "68466ce42a28d0d6750b5359",
+    "id": "Adilbai/ppo-LunarLander-v2",
+    "author": "Adilbai",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "259.57 +/- 24.07",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2025-06-09T05:18:28.000Z",
+    "likes": 2,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "7269356a4926d8c2c43120d34b3218c70b5bce3a",
+    "downloads": 55,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "arxiv:1707.06347",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-06-09T05:11:00.000Z",
+    "modelId": "Adilbai/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "68ab6114a73de92b4b91268a",
+    "id": "caragones/ppo-lunarlander-best",
+    "author": "caragones",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3",
+        "ppo",
+        "gymnasium"
+      ],
+      "license": "mit",
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "281.60 +/- 18.90",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-08-24T20:57:59.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "cfb5f65b5c3221ac7f2a2b6d50c8544c1eebc44d",
+    "downloads": 3,
+    "tags": [
+      "stable-baselines3",
+      "tensorboard",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "gymnasium",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-08-24T18:59:32.000Z",
+    "modelId": "caragones/ppo-lunarlander-best",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "best_model.zip"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "tensorboard/PPO_15/events.out.tfevents.1756057532.DESKTOP-FJQ9000.163800.0"
+      },
+      {
+        "rfilename": "vecnormalize.pkl"
+      }
+    ]
+  },
+  {
+    "_id": "68ccf059aba6fb4181fdaa36",
+    "id": "fraher/ppo-LunarLander-v2",
+    "author": "fraher",
+    "cardData": {
+      "license": "mit",
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "278.61 +/- 22.63",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-09-19T06:24:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1629d42c6a43dbd69e2eb4b01118f8ea091ddf32",
+    "downloads": 0,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-09-19T05:55:37.000Z",
+    "modelId": "fraher/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "_stable_baselines3_version"
+      },
+      {
+        "rfilename": "data"
+      },
+      {
+        "rfilename": "policy.optimizer.pth"
+      },
+      {
+        "rfilename": "policy.pth"
+      },
+      {
+        "rfilename": "pytorch_variables.pth"
+      },
+      {
+        "rfilename": "system_info.txt"
+      }
+    ]
+  },
+  {
+    "_id": "6936dc2cd509a16a8b2463dd",
+    "id": "milind98/ppo-LunarLander-v2",
+    "author": "milind98",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "246.99 +/- 18.94",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit",
+      "language": [
+        "en"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-12-08T14:15:14.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "83b1b9eea9e5227c883a607aedd1fda33a7d8559",
+    "downloads": 1,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2025-12-08T14:09:48.000Z",
+    "modelId": "milind98/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6a7534d3093a15c8accb19f8",
+    "id": "asiful2/ppo-LunarLander-v3",
+    "author": "asiful2",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "LunarLander-v3",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "278.80 +/- 19.13",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2026-08-07T02:02:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5d17839f99c970cb6e1e75447f6d48339fc139e3",
+    "downloads": 11,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "LunarLander-v3",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-08-07T01:28:51.000Z",
+    "modelId": "asiful2/ppo-LunarLander-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3-2M.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6aa202c64469f54b613421fd",
+    "id": "bestdive/ppo-LunarLander-v2",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "stable-baselines3",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "LunarLander-v2"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-LunarLander-v2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "248.60384153527525 +/- 22.2469236328401",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:08:32.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0851025577843eca402b1e5038438c920005d3bb",
+    "downloads": 4,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-09-10T01:07:18.000Z",
+    "modelId": "bestdive/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "model.zip"
+      },
+      {
+        "rfilename": "train_lunar.py"
+      }
+    ]
+  },
+  {
+    "_id": "6ad7d4ba761a57d56bb76583",
+    "id": "Prabhat17/ppo-LunarLander-v2",
+    "author": "Prabhat17",
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "LunarLander-v2",
+        "deep-rl-course",
+        "ppo"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-LunarLander-v2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "reinforcement-learning"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "Mean reward",
+                  "value": 224.86,
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-10-20T21:22:05.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "23cd8bdfab45747b744ff685bdbb6f54de33485b",
+    "downloads": 3,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "deep-rl-course",
+      "ppo",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-10-20T20:53:14.000Z",
+    "modelId": "Prabhat17/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      }
+    ]
+  },
+  {
+    "_id": "6aebc19405f37ecf15e54974",
+    "id": "poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "LunarLander-v2",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO LunarLander-v2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "245.54102055 +/- 21.33366077",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-04T23:37:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "83cfd56d3221c75c546a11f5d5eba67f7693673d",
+    "downloads": 9,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-04T23:36:52.000Z",
+    "modelId": "poplolioi11/deep-rl-unit1-ppo-LunarLander-v2-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "eval_results.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "training_config.json"
+      }
+    ]
+  },
+  {
+    "_id": "6aec42875b46440811a64662",
+    "id": "prem-ml/lunar_lander_v3",
+    "author": "prem-ml",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "license": "mit",
+      "language": [
+        "en"
+      ],
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3",
+        "gymnasium",
+        "rl_env"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "294.11 +/- 18.80",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-08T15:00:50.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6dacf3fa5795eed701f0035784d0aeddb76a6aab",
+    "downloads": 33,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "gymnasium",
+      "rl_env",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-05T08:47:03.000Z",
+    "modelId": "prem-ml/lunar_lander_v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6aef09149106bbd0f7a2e24c",
+    "id": "prem-ml/LunarLander-v3",
+    "author": "prem-ml",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "license": "mit",
+      "language": [
+        "en"
+      ],
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3",
+        "gymnasium",
+        "rl_env"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "294.11 +/- 18.80",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-08T14:58:59.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b05d14d79a7ce206ad83e1fa309be170d96d6680",
+    "downloads": 145,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "gymnasium",
+      "rl_env",
+      "en",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-07T11:18:44.000Z",
+    "modelId": "prem-ml/LunarLander-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v3/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b0b2cc5fec32b1ebb236249",
+    "id": "a-emre-ergun/ppo-LunarLander-v2",
+    "author": "a-emre-ergun",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "247.02 +/- 31.28",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2026-11-28T19:54:46.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9d059446403a436462cf4a91369a9e7766840a36",
+    "downloads": 42,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-28T19:34:29.000Z",
+    "modelId": "a-emre-ergun/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "644b0ccef9f1b0cd3d94465a",
+    "id": "MattBoraske/dqn-LunarLander-v2-10M",
+    "author": "MattBoraske",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "DQN",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "84.43 +/- 73.70",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "apache-2.0",
+      "language": [
+        "en"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-07-29T02:39:59.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e1e4c081f93991353e55642236c6d7752d6d6cd8",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "en",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2023-04-28T00:01:18.000Z",
+    "modelId": "MattBoraske/dqn-LunarLander-v2-10M",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/data"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/policy.pth"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "DQN-LunarLander-v2/system_info.txt"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "646e74ce7a376d3010c58d18",
+    "id": "mihirdeo16/ppo-lunarLander-v1",
+    "author": "mihirdeo16",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3",
+        "deep-rl-course"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "269.92 +/- 27.37",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "apache-2.0"
+    },
+    "gated": false,
+    "lastModified": "2023-06-08T13:49:08.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bcc1cd73630ec2af214c2e1a824499e04f1233ef",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "deep-rl-course",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2023-05-24T20:34:22.000Z",
+    "modelId": "mihirdeo16/ppo-lunarLander-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1.zip"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/data"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/policy.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v1/system_info.txt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6684427b82e182494ce3934e",
+    "id": "yousefg/ppo-LunarLander-v2",
+    "author": "yousefg",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "tags": [
+        "LunarLander-v2",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "stable-baselines3"
+      ],
+      "model-index": [
+        {
+          "name": "PPO",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "159.81 +/- 108.68",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "license": "apache-2.0"
+    },
+    "gated": false,
+    "lastModified": "2024-07-05T18:56:37.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "538b44776fe450529bac0e797014a63697e1f7da",
+    "downloads": 2,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2024-07-02T18:10:03.000Z",
+    "modelId": "yousefg/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LunarLander-PPO.zip"
+      },
+      {
+        "rfilename": "LunarLander-PPO/_stable_baselines3_version"
+      },
+      {
+        "rfilename": "LunarLander-PPO/data"
+      },
+      {
+        "rfilename": "LunarLander-PPO/policy.optimizer.pth"
+      },
+      {
+        "rfilename": "LunarLander-PPO/policy.pth"
+      },
+      {
+        "rfilename": "LunarLander-PPO/pytorch_variables.pth"
+      },
+      {
+        "rfilename": "LunarLander-PPO/system_info.txt"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ae72f702e624a487c6b1614",
+    "id": "Vladprime/ppo-LunarLander-v2",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "LunarLander-v2",
+        "ppo"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-LunarLander-v2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "LunarLander-v2",
+                "type": "LunarLander-v2"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "263.1597 +/- 21.4778",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:03:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "02561066e7ea4da8e1325f9f40a138d89a361e4d",
+    "downloads": 1,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "ppo",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-01T12:24:16.000Z",
+    "modelId": "Vladprime/ppo-LunarLander-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "ppo-LunarLander-v2.zip"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "requirements.txt"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train.py"
+      }
+    ]
+  }
+]

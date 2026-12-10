@@ -1,0 +1,465 @@
+[
+  {
+    "_id": "6a06aef7df3c7b319f6d3743",
+    "id": "RyanAA/ppo-SnowballTarget",
+    "author": "RyanAA",
+    "cardData": {
+      "tags": [
+        "reinforcement-learning",
+        "ml-agents",
+        "ppo",
+        "unity",
+        "SnowballTarget",
+        "ML-Agents-SnowballTarget"
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2026-05-15T16:43:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2ba8ca3a236be2e6854db6c776dc15c85b4d41eb",
+    "downloads": 0,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "reinforcement-learning",
+      "ppo",
+      "unity",
+      "SnowballTarget",
+      "ML-Agents-SnowballTarget",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-05-15T05:28:23.000Z",
+    "modelId": "RyanAA/ppo-SnowballTarget",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SnowballTarget.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-149984.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-149984.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-199984.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-199984.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-200112.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-200112.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-49936.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-49936.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-99960.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-99960.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/checkpoint.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/events.out.tfevents.1778821928.c9fe9a467112.23662.0"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6aa2092e021a4e4b734bf640",
+    "id": "bestdive/ppo-SnowballTarget",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "reinforcement-learning",
+        "ML-Agents-SnowballTarget"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-SnowballTarget",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-SnowballTarget",
+                "type": "ML-Agents-SnowballTarget"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.49090909090909 +/- 5.403274183384224",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:35:22.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9731d48e9ed21a16b9b13c40adeb223744ae0387",
+    "downloads": 6,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-SnowballTarget",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-10T01:34:38.000Z",
+    "modelId": "bestdive/ppo-SnowballTarget",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SnowballTarget.onnx"
+      },
+      {
+        "rfilename": "evaluate_unity.py"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "training-config.yaml"
+      },
+      {
+        "rfilename": "training.log"
+      }
+    ]
+  },
+  {
+    "_id": "6aebd0b75223a590f0abaec4",
+    "id": "poplolioi11/deep-rl-unit5-snowball-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "ML-Agents-SnowballTarget",
+        "SnowballTarget",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ppo"
+      ],
+      "model-index": [
+        {
+          "name": "PPO SnowballTarget - Chen-Yu Chu",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "type": "ML-Agents-SnowballTarget",
+                "name": "ML-Agents-SnowballTarget"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "25.8545454545 +/- 2.9721016856",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T00:41:31.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6acad7971951a0ac56863c5bb07e89a2129f44db",
+    "downloads": 12,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-SnowballTarget",
+      "SnowballTarget",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-05T00:41:27.000Z",
+    "modelId": "poplolioi11/deep-rl-unit5-snowball-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SnowballTarget.onnx"
+      },
+      {
+        "rfilename": "checksums.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "episodes.csv"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "provenance.json"
+      }
+    ]
+  },
+  {
+    "_id": "64d8ef5b3ca2924d6eb437ed",
+    "id": "Francesco-A/ppo-SnowballTarget-v1",
+    "author": "Francesco-A",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "SnowballTarget",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SnowballTarget"
+      ],
+      "license": "apache-2.0"
+    },
+    "gated": false,
+    "lastModified": "2023-08-14T14:26:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4e5f2ae5cffec066a30c99f4ce94d870a27ccb66",
+    "downloads": 6,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "SnowballTarget",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SnowballTarget",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-08-13T14:57:31.000Z",
+    "modelId": "Francesco-A/ppo-SnowballTarget-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SnowballTarget.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-109992.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-109992.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-164992.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-164992.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-219992.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-219992.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-250008.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-250008.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-54992.onnx"
+      },
+      {
+        "rfilename": "SnowballTarget/SnowballTarget-54992.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/checkpoint.pt"
+      },
+      {
+        "rfilename": "SnowballTarget/events.out.tfevents.1691937998.070e6879b0c6.3697.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ae73c98f5c3cc2a31c94867",
+    "id": "Vladprime/ppo-SnowballTarget",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "ml-agents",
+        "ML-Agents-SnowballTarget",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "SnowballTarget",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-SnowballTarget",
+                "type": "ML-Agents-SnowballTarget"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "6.6364 +/- 2.0790",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:20:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "449ddfedd5a95b4d14770efede577a82a1c140c8",
+    "downloads": 1,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-SnowballTarget",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-01T13:20:24.000Z",
+    "modelId": "Vladprime/ppo-SnowballTarget",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "SnowballTarget-checkpoint.pt"
+      },
+      {
+        "rfilename": "SnowballTarget.onnx"
+      },
+      {
+        "rfilename": "config.yaml"
+      },
+      {
+        "rfilename": "events.out.tfevents.1793538312.e5108cd25e8e.9150.0"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train-unity.py"
+      }
+    ]
+  }
+]

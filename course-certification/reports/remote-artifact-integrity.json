@@ -1,0 +1,95 @@
+[
+  {
+    "repo_id": "rohitkalyan619/ppo-LunarLander-v2",
+    "revision": "3c8e5bbb08b7db4f084fbe7b3d1e7f16371c5922",
+    "public": true,
+    "verified_lfs_files": [
+      "ppo-LunarLander-v1.zip",
+      "ppo-LunarLander-v1/policy.optimizer.pth",
+      "ppo-LunarLander-v1/policy.pth",
+      "ppo-LunarLander-v1/pytorch_variables.pth"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/q-learning-Taxi-v3",
+    "revision": "420de486edddcbf7c41e484d41a30d0376855957",
+    "public": true,
+    "verified_lfs_files": [
+      "qtable.npy"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4",
+    "revision": "5c2b5b67149e835e0ef61bd8963babfbe7af5fd9",
+    "public": true,
+    "verified_lfs_files": [
+      "model.zip"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/reinforce-CartPole-v1",
+    "revision": "721725adcd81fe1b75ef30fa887fa11908fb4133",
+    "public": true,
+    "verified_lfs_files": [
+      "model.pt"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/reinforce-Pixelcopter-PLE-v0",
+    "revision": "433ad4e80dd56cd2ddf8d26bb4ca52eb503b374e",
+    "public": true,
+    "verified_lfs_files": [
+      "policy_state_dict.pt"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-SnowballTarget",
+    "revision": "7c75d2ce348084c064452e2b5178a9984de9b494",
+    "public": true,
+    "verified_lfs_files": [
+      "SnowballTarget.onnx"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-Pyramids",
+    "revision": "9204fe4cdc0449d7ee1e8b5c54ddda81ae14f708",
+    "public": true,
+    "verified_lfs_files": [
+      "Pyramids.onnx"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/a2c-PandaReachDense-v3",
+    "revision": "bbdb53869c29d04bef655ac87876c5325c0da216",
+    "public": true,
+    "verified_lfs_files": [
+      "a2c-PandaReachDense-v3.zip",
+      "vec_normalize.pkl"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/poca-SoccerTwos",
+    "revision": "b5ac01343f375ad6e7a6eec77bb04bf47c496d20",
+    "public": true,
+    "verified_lfs_files": [
+      "SoccerTwos-checkpoint.pt",
+      "SoccerTwos.onnx"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-custom-LunarLander-v2",
+    "revision": "763e7758267c078a15b2fbd961920cb0aa0a056b",
+    "public": true,
+    "verified_lfs_files": [
+      "policy.pt"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/APPO-doom_health_gathering_supreme",
+    "revision": "6244ff1cfbcd39b84edb2a3884b9812410e06d97",
+    "public": true,
+    "verified_lfs_files": [
+      "checkpoint_p0/checkpoint_000000978_4005888.pth"
+    ]
+  }
+]

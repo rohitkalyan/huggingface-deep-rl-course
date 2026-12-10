@@ -1,0 +1,411 @@
+[
+  {
+    "_id": "69a3774bd9e483e17035225b",
+    "id": "naimgerges/rl-doom-health-gathering-supreme",
+    "author": "naimgerges",
+    "cardData": {
+      "tags": [
+        "doom_health_gathering_supreme",
+        "deep-rl-course",
+        "reinforcement-learning",
+        "reinforcement-learning-leaderboard"
+      ],
+      "model-index": [
+        {
+          "name": "rl-doom-health-gathering-supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": 15,
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-03-01T11:02:19.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "031402ac8374100c8fb81d97e65853cf02d080b8",
+    "downloads": 7,
+    "tags": [
+      "tensorboard",
+      "doom_health_gathering_supreme",
+      "deep-rl-course",
+      "reinforcement-learning",
+      "reinforcement-learning-leaderboard",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-02-28T23:16:27.000Z",
+    "modelId": "naimgerges/rl-doom-health-gathering-supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": ".summary/0/events.out.tfevents.1772317865.1ced6b1c3793"
+      },
+      {
+        "rfilename": ".summary/0/events.out.tfevents.1772318366.1ced6b1c3793"
+      },
+      {
+        "rfilename": ".summary/0/events.out.tfevents.1772318395.1ced6b1c3793"
+      },
+      {
+        "rfilename": ".summary/0/events.out.tfevents.1772318447.1ced6b1c3793"
+      },
+      {
+        "rfilename": ".summary/0/events.out.tfevents.1772318574.1ced6b1c3793"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "checkpoint_p0/best_000000088_360448_reward_4.731.pth"
+      },
+      {
+        "rfilename": "checkpoint_p0/checkpoint_000000111_454656.pth"
+      },
+      {
+        "rfilename": "checkpoint_p0/checkpoint_000000124_507904.pth"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "sf_log.txt"
+      },
+      {
+        "rfilename": "stats.json"
+      }
+    ]
+  },
+  {
+    "_id": "6a182d5d7b4523e5e5c66ca3",
+    "id": "DannyJun/rl_course_vizdoom_health_gathering_supreme",
+    "author": "DannyJun",
+    "cardData": {
+      "tags": [
+        "doom_health_gathering_supreme",
+        "sample-factory",
+        "reinforcement-learning",
+        "huggingface-deep-rl-course",
+        "tensorboard",
+        "deep-reinforcement-learning"
+      ],
+      "model-index": [
+        {
+          "name": "sample-factory-doom-health-gathering-supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "67.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-05-28T11:56:22.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "e4d93aa7a97701a399632f814cca9ece87c1f85f",
+    "downloads": 4,
+    "tags": [
+      "sample-factory",
+      "doom_health_gathering_supreme",
+      "reinforcement-learning",
+      "huggingface-deep-rl-course",
+      "tensorboard",
+      "deep-reinforcement-learning",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-05-28T11:56:13.000Z",
+    "modelId": "DannyJun/rl_course_vizdoom_health_gathering_supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "cfg.json"
+      },
+      {
+        "rfilename": "checkpoint_p0/best_000466273_3819708416_reward_63.056.pth"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "source_model.json"
+      }
+    ]
+  },
+  {
+    "_id": "6a12dd7514966559dbaf246f",
+    "id": "Sami94/sample-factory-doom-health-gathering-supreme",
+    "author": "Sami94",
+    "cardData": {
+      "tags": [
+        "doom_health_gathering_supreme",
+        "sample-factory",
+        "reinforcement-learning",
+        "huggingface-deep-rl-course",
+        "tensorboard",
+        "deep-reinforcement-learning"
+      ],
+      "model-index": [
+        {
+          "name": "sample-factory-doom-health-gathering-supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "67.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-05-24T11:14:01.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "f3bab48c2e6b496372d2e19c21577d893aca21f1",
+    "downloads": 3,
+    "tags": [
+      "sample-factory",
+      "doom_health_gathering_supreme",
+      "reinforcement-learning",
+      "huggingface-deep-rl-course",
+      "tensorboard",
+      "deep-reinforcement-learning",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-05-24T11:13:57.000Z",
+    "modelId": "Sami94/sample-factory-doom-health-gathering-supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "cfg.json"
+      },
+      {
+        "rfilename": "checkpoint_p0/best_000466273_3819708416_reward_63.056.pth"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "source_model.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ab55627b9f7db8756e44d39",
+    "id": "Veer069/sf-doom_health_gathering_supreme",
+    "author": "Veer069",
+    "cardData": {
+      "tags": [
+        "doom_health_gathering_supreme",
+        "sample-factory",
+        "reinforcement-learning",
+        "custom-implementation"
+      ],
+      "model-index": [
+        {
+          "name": "sf-doom_health_gathering_supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "23.0 +/- 4.0",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-20T19:24:41.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "d71402e3bf6f185fd55f8932e371ae5dc171436a",
+    "downloads": 1,
+    "tags": [
+      "sample-factory",
+      "doom_health_gathering_supreme",
+      "reinforcement-learning",
+      "custom-implementation",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-09-24T16:56:07.000Z",
+    "modelId": "Veer069/sf-doom_health_gathering_supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "cfg.json"
+      },
+      {
+        "rfilename": "checkpoint_p0/best_000466273_3819708416_reward_63.056.pth"
+      },
+      {
+        "rfilename": "model.pth"
+      },
+      {
+        "rfilename": "replay.mp4"
+      }
+    ]
+  },
+  {
+    "_id": "6abc9312d9177be38bdbfe41",
+    "id": "riteesh11/sf-doom_health_gathering_supreme",
+    "author": "riteesh11",
+    "cardData": {
+      "tags": [
+        "doom_health_gathering_supreme",
+        "sample-factory",
+        "reinforcement-learning",
+        "custom-implementation"
+      ],
+      "model-index": [
+        {
+          "name": "sf-doom_health_gathering_supreme",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "doom_health_gathering_supreme",
+                "type": "doom_health_gathering_supreme"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "23.0 +/- 4.0",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-30T04:41:58.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "344f8646fe29f8e3416c1af7b31d05563a535185",
+    "downloads": 1,
+    "tags": [
+      "sample-factory",
+      "doom_health_gathering_supreme",
+      "reinforcement-learning",
+      "custom-implementation",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "sample-factory",
+    "createdAt": "2026-09-30T04:41:54.000Z",
+    "modelId": "riteesh11/sf-doom_health_gathering_supreme",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "cfg.json"
+      },
+      {
+        "rfilename": "checkpoint_p0/best_000466273_3819708416_reward_63.056.pth"
+      },
+      {
+        "rfilename": "model.pth"
+      },
+      {
+        "rfilename": "replay.mp4"
+      }
+    ]
+  }
+]

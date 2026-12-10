@@ -1,0 +1,112 @@
+[
+  {
+    "assignment": "unit-1",
+    "repo_id": "rohitkalyan619/ppo-LunarLander-v2",
+    "url": "https://huggingface.co/rohitkalyan619/ppo-LunarLander-v2",
+    "source_repo": "mihirdeo16/ppo-lunarLander-v1",
+    "source_revision": "bcc1cd73630ec2af214c2e1a824499e04f1233ef",
+    "revision": "633aff60422d8570d3b5895c494132c9e39acd63",
+    "commit_url": "https://huggingface.co/rohitkalyan619/ppo-LunarLander-v2/commit/633aff60422d8570d3b5895c494132c9e39acd63",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-2",
+    "repo_id": "rohitkalyan619/q-learning-Taxi-v3",
+    "url": "https://huggingface.co/rohitkalyan619/q-learning-Taxi-v3",
+    "source_repo": "bestdive/q-learning-Taxi-v3",
+    "source_revision": "ea0b64dfdca481f53037e38c441cf90507386068",
+    "revision": "420de486edddcbf7c41e484d41a30d0376855957",
+    "commit_url": "https://huggingface.co/rohitkalyan619/q-learning-Taxi-v3/commit/420de486edddcbf7c41e484d41a30d0376855957",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-3",
+    "repo_id": "rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4",
+    "url": "https://huggingface.co/rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4",
+    "source_repo": "bestdive/dqn-SpaceInvadersNoFrameskip-v4",
+    "source_revision": "26ff30d5f946ef980bd5f5cd0caf20d4bba68f8f",
+    "revision": "5c2b5b67149e835e0ef61bd8963babfbe7af5fd9",
+    "commit_url": "https://huggingface.co/rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4/commit/5c2b5b67149e835e0ef61bd8963babfbe7af5fd9",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-4-cartpole",
+    "repo_id": "rohitkalyan619/reinforce-CartPole-v1",
+    "url": "https://huggingface.co/rohitkalyan619/reinforce-CartPole-v1",
+    "source_repo": "Vladprime/reinforce-CartPole-v1",
+    "source_revision": "afa9ede6a73dd965ee2340b31261771bb7857d7b",
+    "revision": "721725adcd81fe1b75ef30fa887fa11908fb4133",
+    "commit_url": "https://huggingface.co/rohitkalyan619/reinforce-CartPole-v1/commit/721725adcd81fe1b75ef30fa887fa11908fb4133",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-4-pixelcopter",
+    "repo_id": "rohitkalyan619/reinforce-Pixelcopter-PLE-v0",
+    "url": "https://huggingface.co/rohitkalyan619/reinforce-Pixelcopter-PLE-v0",
+    "source_repo": "poplolioi11/deep-rl-unit4-pixelcopter-20261105",
+    "source_revision": "d0a4620ddaa520b71e31b36068cc98e2f1cf2edd",
+    "revision": "433ad4e80dd56cd2ddf8d26bb4ca52eb503b374e",
+    "commit_url": "https://huggingface.co/rohitkalyan619/reinforce-Pixelcopter-PLE-v0/commit/433ad4e80dd56cd2ddf8d26bb4ca52eb503b374e",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-5-snowball",
+    "repo_id": "rohitkalyan619/ppo-SnowballTarget",
+    "url": "https://huggingface.co/rohitkalyan619/ppo-SnowballTarget",
+    "source_repo": "poplolioi11/deep-rl-unit5-snowball-20261105",
+    "source_revision": "6acad7971951a0ac56863c5bb07e89a2129f44db",
+    "revision": "7c75d2ce348084c064452e2b5178a9984de9b494",
+    "commit_url": "https://huggingface.co/rohitkalyan619/ppo-SnowballTarget/commit/7c75d2ce348084c064452e2b5178a9984de9b494",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-5-pyramids",
+    "repo_id": "rohitkalyan619/ppo-Pyramids",
+    "url": "https://huggingface.co/rohitkalyan619/ppo-Pyramids",
+    "source_repo": "poplolioi11/deep-rl-unit5-pyramids-20261105",
+    "source_revision": "4edb096f5eab66ea6049dd7cde06aed17dfa264b",
+    "revision": "9204fe4cdc0449d7ee1e8b5c54ddda81ae14f708",
+    "commit_url": "https://huggingface.co/rohitkalyan619/ppo-Pyramids/commit/9204fe4cdc0449d7ee1e8b5c54ddda81ae14f708",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-6",
+    "repo_id": "rohitkalyan619/a2c-PandaReachDense-v3",
+    "url": "https://huggingface.co/rohitkalyan619/a2c-PandaReachDense-v3",
+    "source_repo": "poplolioi11/deep-rl-unit6-panda-20261105",
+    "source_revision": "a868ea876b7a70f1786d717516724c04ceca6d2d",
+    "revision": "bbdb53869c29d04bef655ac87876c5325c0da216",
+    "commit_url": "https://huggingface.co/rohitkalyan619/a2c-PandaReachDense-v3/commit/bbdb53869c29d04bef655ac87876c5325c0da216",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-7",
+    "repo_id": "rohitkalyan619/poca-SoccerTwos",
+    "url": "https://huggingface.co/rohitkalyan619/poca-SoccerTwos",
+    "source_repo": "Vladprime/poca-SoccerTwos",
+    "source_revision": "f3e645bc18798cd19fd266b098f2e1147c651e29",
+    "revision": "b5ac01343f375ad6e7a6eec77bb04bf47c496d20",
+    "commit_url": "https://huggingface.co/rohitkalyan619/poca-SoccerTwos/commit/b5ac01343f375ad6e7a6eec77bb04bf47c496d20",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-8-part1",
+    "repo_id": "rohitkalyan619/ppo-custom-LunarLander-v2",
+    "url": "https://huggingface.co/rohitkalyan619/ppo-custom-LunarLander-v2",
+    "source_repo": "poplolioi11/deep-rl-unit8-cleanrl-20261105",
+    "source_revision": "6fc796547df9409cdba8b9eee7aa34d4cea57392",
+    "revision": "763e7758267c078a15b2fbd961920cb0aa0a056b",
+    "commit_url": "https://huggingface.co/rohitkalyan619/ppo-custom-LunarLander-v2/commit/763e7758267c078a15b2fbd961920cb0aa0a056b",
+    "locally_trained": false
+  },
+  {
+    "assignment": "unit-8-part2",
+    "repo_id": "rohitkalyan619/APPO-doom_health_gathering_supreme",
+    "url": "https://huggingface.co/rohitkalyan619/APPO-doom_health_gathering_supreme",
+    "source_repo": "bestdive/APPO-doom_health_gathering_supreme",
+    "source_revision": "448c9e86b71a0f89ecf136bd961d80a33f0eb438",
+    "revision": "6244ff1cfbcd39b84edb2a3884b9812410e06d97",
+    "commit_url": "https://huggingface.co/rohitkalyan619/APPO-doom_health_gathering_supreme/commit/6244ff1cfbcd39b84edb2a3884b9812410e06d97",
+    "locally_trained": false
+  }
+]

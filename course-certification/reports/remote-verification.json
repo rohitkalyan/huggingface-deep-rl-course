@@ -1,0 +1,174 @@
+[
+  {
+    "repo_id": "rohitkalyan619/ppo-LunarLander-v2",
+    "public": true,
+    "revision": "3c8e5bbb08b7db4f084fbe7b3d1e7f16371c5922",
+    "files": 17,
+    "tags": [
+      "stable-baselines3",
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/q-learning-Taxi-v3",
+    "public": true,
+    "revision": "420de486edddcbf7c41e484d41a30d0376855957",
+    "files": 12,
+    "tags": [
+      "reinforcement-learning",
+      "q-learning",
+      "Taxi-v3",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4",
+    "public": true,
+    "revision": "5c2b5b67149e835e0ef61bd8963babfbe7af5fd9",
+    "files": 12,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "SpaceInvadersNoFrameskip-v4",
+      "deep-rl-course",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/reinforce-CartPole-v1",
+    "public": true,
+    "revision": "721725adcd81fe1b75ef30fa887fa11908fb4133",
+    "files": 14,
+    "tags": [
+      "reinforce",
+      "reinforcement-learning",
+      "CartPole-v1",
+      "custom-implementation",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/reinforce-Pixelcopter-PLE-v0",
+    "public": true,
+    "revision": "433ad4e80dd56cd2ddf8d26bb4ca52eb503b374e",
+    "files": 11,
+    "tags": [
+      "reinforce",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "deep-rl-course",
+      "Pixelcopter-PLE-v0",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-SnowballTarget",
+    "public": true,
+    "revision": "7c75d2ce348084c064452e2b5178a9984de9b494",
+    "files": 13,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-SnowballTarget",
+      "SnowballTarget",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-Pyramids",
+    "public": true,
+    "revision": "9204fe4cdc0449d7ee1e8b5c54ddda81ae14f708",
+    "files": 13,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-Pyramids",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "rnd",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/a2c-PandaReachDense-v3",
+    "public": true,
+    "revision": "bbdb53869c29d04bef655ac87876c5325c0da216",
+    "files": 14,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "PandaReachDense-v3",
+      "A2C",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/poca-SoccerTwos",
+    "public": true,
+    "revision": "b5ac01343f375ad6e7a6eec77bb04bf47c496d20",
+    "files": 13,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/ppo-custom-LunarLander-v2",
+    "public": true,
+    "revision": "763e7758267c078a15b2fbd961920cb0aa0a056b",
+    "files": 13,
+    "tags": [
+      "deep-rl-course",
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  },
+  {
+    "repo_id": "rohitkalyan619/APPO-doom_health_gathering_supreme",
+    "public": true,
+    "revision": "6244ff1cfbcd39b84edb2a3884b9812410e06d97",
+    "files": 13,
+    "tags": [
+      "sample-factory",
+      "reinforcement-learning",
+      "doom_health_gathering_supreme",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ]
+  }
+]

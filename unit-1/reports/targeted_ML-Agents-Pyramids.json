@@ -1,0 +1,602 @@
+[
+  {
+    "_id": "6b11703938765d3eb4ef20ff",
+    "id": "Montalvo55/ppo-Pyramids-RND-WSL",
+    "author": "Montalvo55",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-03T13:49:05.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "a512ab5c119fc7c261f69a6e268d24e762756b8e",
+    "downloads": 198,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-12-03T13:35:53.000Z",
+    "modelId": "Montalvo55/ppo-Pyramids-RND-WSL",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1499990.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1499990.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1999955.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1999955.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-2499900.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-2499900.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-2999878.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-2999878.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-3000006.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-3000006.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499935.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499935.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999975.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999975.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796301056.DESKTOP-5GMMB2M.2046.0"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796304536.DESKTOP-5GMMB2M.3472.0"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796304590.DESKTOP-5GMMB2M.4072.0"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796304680.DESKTOP-5GMMB2M.4703.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/Player-1.log"
+      },
+      {
+        "rfilename": "run_logs/Player-2.log"
+      },
+      {
+        "rfilename": "run_logs/Player-3.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b0d39856e3219e3f366787c",
+    "id": "rabitrabi/ppo-Pyramids",
+    "author": "rabitrabi",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "reinforcement-learning",
+        "deep-reinforcement-learning",
+        "deep-rl-course",
+        "ml-agents",
+        "Pyramids",
+        "ML-Agents-Pyramids",
+        "onnx"
+      ],
+      "model-index": [
+        {
+          "name": "PPO Pyramids",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "type": "Pyramids",
+                "name": "Pyramids"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "Mean reward",
+                  "value": "-0.867337 +/- 0.555230",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-30T09:06:55.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "55e76fc6113fc07d9618c72c08b30763da519886",
+    "downloads": 144,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "reinforcement-learning",
+      "deep-reinforcement-learning",
+      "deep-rl-course",
+      "Pyramids",
+      "ML-Agents-Pyramids",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-30T08:53:25.000Z",
+    "modelId": "rabitrabi/ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids-initial.yaml"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids.yaml"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-130976.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-130976.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-327634.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-327634.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-393172.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-393172.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-458717.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-458717.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-524226.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-524226.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-524354.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-524354.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-65841.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-65841.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796028590.rabia-LOQ-15IAX9E.3405341.0"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796028869.rabia-LOQ-15IAX9E.3435329.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "evaluate.py"
+      },
+      {
+        "rfilename": "evaluation-deterministic.json"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      },
+      {
+        "rfilename": "validation.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b0f01a289761023ba590154",
+    "id": "Baonenha1/ppo-Pyramids-course-fe67ba20",
+    "author": "Baonenha1",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-01T17:19:38.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "1a807234cba0fdb52166414128336d6eaebfe620",
+    "downloads": 92,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-12-01T17:19:30.000Z",
+    "modelId": "Baonenha1/ppo-Pyramids-course-fe67ba20",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-124876.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-124876.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-149903.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-149903.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-174951.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-174951.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-199952.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-199952.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-200080.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-200080.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1796145352.nixos.321640.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b027604ba60e6db8d6c3e23",
+    "id": "HyunhoKim3236/mlagents-ppo-Pyramids",
+    "author": "HyunhoKim3236",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-22T07:55:56.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "69b547fff35cf23ada3b4a0732dc461f1068ccc2",
+    "downloads": 79,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-22T04:56:36.000Z",
+    "modelId": "HyunhoKim3236/mlagents-ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-349966.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-349966.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-399971.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-399971.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-449996.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-449996.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499990.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499990.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-500566.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-500566.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1795333890.fa6961e97ddc.2216.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/Player-1.log"
+      },
+      {
+        "rfilename": "run_logs/Player-10.log"
+      },
+      {
+        "rfilename": "run_logs/Player-11.log"
+      },
+      {
+        "rfilename": "run_logs/Player-12.log"
+      },
+      {
+        "rfilename": "run_logs/Player-13.log"
+      },
+      {
+        "rfilename": "run_logs/Player-14.log"
+      },
+      {
+        "rfilename": "run_logs/Player-15.log"
+      },
+      {
+        "rfilename": "run_logs/Player-2.log"
+      },
+      {
+        "rfilename": "run_logs/Player-3.log"
+      },
+      {
+        "rfilename": "run_logs/Player-4.log"
+      },
+      {
+        "rfilename": "run_logs/Player-5.log"
+      },
+      {
+        "rfilename": "run_logs/Player-6.log"
+      },
+      {
+        "rfilename": "run_logs/Player-7.log"
+      },
+      {
+        "rfilename": "run_logs/Player-8.log"
+      },
+      {
+        "rfilename": "run_logs/Player-9.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b03fcbd5ec280f3a13698ca",
+    "id": "nisarg-ai/ppo-Pyramids-Training",
+    "author": "nisarg-ai",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-23T08:43:45.000Z",
+    "likes": 1,
+    "private": false,
+    "sha": "976a6f14741290aabdd2be37947365da764bf94c",
+    "downloads": 75,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-23T08:43:41.000Z",
+    "modelId": "nisarg-ai/ppo-Pyramids-Training",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1000009.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1000009.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499953.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499953.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999881.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999881.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1795421211.6475fb517566.16476.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  }
+]

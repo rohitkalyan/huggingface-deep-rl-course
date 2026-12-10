@@ -1,0 +1,3007 @@
+[
+  {
+    "requirement": {
+      "unit": "Unit 1",
+      "env": "LunarLander-v2",
+      "library": "stable-baselines3",
+      "min_result": 200,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "vukpetar/ppo-LunarLander-v2",
+        "revision": "21d7c264a0ae97df8889f28651c09144df816b3f",
+        "license": null,
+        "source_reported": {
+          "mean": 311.4,
+          "std": 10.16,
+          "score": 301.23999999999995,
+          "raw": "311.40 +/- 10.16"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/vukpetar/ppo-LunarLander-v2"
+      },
+      {
+        "repo_id": "Classroom-workshop/assignment2-francesco",
+        "revision": "606c01de48851e19f27fb11f0a960642cbc47e8b",
+        "license": null,
+        "source_reported": {
+          "mean": 311.4,
+          "std": 10.16,
+          "score": 301.23999999999995,
+          "raw": "311.40 +/- 10.16"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Classroom-workshop/assignment2-francesco"
+      },
+      {
+        "repo_id": "ironbar/the-eagle-has-landed",
+        "revision": "69ff7ef7719698d24e440e74d2cba951d3aba52b",
+        "license": null,
+        "source_reported": {
+          "mean": 307.08,
+          "std": 6.52,
+          "score": 300.56,
+          "raw": "307.08 +/- 6.52"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ironbar/the-eagle-has-landed"
+      },
+      {
+        "repo_id": "utkusaglm/ppo-lunarlander-v4",
+        "revision": "6d2c9134a64076e92bb2b8853e8fedcf1d765d34",
+        "license": null,
+        "source_reported": {
+          "mean": 309.55,
+          "std": 10.51,
+          "score": 299.04,
+          "raw": "309.55 +/- 10.51"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/utkusaglm/ppo-lunarlander-v4"
+      },
+      {
+        "repo_id": "ironbar/ppo-lunarlander-v2-local-train-bigger",
+        "revision": "7a39afab285fd8db28d939f3005bf6acdc9e28aa",
+        "license": null,
+        "source_reported": {
+          "mean": 302.71,
+          "std": 7.68,
+          "score": 295.03,
+          "raw": "302.71 +/- 7.68"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ironbar/ppo-lunarlander-v2-local-train-bigger"
+      },
+      {
+        "repo_id": "StanKarz/PPO-LunarLander-v2-Try",
+        "revision": "f47d53be3d13cc9ec35e72e4273c75297a5ecb02",
+        "license": null,
+        "source_reported": {
+          "mean": 299.66,
+          "std": 10.13,
+          "score": 289.53000000000003,
+          "raw": "299.66 +/- 10.13"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/StanKarz/PPO-LunarLander-v2-Try"
+      },
+      {
+        "repo_id": "ironbar/ppo-lunarlander-v2-local-train",
+        "revision": "4a4b399996d699a322d7db070f2456f585816294",
+        "license": null,
+        "source_reported": {
+          "mean": 301.16,
+          "std": 11.98,
+          "score": 289.18,
+          "raw": "301.16 +/- 11.98"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ironbar/ppo-lunarlander-v2-local-train"
+      },
+      {
+        "repo_id": "marleyshan21/ppo-LunarLander-v2_try3",
+        "revision": "1b1b5109a30aba3ad67afcbb93959a257a4d18f5",
+        "license": null,
+        "source_reported": {
+          "mean": 300.17,
+          "std": 14.49,
+          "score": 285.68,
+          "raw": "300.17 +/- 14.49"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/marleyshan21/ppo-LunarLander-v2_try3"
+      },
+      {
+        "repo_id": "utkusaglm/ppo-LunarLander-v0",
+        "revision": "efda16a9f7c32a1aa313e854ba6b97619a49261b",
+        "license": null,
+        "source_reported": {
+          "mean": 300.41,
+          "std": 14.82,
+          "score": 285.59000000000003,
+          "raw": "300.41 +/- 14.82"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/utkusaglm/ppo-LunarLander-v0"
+      },
+      {
+        "repo_id": "ra-XOr/sphinx2",
+        "revision": "289d03418537b684c138f382a491453f33d8dbaa",
+        "license": null,
+        "source_reported": {
+          "mean": 296.42,
+          "std": 11.35,
+          "score": 285.07,
+          "raw": "296.42 +/- 11.35"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ra-XOr/sphinx2"
+      },
+      {
+        "repo_id": "RaphaelReinauer/LunarLander-v6",
+        "revision": "05c18747acc9ca626cfea70e280f09516bc80893",
+        "license": null,
+        "source_reported": {
+          "mean": 298.88,
+          "std": 14.17,
+          "score": 284.71,
+          "raw": "298.88 +/- 14.17"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/RaphaelReinauer/LunarLander-v6"
+      },
+      {
+        "repo_id": "marleyshan21/ppo-LunarLander-v2_try2_2",
+        "revision": "f189c1b552e1a1b7de8348fdcfec9d588171c99e",
+        "license": null,
+        "source_reported": {
+          "mean": 294.71,
+          "std": 10.82,
+          "score": 283.89,
+          "raw": "294.71 +/- 10.82"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/marleyshan21/ppo-LunarLander-v2_try2_2"
+      },
+      {
+        "repo_id": "CrispyAlbumArt/ppo-LunarLander-v4",
+        "revision": "93321b06d1e898f6391371d30025398f22bc5622",
+        "license": null,
+        "source_reported": {
+          "mean": 296.41,
+          "std": 12.56,
+          "score": 283.85,
+          "raw": "296.41 +/- 12.56"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/CrispyAlbumArt/ppo-LunarLander-v4"
+      },
+      {
+        "repo_id": "ankandrew/ppo-LunarLander-v2",
+        "revision": "2f55e14c3b08892c1f1ed4f29f37d48abff9a5c8",
+        "license": null,
+        "source_reported": {
+          "mean": 298.44,
+          "std": 14.61,
+          "score": 283.83,
+          "raw": "298.44 +/- 14.61"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ankandrew/ppo-LunarLander-v2"
+      },
+      {
+        "repo_id": "DBusAI/ppo-LunarLander-v2_v3",
+        "revision": "c437d5eab3df2f4c48a3d74c6b4beb287bb5d6eb",
+        "license": null,
+        "source_reported": {
+          "mean": 296.36,
+          "std": 13.54,
+          "score": 282.82,
+          "raw": "296.36 +/- 13.54"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/ppo-LunarLander-v2_v3"
+      },
+      {
+        "repo_id": "utkusaglm/ppo-LunarLander-v1",
+        "revision": "ef95a12bd50119577c75a5230b046014ff073c16",
+        "license": null,
+        "source_reported": {
+          "mean": 295.94,
+          "std": 13.13,
+          "score": 282.81,
+          "raw": "295.94 +/- 13.13"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/utkusaglm/ppo-LunarLander-v1"
+      },
+      {
+        "repo_id": "FollishBoi/ppo-LunarLander-v2-try3",
+        "revision": "fc5f3433d2da30cfb19e7d244de9cd16551b8196",
+        "license": null,
+        "source_reported": {
+          "mean": 293.97,
+          "std": 11.26,
+          "score": 282.71000000000004,
+          "raw": "293.97 +/- 11.26"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/FollishBoi/ppo-LunarLander-v2-try3"
+      },
+      {
+        "repo_id": "arampacha/LunarLander-v2-ppo-2",
+        "revision": "27649756d8551c346f834336b0eaff4ee9645c94",
+        "license": null,
+        "source_reported": {
+          "mean": 297.26,
+          "std": 14.96,
+          "score": 282.3,
+          "raw": "297.26 +/- 14.96"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/arampacha/LunarLander-v2-ppo-2"
+      },
+      {
+        "repo_id": "Kommunarus/ppo_rl-LunarLander-v2",
+        "revision": "d20d6e61c50ece811f9b3c664c9008dec06b3b55",
+        "license": null,
+        "source_reported": {
+          "mean": 289.97,
+          "std": 7.68,
+          "score": 282.29,
+          "raw": "289.97 +/- 7.68"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Kommunarus/ppo_rl-LunarLander-v2"
+      },
+      {
+        "repo_id": "dbarbedillo/ppo-LunarLander-v2-4_3",
+        "revision": "405cbbc55c48064a471f87045d757721ce65c8e4",
+        "license": null,
+        "source_reported": {
+          "mean": 299.29,
+          "std": 17.28,
+          "score": 282.01,
+          "raw": "299.29 +/- 17.28"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/dbarbedillo/ppo-LunarLander-v2-4_3"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 2",
+      "env": "Taxi-v3",
+      "library": "q-learning",
+      "min_result": 4,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "unfinity/q-Taxi-v3",
+        "revision": "dbc5fd2c236b9a6e4453473722041ceba422876d",
+        "license": null,
+        "source_reported": {
+          "mean": 12.0,
+          "std": 0.0,
+          "score": 12.0,
+          "raw": "12.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/unfinity/q-Taxi-v3"
+      },
+      {
+        "repo_id": "unfinity/q-Taxi-v3-bug",
+        "revision": "b0345ea7cde7663449fd5616da508987b4ba6fc6",
+        "license": null,
+        "source_reported": {
+          "mean": 12.0,
+          "std": 0.0,
+          "score": 12.0,
+          "raw": "12.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/unfinity/q-Taxi-v3-bug"
+      },
+      {
+        "repo_id": "tjscollins/q-Taxi-v3",
+        "revision": "4ade225f473958cde13961dd4af9cccd5977adeb",
+        "license": null,
+        "source_reported": {
+          "mean": 12.0,
+          "std": 0.0,
+          "score": 12.0,
+          "raw": "12.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/tjscollins/q-Taxi-v3"
+      },
+      {
+        "repo_id": "tjscollins/q-Taxi-v3-broken-eval-seed",
+        "revision": "66993356ebf5261309da0f03e40c0da667868b82",
+        "license": null,
+        "source_reported": {
+          "mean": 12.0,
+          "std": 0.0,
+          "score": 12.0,
+          "raw": "12.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/tjscollins/q-Taxi-v3-broken-eval-seed"
+      },
+      {
+        "repo_id": "DBusAI/q-Taxi-v3-v5",
+        "revision": "ef089645328fda129d85657386252a478b546849",
+        "license": null,
+        "source_reported": {
+          "mean": 11.75,
+          "std": 1.44,
+          "score": 10.31,
+          "raw": "11.75 +/- 1.44"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/q-Taxi-v3-v5"
+      },
+      {
+        "repo_id": "DBusAI/q-Taxi-v3-v4",
+        "revision": "4858f1af5fd8669a38e012d5aaecd1b2b9d9d89f",
+        "license": null,
+        "source_reported": {
+          "mean": 10.53,
+          "std": 1.39,
+          "score": 9.139999999999999,
+          "raw": "10.53 +/- 1.39"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/q-Taxi-v3-v4"
+      },
+      {
+        "repo_id": "muks/q-Taxi-v1_1000",
+        "revision": "fb68f6260e04cb98a67e922bae9260d34824f089",
+        "license": null,
+        "source_reported": {
+          "mean": 10.65,
+          "std": 2.37,
+          "score": 8.280000000000001,
+          "raw": "10.65 +/- 2.37"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/muks/q-Taxi-v1_1000"
+      },
+      {
+        "repo_id": "FreelancerFel/q-Taxi-v3-agg",
+        "revision": "6338a1376df90d6c052b342c4682d60a1aaf1324",
+        "license": null,
+        "source_reported": {
+          "mean": 9.2,
+          "std": 1.52,
+          "score": 7.68,
+          "raw": "9.20 +/- 1.52"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/FreelancerFel/q-Taxi-v3-agg"
+      },
+      {
+        "repo_id": "DBusAI/q-Taxi-v3-v3",
+        "revision": "7d9fdb5a73238ac0845439a004acffbeb2e995ce",
+        "license": null,
+        "source_reported": {
+          "mean": 10.29,
+          "std": 2.75,
+          "score": 7.539999999999999,
+          "raw": "10.29 +/- 2.75"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/q-Taxi-v3-v3"
+      },
+      {
+        "repo_id": "comodoro/q-Taxi-v3",
+        "revision": "781f8850d7b8e38eed4180924ed842c3cf244b0e",
+        "license": null,
+        "source_reported": {
+          "mean": 9.59,
+          "std": 2.21,
+          "score": 7.38,
+          "raw": "9.59 +/- 2.21"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/comodoro/q-Taxi-v3"
+      },
+      {
+        "repo_id": "DBusAI/q-Taxi-v3-v2",
+        "revision": "3d58df0206eb4d608109b4d91abd64806fa57f1a",
+        "license": null,
+        "source_reported": {
+          "mean": 9.12,
+          "std": 2.89,
+          "score": 6.229999999999999,
+          "raw": "9.12 +/- 2.89"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/q-Taxi-v3-v2"
+      },
+      {
+        "repo_id": "ntinosmg/q-Taxi-v3",
+        "revision": "d2661be4c270bddf499ff94137bdc3c085c5bd26",
+        "license": null,
+        "source_reported": {
+          "mean": 6.0,
+          "std": 0.0,
+          "score": 6.0,
+          "raw": "6.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ntinosmg/q-Taxi-v3"
+      },
+      {
+        "repo_id": "sayby/q-Taxi-v3",
+        "revision": "4237a25149a5d1d318568f5d129a2eea55eaaa48",
+        "license": null,
+        "source_reported": {
+          "mean": 7.66,
+          "std": 2.55,
+          "score": 5.11,
+          "raw": "7.66 +/- 2.55"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sayby/q-Taxi-v3"
+      },
+      {
+        "repo_id": "S-Sajad-Hosseini/q-Taxi-v3",
+        "revision": "1c2f5beb2b437bc1d08a149ffa2c999d73e198b2",
+        "license": null,
+        "source_reported": {
+          "mean": 5.0,
+          "std": 0.0,
+          "score": 5.0,
+          "raw": "5.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/S-Sajad-Hosseini/q-Taxi-v3"
+      },
+      {
+        "repo_id": "DBusAI/q-Taxi-v3-v1",
+        "revision": "3ce6226d2cc7d3ed380859f0078a10c89ec40402",
+        "license": null,
+        "source_reported": {
+          "mean": 7.8,
+          "std": 2.82,
+          "score": 4.98,
+          "raw": "7.80 +/- 2.82"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DBusAI/q-Taxi-v3-v1"
+      },
+      {
+        "repo_id": "linksaiyajin/q-Taxi-v3",
+        "revision": "40b8186cdbc3e0a35dd3e65f354a51d79e6dd3ab",
+        "license": null,
+        "source_reported": {
+          "mean": 7.52,
+          "std": 2.62,
+          "score": 4.8999999999999995,
+          "raw": "7.52 +/- 2.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/linksaiyajin/q-Taxi-v3"
+      },
+      {
+        "repo_id": "Patil/q-Taxi-v3",
+        "revision": "fd09fa1767831ba652e72a818ba288bf1d7e5225",
+        "license": null,
+        "source_reported": {
+          "mean": 7.52,
+          "std": 2.62,
+          "score": 4.8999999999999995,
+          "raw": "7.52 +/- 2.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Patil/q-Taxi-v3"
+      },
+      {
+        "repo_id": "mbertheau/hf-drl-course-2-q-Taxi-v3_1",
+        "revision": "e799b685e92035013dde2db9a7b9f4cc6bbd9922",
+        "license": null,
+        "source_reported": {
+          "mean": 7.52,
+          "std": 2.62,
+          "score": 4.8999999999999995,
+          "raw": "7.52 +/- 2.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mbertheau/hf-drl-course-2-q-Taxi-v3_1"
+      },
+      {
+        "repo_id": "ludsil/taxi",
+        "revision": "5c2cea1345ff11cf3d5d09fbf97518592b98b6a6",
+        "license": null,
+        "source_reported": {
+          "mean": 7.52,
+          "std": 2.62,
+          "score": 4.8999999999999995,
+          "raw": "7.52 +/- 2.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ludsil/taxi"
+      },
+      {
+        "repo_id": "Forkits/Taxi-v3",
+        "revision": "5663494ecd252db70bbce0ee4e052b2c786874cc",
+        "license": null,
+        "source_reported": {
+          "mean": 7.52,
+          "std": 2.62,
+          "score": 4.8999999999999995,
+          "raw": "7.52 +/- 2.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Forkits/Taxi-v3"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 3",
+      "env": "SpaceInvadersNoFrameskip-v4",
+      "library": "stable-baselines3",
+      "min_result": 200,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "NorbertRop/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "ea1173dd8926aee33f8ecca86a7d1fa432c4dd1d",
+        "license": null,
+        "source_reported": {
+          "mean": 6264.0,
+          "std": 3562.06,
+          "score": 2701.94,
+          "raw": "6264.00 +/- 3562.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/NorbertRop/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "Corianas/qrdqn-3frame-SpaceInvadersNoFrameskip-v4_3.loadbest",
+        "revision": "1e99f3c4174809bce75ce8a58fff649647b6dc29",
+        "license": null,
+        "source_reported": {
+          "mean": 4381.0,
+          "std": 2936.92,
+          "score": 1444.08,
+          "raw": "4381.00 +/- 2936.92"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Corianas/qrdqn-3frame-SpaceInvadersNoFrameskip-v4_3.loadbest"
+      },
+      {
+        "repo_id": "meln1k/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "c2cf7587b782cffae74ff7979a30b4009d5d4ccf",
+        "license": null,
+        "source_reported": {
+          "mean": 2581.5,
+          "std": 1151.96,
+          "score": 1429.54,
+          "raw": "2581.50 +/- 1151.96"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/meln1k/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "jackoyoungblood/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "9002e5b9fd8012b0d500144bf15a83fe8135d652",
+        "license": null,
+        "source_reported": {
+          "mean": 2441.5,
+          "std": 1153.35,
+          "score": 1288.15,
+          "raw": "2441.50 +/- 1153.35"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jackoyoungblood/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "rebolforces/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "cb8946e95017d3802143e98a707037432cffcc82",
+        "license": null,
+        "source_reported": {
+          "mean": 2053.0,
+          "std": 802.61,
+          "score": 1250.3899999999999,
+          "raw": "2053.00 +/- 802.61"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/rebolforces/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "nilllas/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "764982d56766667ec4744e6feb0e97155816291e",
+        "license": null,
+        "source_reported": {
+          "mean": 2059.5,
+          "std": 821.07,
+          "score": 1238.4299999999998,
+          "raw": "2059.50 +/- 821.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/nilllas/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "threite/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "6fed0b98c765592b1bc08e82ac017e2cb9ceb32e",
+        "license": null,
+        "source_reported": {
+          "mean": 1859.0,
+          "std": 671.8,
+          "score": 1187.2,
+          "raw": "1859.00 +/- 671.80"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/threite/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "sb3/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "39d3106d8878a6aff5693327d7907e8e3a2dee46",
+        "license": null,
+        "source_reported": {
+          "mean": 2169.0,
+          "std": 1108.3,
+          "score": 1060.7,
+          "raw": "2169.00 +/- 1108.30"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sb3/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "Corianas/qrdqn-3Frame-SpaceInvadersNoFrameskip_1.best",
+        "revision": "888b73d39eefc2ee5c7fffa2693e37a41671afad",
+        "license": null,
+        "source_reported": {
+          "mean": 1855.5,
+          "std": 869.41,
+          "score": 986.09,
+          "raw": "1855.50 +/- 869.41"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Corianas/qrdqn-3Frame-SpaceInvadersNoFrameskip_1.best"
+      },
+      {
+        "repo_id": "jacobthebanana/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "13ac5428de4c23eedf638719b658641b8e17ba65",
+        "license": null,
+        "source_reported": {
+          "mean": 1115.5,
+          "std": 194.85,
+          "score": 920.65,
+          "raw": "1115.50 +/- 194.85"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jacobthebanana/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "Chris1/qrdqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "6f1ac72d415684c01811ffeb21676b238264ee0a",
+        "license": null,
+        "source_reported": {
+          "mean": 1647.0,
+          "std": 742.05,
+          "score": 904.95,
+          "raw": "1647.00 +/- 742.05"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Chris1/qrdqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "thien1892/dqn-SpaceInvadersNoFrameskip-v4-2",
+        "revision": "aa0abb679801249bdb114a8e842120c04ca86856",
+        "license": null,
+        "source_reported": {
+          "mean": 1248.5,
+          "std": 359.13,
+          "score": 889.37,
+          "raw": "1248.50 +/- 359.13"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/thien1892/dqn-SpaceInvadersNoFrameskip-v4-2"
+      },
+      {
+        "repo_id": "mcaoun/dqn-spaceinvaders",
+        "revision": "b13b858a674ad46c54534c3c1c9cd8cf819e6b47",
+        "license": null,
+        "source_reported": {
+          "mean": 1603.0,
+          "std": 724.03,
+          "score": 878.97,
+          "raw": "1603.00 +/- 724.03"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mcaoun/dqn-spaceinvaders"
+      },
+      {
+        "repo_id": "iblub/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "f6af701ac6851e212720a7cfa144de940ec0a711",
+        "license": null,
+        "source_reported": {
+          "mean": 1415.0,
+          "std": 538.76,
+          "score": 876.24,
+          "raw": "1415.00 +/- 538.76"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/iblub/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "micheljperez/dqn-SpaceInvadersNoFrameskip-v4-2",
+        "revision": "048f3bb4af91ad2697743f2fa45061e20e57f371",
+        "license": null,
+        "source_reported": {
+          "mean": 1092.0,
+          "std": 250.8,
+          "score": 841.2,
+          "raw": "1092.00 +/- 250.80"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/micheljperez/dqn-SpaceInvadersNoFrameskip-v4-2"
+      },
+      {
+        "repo_id": "Corianas/qrdqn-3Frame-SpaceInvadersNoFrameskip_1",
+        "revision": "da19be6d69a31405f12664428a5f8f818eeb6b95",
+        "license": null,
+        "source_reported": {
+          "mean": 1582.0,
+          "std": 771.59,
+          "score": 810.41,
+          "raw": "1582.00 +/- 771.59"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Corianas/qrdqn-3Frame-SpaceInvadersNoFrameskip_1"
+      },
+      {
+        "repo_id": "bitcloud2/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "f73d1f9f7e5c325528198113e01e1400d2ce8cbb",
+        "license": null,
+        "source_reported": {
+          "mean": 1295.0,
+          "std": 492.1,
+          "score": 802.9,
+          "raw": "1295.00 +/- 492.10"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bitcloud2/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "Corianas/dqn-SpaceInvadersNoFrameskip-v4_2",
+        "revision": "02c9415dafe8767507e768fe7801420bf62001e0",
+        "license": null,
+        "source_reported": {
+          "mean": 1136.5,
+          "std": 372.43,
+          "score": 764.0699999999999,
+          "raw": "1136.50 +/- 372.43"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Corianas/dqn-SpaceInvadersNoFrameskip-v4_2"
+      },
+      {
+        "repo_id": "Nishant91/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "e3355ed3155005699f9acc15f51f5079effaab6e",
+        "license": null,
+        "source_reported": {
+          "mean": 942.5,
+          "std": 194.07,
+          "score": 748.4300000000001,
+          "raw": "942.50 +/- 194.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Nishant91/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      {
+        "repo_id": "erniechiew/dqn-SpaceInvadersNoFrameskip-v4",
+        "revision": "cf1f57295fbd47572043021341e85a1211334665",
+        "license": null,
+        "source_reported": {
+          "mean": 1021.5,
+          "std": 314.04,
+          "score": 707.46,
+          "raw": "1021.50 +/- 314.04"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/erniechiew/dqn-SpaceInvadersNoFrameskip-v4"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 4",
+      "env": "CartPole-v1",
+      "library": "reinforce",
+      "min_result": 350,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "devetle/Reinforce-CartPole-v1",
+        "revision": "ab2395fa29c6430361d34ddab97534e8c2e63ce9",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/devetle/Reinforce-CartPole-v1"
+      },
+      {
+        "repo_id": "epsil/Reinforce-cartpole",
+        "revision": "956f90a08b6fcc83b929297cb85d07d8b6e2bab7",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/epsil/Reinforce-cartpole"
+      },
+      {
+        "repo_id": "Guillaume63/Reinforce-cartpole",
+        "revision": "a4d6e2c2916d66eb98efcf37a1544eb1891d9d60",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Guillaume63/Reinforce-cartpole"
+      },
+      {
+        "repo_id": "igpaub/Reinforce-Cartpole-v1",
+        "revision": "3a946f81db4b126dcb11372d13fece009d436699",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/igpaub/Reinforce-Cartpole-v1"
+      },
+      {
+        "repo_id": "Guillaume63/Reinforce-cartpole_v1",
+        "revision": "e3638cdb7faa38a92b501bce0bdea003bf5cd8cb",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Guillaume63/Reinforce-cartpole_v1"
+      },
+      {
+        "repo_id": "liuxuefei01/CartPole",
+        "revision": "443e0702808b8be048441c59e6662f82b0e5e01f",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/liuxuefei01/CartPole"
+      },
+      {
+        "repo_id": "sun1638650145/Reinforce-CartPole-v1",
+        "revision": "4106bdde830005b5f3f8105b872187569bf8a2e4",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sun1638650145/Reinforce-CartPole-v1"
+      },
+      {
+        "repo_id": "meln1k/Reinforce-CartPole-v1",
+        "revision": "a296d37d470d180ece39f4c2db43e7e327134b1f",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/meln1k/Reinforce-CartPole-v1"
+      },
+      {
+        "repo_id": "bothrajat/CartPole",
+        "revision": "9cd4bfbb2cbef98f2ce6a3abb92ecc9c7da6ed57",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bothrajat/CartPole"
+      },
+      {
+        "repo_id": "jsalvatier/Reinforce-cartpole1",
+        "revision": "3e02220b3bc0708b12b8328e0e79945dc1d881f3",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jsalvatier/Reinforce-cartpole1"
+      },
+      {
+        "repo_id": "Chris1/reinforce-cartpole",
+        "revision": "b8fa140d930ebe5173b428c1d04c7de8812ddc91",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Chris1/reinforce-cartpole"
+      },
+      {
+        "repo_id": "AlbertShu/Reinforce-v1",
+        "revision": "cac953a1486ba7b17df6381c2f14656b64c562c8",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/AlbertShu/Reinforce-v1"
+      },
+      {
+        "repo_id": "reachrkr/Reinforce-Cartpole-v1",
+        "revision": "5e901b1cc5d8cced1aa5ac7d6a12f05ccb1f6f64",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/reachrkr/Reinforce-Cartpole-v1"
+      },
+      {
+        "repo_id": "BekirTaha/Reinforce-CartPole-v1",
+        "revision": "3f1beee6dfc2d399543df40912896b548b7858c8",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/BekirTaha/Reinforce-CartPole-v1"
+      },
+      {
+        "repo_id": "Alex-yang/Reinforce-v01",
+        "revision": "290879b88fef9c6c2153e322f285c0ca7f022dbe",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Alex-yang/Reinforce-v01"
+      },
+      {
+        "repo_id": "rebolforces/Reinforce-CartPole-v1-exp2",
+        "revision": "11b0e0780f64b05c5fb4ef1b9a38c76064a272bf",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/rebolforces/Reinforce-CartPole-v1-exp2"
+      },
+      {
+        "repo_id": "kingabzpro/Reinforce-CartPole-v1",
+        "revision": "2830484235a6818f6bef65a3b8ad4eb1ddc974c8",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/kingabzpro/Reinforce-CartPole-v1"
+      },
+      {
+        "repo_id": "aleks0309/Reinforce-CartPole",
+        "revision": "38233976cd6bc344c01b668311f067ca4412a1e2",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/aleks0309/Reinforce-CartPole"
+      },
+      {
+        "repo_id": "huijian222/Reinforce-simple-model-001",
+        "revision": "f22bfdebfa56bcb3f82ca2cdedf894400a39c629",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/huijian222/Reinforce-simple-model-001"
+      },
+      {
+        "repo_id": "CoreyMorris/Reinforce-cartpole-v1",
+        "revision": "eaf9a849f0f6ea11f67768a3ffa1390f0d7f14fb",
+        "license": null,
+        "source_reported": {
+          "mean": 500.0,
+          "std": 0.0,
+          "score": 500.0,
+          "raw": "500.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/CoreyMorris/Reinforce-cartpole-v1"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 4",
+      "env": "Pixelcopter-PLE-v0",
+      "library": "reinforce",
+      "min_result": 5,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "McCheng/Reinforce-Pixelcopter",
+        "revision": "43f1f85d43d2188bd48aca58f689dd86b391c0ea",
+        "license": null,
+        "source_reported": {
+          "mean": 570.2,
+          "std": 414.07,
+          "score": 156.13000000000005,
+          "raw": "570.20 +/- 414.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/McCheng/Reinforce-Pixelcopter"
+      },
+      {
+        "repo_id": "WilliamADSP/Reinforce-PixelCopter5",
+        "revision": "bfeab87634d39b9b95cd1fa4156143dd0b4c9b47",
+        "license": null,
+        "source_reported": {
+          "mean": 98.0,
+          "std": 0.0,
+          "score": 98.0,
+          "raw": "98.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/WilliamADSP/Reinforce-PixelCopter5"
+      },
+      {
+        "repo_id": "0xid/Reinforce-Pixelcopter-PLE-v0m",
+        "revision": "b3a572ab63f5d711aeb18b69f4ead44558052243",
+        "license": null,
+        "source_reported": {
+          "mean": 153.7,
+          "std": 74.49,
+          "score": 79.21,
+          "raw": "153.70 +/- 74.49"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/0xid/Reinforce-Pixelcopter-PLE-v0m"
+      },
+      {
+        "repo_id": "matolszew/Reinforce-PixelCopterV1",
+        "revision": "cda20307a630e6056a9298db7547289c4a764565",
+        "license": null,
+        "source_reported": {
+          "mean": 114.8,
+          "std": 36.91,
+          "score": 77.89,
+          "raw": "114.80 +/- 36.91"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/matolszew/Reinforce-PixelCopterV1"
+      },
+      {
+        "repo_id": "akghxhs55/reinforce-Pixelcopter-PLE-v0",
+        "revision": "ae6f2d8ecc6e79e9d97b2e57489e8d3280d4d233",
+        "license": null,
+        "source_reported": {
+          "mean": 122.1,
+          "std": 63.42,
+          "score": 58.67999999999999,
+          "raw": "122.10 +/- 63.42"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/akghxhs55/reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "smartbotfactory/Reinforce-PixelCopter",
+        "revision": "314e596347cbb6fd6b1febd00c702a12ae2ccbb3",
+        "license": null,
+        "source_reported": {
+          "mean": 90.1,
+          "std": 32.86,
+          "score": 57.239999999999995,
+          "raw": "90.10 +/- 32.86"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/smartbotfactory/Reinforce-PixelCopter"
+      },
+      {
+        "repo_id": "dungtd2403/Pixelcopter-PLE-v0",
+        "revision": "c95c44d5f26d5a6445c7be5546a71a1f59299f8c",
+        "license": null,
+        "source_reported": {
+          "mean": 57.0,
+          "std": 0.0,
+          "score": 57.0,
+          "raw": "57.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/dungtd2403/Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "jinhu2659/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "1d9ee44b35a83a6eb3607f66d27be8fa5ae21bc4",
+        "license": null,
+        "source_reported": {
+          "mean": 105.6,
+          "std": 51.69,
+          "score": 53.91,
+          "raw": "105.60 +/- 51.69"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jinhu2659/Reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "ankandrew/Reinforce-PixelCopter-v1",
+        "revision": "caa6c12080dfd0ff35b79f2f0edf6568e308801e",
+        "license": null,
+        "source_reported": {
+          "mean": 168.4,
+          "std": 116.34,
+          "score": 52.06,
+          "raw": "168.40 +/- 116.34"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ankandrew/Reinforce-PixelCopter-v1"
+      },
+      {
+        "repo_id": "mxbonn/reinforce-pixelcopter",
+        "revision": "d705a78562261bb8ab8271da35d878b221bd8359",
+        "license": null,
+        "source_reported": {
+          "mean": 116.1,
+          "std": 69.09,
+          "score": 47.00999999999999,
+          "raw": "116.10 +/- 69.09"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mxbonn/reinforce-pixelcopter"
+      },
+      {
+        "repo_id": "kingkw1/Reinforce-pixelcopter",
+        "revision": "d7c4a4e03ff3dc0d3906d6ac09b74971607ac46e",
+        "license": null,
+        "source_reported": {
+          "mean": 87.8,
+          "std": 43.14,
+          "score": 44.66,
+          "raw": "87.80 +/- 43.14"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/kingkw1/Reinforce-pixelcopter"
+      },
+      {
+        "repo_id": "KubiakJakub01/Pixelcopter-PLE-v0",
+        "revision": "2e756564725d3616bb27febfdf260be06ba2a4f5",
+        "license": null,
+        "source_reported": {
+          "mean": 72.9,
+          "std": 30.43,
+          "score": 42.470000000000006,
+          "raw": "72.90 +/- 30.43"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/KubiakJakub01/Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "avoroshilov/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "f459c960106e6d3cb51621a56b6618114d2c3bbd",
+        "license": null,
+        "source_reported": {
+          "mean": 71.5,
+          "std": 30.28,
+          "score": 41.22,
+          "raw": "71.50 +/- 30.28"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/avoroshilov/Reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "robinsk8a/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "a0fc12e2b63ae184efb3db227b88fdafc8b6ca88",
+        "license": null,
+        "source_reported": {
+          "mean": 98.6,
+          "std": 60.31,
+          "score": 38.28999999999999,
+          "raw": "98.60 +/- 60.31"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/robinsk8a/Reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "haanjack/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "07ba9e856968ae755ca12e2e34d318d946cd23f3",
+        "license": null,
+        "source_reported": {
+          "mean": 100.0,
+          "std": 64.25,
+          "score": 35.75,
+          "raw": "100.00 +/- 64.25"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/haanjack/Reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "PakanunNoa/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "70797db9aa6aedfef09b7a82d2f754e3cc782195",
+        "license": null,
+        "source_reported": {
+          "mean": 68.5,
+          "std": 32.79,
+          "score": 35.71,
+          "raw": "68.50 +/- 32.79"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/PakanunNoa/Reinforce-Pixelcopter-PLE-v0"
+      },
+      {
+        "repo_id": "adrienJeg/Reinforce-Pixelcopter-PLE-v0_local50k",
+        "revision": "85198292951fde659e5ca38fe492b2773bf69f91",
+        "license": null,
+        "source_reported": {
+          "mean": 101.2,
+          "std": 65.51,
+          "score": 35.69,
+          "raw": "101.20 +/- 65.51"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/adrienJeg/Reinforce-Pixelcopter-PLE-v0_local50k"
+      },
+      {
+        "repo_id": "giggling-squid/HF_DRL_U4_pixelcopter_reinforcepg",
+        "revision": "f4593c7a7730dd1352f6d06196baca8752de0259",
+        "license": null,
+        "source_reported": {
+          "mean": 184.6,
+          "std": 148.96,
+          "score": 35.639999999999986,
+          "raw": "184.60 +/- 148.96"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/giggling-squid/HF_DRL_U4_pixelcopter_reinforcepg"
+      },
+      {
+        "repo_id": "Liapunov/Reinforce-second",
+        "revision": "3f193ea883f3f6cc6673774de5ca50b9acf5e97b",
+        "license": null,
+        "source_reported": {
+          "mean": 96.7,
+          "std": 61.3,
+          "score": 35.400000000000006,
+          "raw": "96.70 +/- 61.30"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Liapunov/Reinforce-second"
+      },
+      {
+        "repo_id": "omarcevi/Reinforce-Pixelcopter-PLE-v0",
+        "revision": "5999d5f6033a6b833388ebb9e55ff72cc3b6d1e7",
+        "license": null,
+        "source_reported": {
+          "mean": 84.8,
+          "std": 49.4,
+          "score": 35.4,
+          "raw": "84.80 +/- 49.40"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/omarcevi/Reinforce-Pixelcopter-PLE-v0"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 5",
+      "env": "ML-Agents-SnowballTarget",
+      "library": "ml-agents",
+      "min_result": -100,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "sadikulfahim247/ppo-SnowballTarget",
+        "revision": "0265d3e98520c48aa2fddcc8dd7d0509ea1fc934",
+        "license": null,
+        "source_reported": {
+          "mean": 25.84,
+          "std": 2.12,
+          "score": 23.72,
+          "raw": "25.84 +/- 2.12"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sadikulfahim247/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "ThomasSimonini/ppo-SnowballTarget",
+        "revision": "528a69f42a8ccaf82041bfb2cb2b1741acb63ffc",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "sayby/ppo-SnowballTarget",
+        "revision": "de7f2e4b89874e6ac800c8d0ad576c953c3ec1d9",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sayby/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "Clawoo/ppo-SnowballTarget",
+        "revision": "1a037b4a7b68f97f4739dc533c10c337914bf04c",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Clawoo/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "AgentXXX/ppo-SnowballTarget",
+        "revision": "25f491f33260322f8cfe80c5b567adf38e64fb36",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/AgentXXX/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "rishipatel92/ppo-SnowballTarget101",
+        "revision": "f7090d115fe1dcd43ec44a340c875eb775e22d6f",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/rishipatel92/ppo-SnowballTarget101"
+      },
+      {
+        "repo_id": "jinghua2tang/ppo-SnowballTarget",
+        "revision": "3eb2244c28a2de14a2a0698fa2af67332570e78a",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jinghua2tang/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "dzegan/ppo-SnowballTarget",
+        "revision": "7fcbfec6725a9ead0ee0bc6c0222589eb3a87bd7",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/dzegan/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "0xid/ppo-SnowballTarget",
+        "revision": "d22255780527773c308d72b036cc1c266f32b657",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/0xid/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "CoreyMorris/ppo-SnowballTarget",
+        "revision": "6a3fdccac8b6bee9d1863dec7d9bb99df4080ada",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/CoreyMorris/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "sryu1/ppo-SnowballTarget",
+        "revision": "e965e1c69069628e09d0f4eac9adc18885b5770d",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sryu1/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "bitcloud2/ppo-SnowballTarget",
+        "revision": "36a60b2ba873225210b6e4b7e3dbdda72f62e7b3",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bitcloud2/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "eliotz/ppo-SnowballTarget",
+        "revision": "ff3da0ca6091d24f94ebeba2fdc0c3e04b8d8fec",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/eliotz/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "SatCat/ppo-SnowballTarget",
+        "revision": "31a2d07ed06af7edc30d6a2ae3d46d0befae218d",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/SatCat/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "jason1i/ppo-SnowballTarget",
+        "revision": "5f05d60a576af45ccbc9528dddbb529aa12bd8d2",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jason1i/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "andrei-saceleanu/ppo-SnowballTarget",
+        "revision": "d94e2760ac62464a260f72243723d5abc9de306d",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/andrei-saceleanu/ppo-SnowballTarget"
+      },
+      {
+        "repo_id": "mnavas/hf-rl-snowballv1",
+        "revision": "3fbe73e49b3bc23761445a0bca283a5114156ee7",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mnavas/hf-rl-snowballv1"
+      },
+      {
+        "repo_id": "tayfen/ppo_snowballtarget_baseline",
+        "revision": "cb10d22336411804d1464e639131958a74c516c1",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/tayfen/ppo_snowballtarget_baseline"
+      },
+      {
+        "repo_id": "RajMoodley/PPO-SnowballTarget",
+        "revision": "837035a5962c34e36a964fb815ee8bf30e92d5a9",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/RajMoodley/PPO-SnowballTarget"
+      },
+      {
+        "repo_id": "4mosot/ppo-SnowballTarget",
+        "revision": "b69d76850250bd69985c054b91c399d53549a386",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/4mosot/ppo-SnowballTarget"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 5",
+      "env": "ML-Agents-Pyramids",
+      "library": "ml-agents",
+      "min_result": -100,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "ThomasSimonini/MLAgents-Pyramids",
+        "revision": "e1808dcceb58e16b0fc323f4cbfc3cb7f012b3bd",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "unity/ML-Agents-Pyramids",
+        "revision": "6c3a2491ef4dd1820507381ee228b7aaabad6e35",
+        "license": "apache-2.0",
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/unity/ML-Agents-Pyramids"
+      },
+      {
+        "repo_id": "AlexChe/MLAgents-Pyramids",
+        "revision": "fb7365ed1a02e43e8481ab200b1c28a6aae7bb2a",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/AlexChe/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "Forkits/MLAgents-Pyramids",
+        "revision": "821914621c2c1f70cb158fc305fb93a954a165fa",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Forkits/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "QuickSilver007/MLAgents-Pyramids",
+        "revision": "255f58e693a3b5035865394cba5da292ab55434d",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/QuickSilver007/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "danielcfho/MLAgents-Pyramids",
+        "revision": "281fe24880a08e3a1900d91387abe378b7e51215",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/danielcfho/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "ra-XOr/Unity-Pyramids",
+        "revision": "eae27fb4ecde248ff3712d71a59ad1a094a75c75",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ra-XOr/Unity-Pyramids"
+      },
+      {
+        "repo_id": "Guillaume63/MLAgents-Pyramids",
+        "revision": "81aed39e173252524a2c8b208e8fe64a0290d04e",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Guillaume63/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "kingabzpro/MLAgents-Pyramids",
+        "revision": "17348538dbfdd494f794b179445baeb6c4ca5b33",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/kingabzpro/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "kingabzpro/MLAgents-Pyramids2",
+        "revision": "2aa810b8c48e3ce077485d75ade8c35588da63bf",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/kingabzpro/MLAgents-Pyramids2"
+      },
+      {
+        "repo_id": "a-doering/MLAgents-Pyramids",
+        "revision": "70ed60d203ba1a7936408253877d5e53255983d9",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/a-doering/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "epsil/testpyramidsrnd",
+        "revision": "5048e8878b61b5648ab7e84f4e03f69c5e483a60",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/epsil/testpyramidsrnd"
+      },
+      {
+        "repo_id": "ramonzaca/testpyramidsrnd",
+        "revision": "5f9a9dcfc911c464dd7aade90522b42d1bfc8cb6",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ramonzaca/testpyramidsrnd"
+      },
+      {
+        "repo_id": "pm390/pyramids",
+        "revision": "339bb22ad5220213155773e90d51c6082a61fa05",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/pm390/pyramids"
+      },
+      {
+        "repo_id": "ryanblak/testpyramidsrnd",
+        "revision": "be45b9c415a0c025c50e9351badb82c1a3d1e5f3",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ryanblak/testpyramidsrnd"
+      },
+      {
+        "repo_id": "meln1k/MLAgents-Pyramids",
+        "revision": "62edb6227cd0628b83a1df436d252323dc1b64e6",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/meln1k/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "infinitejoy/MLAgents-Pyramids",
+        "revision": "da96714b90e241e31bba2da36ac00688d5c7118e",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/infinitejoy/MLAgents-Pyramids"
+      },
+      {
+        "repo_id": "SusBioRes-UBC/testpyramidsrnd",
+        "revision": "4b37d21126655633b9f99747661e18c33e317d03",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/SusBioRes-UBC/testpyramidsrnd"
+      },
+      {
+        "repo_id": "croumegous/testpyramidsrnd",
+        "revision": "3589c1e1253abe07d9a438571c09aab58fd055d7",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/croumegous/testpyramidsrnd"
+      },
+      {
+        "repo_id": "alefarasin/testpyramidsrnd",
+        "revision": "a2d9c86da45e9b1464d189a008a0a3dc03641476",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/alefarasin/testpyramidsrnd"
+      }
+    ],
+    "explicitly_licensed_candidates": [
+      {
+        "repo_id": "unity/ML-Agents-Pyramids",
+        "revision": "6c3a2491ef4dd1820507381ee228b7aaabad6e35",
+        "license": "apache-2.0",
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/unity/ML-Agents-Pyramids"
+      }
+    ]
+  },
+  {
+    "requirement": {
+      "unit": "Unit 6",
+      "env": "PandaReachDense",
+      "library": "stable-baselines3",
+      "min_result": -3.5,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "caiAtSNU/a2c-PandaReachDense-v3",
+        "revision": "b7a95eec02875683a8132098f11051e4c192511d",
+        "license": null,
+        "source_reported": {
+          "mean": -0.12,
+          "std": 0.05,
+          "score": -0.16999999999999998,
+          "raw": "-0.12 +/- 0.05"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/caiAtSNU/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "gputrain/a2c-PandaReachDense-v3",
+        "revision": "9ff24967129800d942dd4d809b360db98a17189c",
+        "license": null,
+        "source_reported": {
+          "mean": -0.12,
+          "std": 0.05,
+          "score": -0.16999999999999998,
+          "raw": "-0.12 +/- 0.05"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/gputrain/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "kowalsky/a2c-PandaReachDense-v3",
+        "revision": "c2eadb9010b89806739badf87ef0838e68ea04ed",
+        "license": null,
+        "source_reported": {
+          "mean": -0.13,
+          "std": 0.05,
+          "score": -0.18,
+          "raw": "-0.13 +/- 0.05"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/kowalsky/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "jake-walker/a2c-PandaReachDense-v3",
+        "revision": "a6569f6376e76cb2143805b4b0abb7825559b612",
+        "license": null,
+        "source_reported": {
+          "mean": -0.13,
+          "std": 0.06,
+          "score": -0.19,
+          "raw": "-0.13 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jake-walker/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "Mtc2/a2c-PandaReachDense-v3",
+        "revision": "43b498120bcb56c60caab5cdfd0da4c85b3cef27",
+        "license": null,
+        "source_reported": {
+          "mean": -0.13,
+          "std": 0.07,
+          "score": -0.2,
+          "raw": "-0.13 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Mtc2/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "StefanoCaloni/a2c-PandaReachDense-v3",
+        "revision": "7a2647b46edcbb5931eaafb4912e40b41859ace8",
+        "license": null,
+        "source_reported": {
+          "mean": -0.12,
+          "std": 0.08,
+          "score": -0.2,
+          "raw": "-0.12 +/- 0.08"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/StefanoCaloni/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "vinben007/a2c-PandaReachDense-v3",
+        "revision": "3f8bd26f644136bce54f4e24cb894423ce27b232",
+        "license": null,
+        "source_reported": {
+          "mean": -0.14,
+          "std": 0.06,
+          "score": -0.2,
+          "raw": "-0.14 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/vinben007/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "BenLearningRL/a2c-PandaReachDense-v3",
+        "revision": "349750f7319b08b117dd671ddf6b657edd91aa1a",
+        "license": null,
+        "source_reported": {
+          "mean": -0.14,
+          "std": 0.06,
+          "score": -0.2,
+          "raw": "-0.14 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/BenLearningRL/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "andrew-ye/a2c-PandaReachDense-v3",
+        "revision": "77e54d0661e1701523b51342fcec4fcc3b92f1a8",
+        "license": null,
+        "source_reported": {
+          "mean": -0.14,
+          "std": 0.06,
+          "score": -0.2,
+          "raw": "-0.14 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/andrew-ye/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "diepala/a2c-PandaReachDense-v3",
+        "revision": "90edf8c906e9a2340c94f1acd82b3f1d91aefdeb",
+        "license": null,
+        "source_reported": {
+          "mean": -0.13,
+          "std": 0.07,
+          "score": -0.2,
+          "raw": "-0.13 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/diepala/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "jameswatanabegoogle2024/a2c-123",
+        "revision": "4ae279e01cea3bf53a9a7a99731c181045e0dd30",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.06,
+          "score": -0.21,
+          "raw": "-0.15 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jameswatanabegoogle2024/a2c-123"
+      },
+      {
+        "repo_id": "mathreader/a2c-PandaReachDense-v3",
+        "revision": "b01f6f624d8a7fb6962da330fd5555f0fa25cdb6",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.06,
+          "score": -0.21,
+          "raw": "-0.15 +/- 0.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mathreader/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "samzoozi/a2c-PandaReachDense-v3",
+        "revision": "83e7269da73786f0a95e504d23d3821d61dc5dd9",
+        "license": null,
+        "source_reported": {
+          "mean": -0.14,
+          "std": 0.07,
+          "score": -0.21000000000000002,
+          "raw": "-0.14 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/samzoozi/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "lbkzman/a2c-PandaReachDense-v3",
+        "revision": "41da04c952723b01a989c6bfa43ce9f06bd9b65f",
+        "license": null,
+        "source_reported": {
+          "mean": -0.16,
+          "std": 0.05,
+          "score": -0.21000000000000002,
+          "raw": "-0.16 +/- 0.05"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/lbkzman/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "AmirH98/a2c-PandaReachDense-v3",
+        "revision": "420e4581a70e0e3bc75612ac3e9fdc23b3f561bd",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.07,
+          "score": -0.22,
+          "raw": "-0.15 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/AmirH98/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "adutchscotsman/a2c-PandaReachDense-v3",
+        "revision": "45481ee70ea8709371b827fc5ebc96c815de1de6",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.07,
+          "score": -0.22,
+          "raw": "-0.15 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/adutchscotsman/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "SungJinD/a2c-PandaReachDense-v3",
+        "revision": "ee606e06d538c95bda9f55e8a2a53e59e9b372c8",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.07,
+          "score": -0.22,
+          "raw": "-0.15 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/SungJinD/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "Pongsathorn/a2c-PandaReachDense-v3",
+        "revision": "47f79a8c1ff20e771bccf43dcc173a7dfa6b0e80",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.07,
+          "score": -0.22,
+          "raw": "-0.15 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Pongsathorn/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "minindu-liya99/a2c-PandaReachDense-v3",
+        "revision": "b2cc68b98ea904774bf533cbc534f92d33189319",
+        "license": null,
+        "source_reported": {
+          "mean": -0.15,
+          "std": 0.07,
+          "score": -0.22,
+          "raw": "-0.15 +/- 0.07"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/minindu-liya99/a2c-PandaReachDense-v3"
+      },
+      {
+        "repo_id": "Nataniella/TD3-PandaReachDense-v3",
+        "revision": "2f8aa26e9e49bac1c0049557108b9a0b96c119b7",
+        "license": null,
+        "source_reported": {
+          "mean": -0.13,
+          "std": 0.09,
+          "score": -0.22,
+          "raw": "-0.13 +/- 0.09"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Nataniella/TD3-PandaReachDense-v3"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  },
+  {
+    "requirement": {
+      "unit": "Unit 7",
+      "env": "ML-Agents-SoccerTwos",
+      "library": "ml-agents",
+      "min_result": -100,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "javadian/poca-SoccerTwos",
+        "revision": "a4f7855de2676e5d48e4ddea97fa064b50d521e0",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/javadian/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "unity/MLAgents-SoccerTwos",
+        "revision": "13db931a6c1d3c8136aa2bb6b476c46d8b7d4681",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/unity/MLAgents-SoccerTwos"
+      },
+      {
+        "repo_id": "ThomasSimonini/ML-Agents-SoccerTwos-SuperBad",
+        "revision": "57f9ac30d98628cbdf6e3fa3bd72314c1975d6c2",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/ML-Agents-SoccerTwos-SuperBad"
+      },
+      {
+        "repo_id": "ThomasSimonini/ML-Agents-SoccerTwos-Bad",
+        "revision": "e56fb989aff883a45d254c3b5702c24ddd39b022",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/ML-Agents-SoccerTwos-Bad"
+      },
+      {
+        "repo_id": "ThomasSimonini/ML-Agents-SoccerTwos-Medium",
+        "revision": "c7cec3bebad80a45f87cbbae6b27e9d7095951c0",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/ML-Agents-SoccerTwos-Medium"
+      },
+      {
+        "repo_id": "ThomasSimonini/ML-Agents-SoccerTwos-Good",
+        "revision": "f7bdd309107509fec121b5cd5dca66aca8dce7be",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ThomasSimonini/ML-Agents-SoccerTwos-Good"
+      },
+      {
+        "repo_id": "rahul-t-p/poca-SoccerTwos",
+        "revision": "067500ce53c3495b2df0652001e1f60e3b8a8842",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/rahul-t-p/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "scronberg/poca-SoccerTwos",
+        "revision": "1f66e9c9a517b6d904044dff472c35964200af55",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/scronberg/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "stevaras2/poca-SoccerTwos",
+        "revision": "8ec59ba19593bcca9e1c93836fecb1ba3062d70f",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/stevaras2/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "toinsson/poca-SoccerTwos_1",
+        "revision": "b9cec491b6c9fb9f2169eb32bfe1231203fd4ae4",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/toinsson/poca-SoccerTwos_1"
+      },
+      {
+        "repo_id": "NoNameFound/poca-SoccerTwos",
+        "revision": "dce6cb4c131072b2ddf58258332f8132347f6469",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/NoNameFound/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "Iamvincent/poca-SoccerTwos",
+        "revision": "11cb15b54df0e8fdeb819086a5cbfe91a31d6512",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Iamvincent/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "rootacess/poca-SoccerTwos",
+        "revision": "65028e6f8a1e51f251dc7be8238732a42f4eaaec",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/rootacess/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "chqmatteo/poca-SoccerTwos",
+        "revision": "537cc4b85124e46dc49747fee9c22a40521b67d8",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/chqmatteo/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "marik0/poca-SoccerTwos-DaniRojas",
+        "revision": "6c80e0341745a6fca8cad40f843a440e3f8164b1",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/marik0/poca-SoccerTwos-DaniRojas"
+      },
+      {
+        "repo_id": "Lakoc/poca-SoccerTwos",
+        "revision": "924e0971e869ae94e28485ec39975301d8fa9f2f",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Lakoc/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "akanametov/MLAgents-SoccerTwos",
+        "revision": "04d1bd61d2f70d2335d2f8c5d216ca2c5cbe5164",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/akanametov/MLAgents-SoccerTwos"
+      },
+      {
+        "repo_id": "keshan/poca-SoccerTwos",
+        "revision": "094460a81ff02f0354589f16040a083402c9436e",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/keshan/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "cmenasse/poca-SoccerTwos",
+        "revision": "f47d9ce70fd155baa150ca88ac6b0dca248e1370",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/cmenasse/poca-SoccerTwos"
+      },
+      {
+        "repo_id": "bitcloud2/SoccerTwos",
+        "revision": "9699161adf86c2bc896fc99060428b0e68894dda",
+        "license": null,
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bitcloud2/SoccerTwos"
+      }
+    ],
+    "explicitly_licensed_candidates": [
+      {
+        "repo_id": "QuickSilver007/rlv2unit7_cpu1_poca-SoccerTwos",
+        "revision": "2135298e3b7948bef6f4f3ca016cdb8bc15accc4",
+        "license": "mit",
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/QuickSilver007/rlv2unit7_cpu1_poca-SoccerTwos"
+      },
+      {
+        "repo_id": "pushkin05/MLAgents-SoccerTwos",
+        "revision": "12afe6e06a7942a3284c91a48fee103630ddedf4",
+        "license": "cc",
+        "source_reported": null,
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/pushkin05/MLAgents-SoccerTwos"
+      }
+    ]
+  },
+  {
+    "requirement": {
+      "unit": "Unit 8 PI",
+      "env": "LunarLander-v2",
+      "library": "deep-rl-course",
+      "min_result": -500,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "Kentris/ppo-LunarLander-v2_2",
+        "revision": "a6e9233a32c3fe1adfa5ef75a30e7b15d1f88378",
+        "license": null,
+        "source_reported": {
+          "mean": 301.94,
+          "std": 18.74,
+          "score": 283.2,
+          "raw": "301.94 +/- 18.74"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Kentris/ppo-LunarLander-v2_2"
+      },
+      {
+        "repo_id": "micdestefano/micppo-LunarLander-v2-unit8-part1",
+        "revision": "bf0bcc1e2f9e3c2ff5bbc78659bf02c40bde00c8",
+        "license": null,
+        "source_reported": {
+          "mean": 301.97,
+          "std": 19.65,
+          "score": 282.32000000000005,
+          "raw": "301.97 +/- 19.65"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/micdestefano/micppo-LunarLander-v2-unit8-part1"
+      },
+      {
+        "repo_id": "chandc/ppo-LunarLander-v2-10M-lro-5e-3",
+        "revision": "d88070851a438a90e2431c7e91b7a3ebe85a42d5",
+        "license": null,
+        "source_reported": {
+          "mean": 283.2,
+          "std": 16.26,
+          "score": 266.94,
+          "raw": "283.20 +/- 16.26"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/chandc/ppo-LunarLander-v2-10M-lro-5e-3"
+      },
+      {
+        "repo_id": "igpaub/ppo-LunarLander-v2",
+        "revision": "c21f8249e1d25c610539aebb28782b08f956a38a",
+        "license": null,
+        "source_reported": {
+          "mean": 281.02,
+          "std": 18.62,
+          "score": 262.4,
+          "raw": "281.02 +/- 18.62"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/igpaub/ppo-LunarLander-v2"
+      },
+      {
+        "repo_id": "avoroshilov/ppo-LunarLander-v2_u8p1",
+        "revision": "a9b31967bf958a7860b149abc8ef9e442b89029f",
+        "license": null,
+        "source_reported": {
+          "mean": 277.42,
+          "std": 22.19,
+          "score": 255.23000000000002,
+          "raw": "277.42 +/- 22.19"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/avoroshilov/ppo-LunarLander-v2_u8p1"
+      },
+      {
+        "repo_id": "utyug1/ppo-LunarLander-v2",
+        "revision": "43acdc07711bd860f70639a023b51055f0698210",
+        "license": null,
+        "source_reported": {
+          "mean": 271.06,
+          "std": 21.0,
+          "score": 250.06,
+          "raw": "271.06 +/- 21.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/utyug1/ppo-LunarLander-v2"
+      },
+      {
+        "repo_id": "janzw/ppo-unit8-LunarLander-v6",
+        "revision": "b42b360f5be0555235d3d1bc85637d0a0fc64e18",
+        "license": null,
+        "source_reported": {
+          "mean": 269.29,
+          "std": 21.46,
+          "score": 247.83,
+          "raw": "269.29 +/- 21.46"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/janzw/ppo-unit8-LunarLander-v6"
+      },
+      {
+        "repo_id": "mihirdeo16/ppo-lunarLander-v1",
+        "revision": "bcc1cd73630ec2af214c2e1a824499e04f1233ef",
+        "license": "apache-2.0",
+        "source_reported": {
+          "mean": 269.92,
+          "std": 27.37,
+          "score": 242.55,
+          "raw": "269.92 +/- 27.37"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mihirdeo16/ppo-lunarLander-v1"
+      },
+      {
+        "repo_id": "huanvo88/ppo-LunarLander-v2-unit8",
+        "revision": "db7722a1f0d5c509b5d492e46a401dd0bcbdf70c",
+        "license": null,
+        "source_reported": {
+          "mean": 277.29,
+          "std": 38.87,
+          "score": 238.42000000000002,
+          "raw": "277.29 +/- 38.87"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/huanvo88/ppo-LunarLander-v2-unit8"
+      },
+      {
+        "repo_id": "sgoodfriend/ppo-clr-LunarLander-v2",
+        "revision": "a3e6d94ca650297789f57a0288d14d0e172c5ce2",
+        "license": null,
+        "source_reported": {
+          "mean": 251.74,
+          "std": 17.34,
+          "score": 234.4,
+          "raw": "251.74 +/- 17.34"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/sgoodfriend/ppo-clr-LunarLander-v2"
+      },
+      {
+        "repo_id": "bguisard/PPO-cleanrl-LunarLander-v2",
+        "revision": "2373f942c28d6ee823fb5c9519895251650a4905",
+        "license": null,
+        "source_reported": {
+          "mean": 259.86,
+          "std": 27.65,
+          "score": 232.21,
+          "raw": "259.86 +/- 27.65"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bguisard/PPO-cleanrl-LunarLander-v2"
+      },
+      {
+        "repo_id": "gmojko/ppo-fs-LunarLander-v2-2",
+        "revision": "782e8629357cad1a0dd10613354aef0655ea2a6f",
+        "license": null,
+        "source_reported": {
+          "mean": 250.46,
+          "std": 23.15,
+          "score": 227.31,
+          "raw": "250.46 +/- 23.15"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/gmojko/ppo-fs-LunarLander-v2-2"
+      },
+      {
+        "repo_id": "draziert/LunarLander-v2-ppo-scratch-v2",
+        "revision": "d828d310bffdca94de90e7bdc772b91087cadeef",
+        "license": null,
+        "source_reported": {
+          "mean": 250.26,
+          "std": 36.82,
+          "score": 213.44,
+          "raw": "250.26 +/- 36.82"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/draziert/LunarLander-v2-ppo-scratch-v2"
+      },
+      {
+        "repo_id": "Farbum/PPO_Lunar_Lander",
+        "revision": "958cf565081eecd8d526c77e76be315079bc16fa",
+        "license": null,
+        "source_reported": {
+          "mean": 213.83,
+          "std": 3.18,
+          "score": 210.65,
+          "raw": "213.83 +/- 3.18"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Farbum/PPO_Lunar_Lander"
+      },
+      {
+        "repo_id": "Lew/ppo-LunarLander-v2custom",
+        "revision": "6e4ccf6daaf356ffdef8215dcb3c645025a4429c",
+        "license": null,
+        "source_reported": {
+          "mean": 230.81,
+          "std": 20.92,
+          "score": 209.89,
+          "raw": "230.81 +/- 20.92"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Lew/ppo-LunarLander-v2custom"
+      },
+      {
+        "repo_id": "Zaleks/ppo2-LunarLander-v2",
+        "revision": "aa17819f41e7d04ad317d1f4c87420e360064bcd",
+        "license": null,
+        "source_reported": {
+          "mean": 267.01,
+          "std": 70.33,
+          "score": 196.68,
+          "raw": "267.01 +/- 70.33"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Zaleks/ppo2-LunarLander-v2"
+      },
+      {
+        "repo_id": "J3/PPO-Lunar-trial",
+        "revision": "56497610b57da6ab3fbb85d20177336cc651700a",
+        "license": null,
+        "source_reported": {
+          "mean": 263.55,
+          "std": 75.91,
+          "score": 187.64000000000001,
+          "raw": "263.55 +/- 75.91"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/J3/PPO-Lunar-trial"
+      },
+      {
+        "repo_id": "ByteExplorer/LunarLander-v2",
+        "revision": "d9518e2eb59133c2668bf67f706ba849b7d38748",
+        "license": null,
+        "source_reported": {
+          "mean": 226.96,
+          "std": 41.61,
+          "score": 185.35000000000002,
+          "raw": "226.96 +/- 41.61"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ByteExplorer/LunarLander-v2"
+      },
+      {
+        "repo_id": "patonw/cleanppo-LunarLander-v2",
+        "revision": "79c3ebc0ec42534ae52a133e64afdf965f112a69",
+        "license": null,
+        "source_reported": {
+          "mean": 252.98,
+          "std": 69.66,
+          "score": 183.32,
+          "raw": "252.98 +/- 69.66"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/patonw/cleanppo-LunarLander-v2"
+      },
+      {
+        "repo_id": "chandc/ppo-LunarLander-v2-1M-lro-5e-3",
+        "revision": "19df908a9bb41a37a5873fd561fffac72080b307",
+        "license": null,
+        "source_reported": {
+          "mean": 246.08,
+          "std": 67.2,
+          "score": 178.88,
+          "raw": "246.08 +/- 67.20"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/chandc/ppo-LunarLander-v2-1M-lro-5e-3"
+      }
+    ],
+    "explicitly_licensed_candidates": [
+      {
+        "repo_id": "mihirdeo16/ppo-lunarLander-v1",
+        "revision": "bcc1cd73630ec2af214c2e1a824499e04f1233ef",
+        "license": "apache-2.0",
+        "source_reported": {
+          "mean": 269.92,
+          "std": 27.37,
+          "score": 242.55,
+          "raw": "269.92 +/- 27.37"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/mihirdeo16/ppo-lunarLander-v1"
+      }
+    ]
+  },
+  {
+    "requirement": {
+      "unit": "Unit 8 PII",
+      "env": "doom_health_gathering_supreme",
+      "library": "sample-factory",
+      "min_result": 5,
+      "best_result": 0,
+      "best_model_id": "",
+      "passed_": false
+    },
+    "candidates_scanned": 1000,
+    "scope": "Up to 1000 matching repositories; not a verified global ranking",
+    "candidates": [
+      {
+        "repo_id": "edbeeching/doom_health_gathering_supreme_2222",
+        "revision": "56cffabd46790a2625d2216355cbd3ff98aa7665",
+        "license": null,
+        "source_reported": {
+          "mean": 67.0,
+          "std": 0.0,
+          "score": 67.0,
+          "raw": "67.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/edbeeching/doom_health_gathering_supreme_2222"
+      },
+      {
+        "repo_id": "edbeeching/doom_health_gathering_supreme_3333",
+        "revision": "f402fad4b43170563dac73cdb75696ea3f6e9f04",
+        "license": null,
+        "source_reported": {
+          "mean": 66.0,
+          "std": 0.0,
+          "score": 66.0,
+          "raw": "66.00 +/- 0.00"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/edbeeching/doom_health_gathering_supreme_3333"
+      },
+      {
+        "repo_id": "Antiraedus/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "473b8d3c5b711cdd500cea93a011606429ad4a31",
+        "license": null,
+        "source_reported": {
+          "mean": 20.92,
+          "std": 0.25,
+          "score": 20.67,
+          "raw": "20.92 +/- 0.25"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Antiraedus/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "NathanS-HuggingFace/VizDoom-Health-Gathering",
+        "revision": "dd2db76198b253e547507fdafc3d832fb76b34c2",
+        "license": null,
+        "source_reported": {
+          "mean": 20.44,
+          "std": 1.69,
+          "score": 18.75,
+          "raw": "20.44 +/- 1.69"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/NathanS-HuggingFace/VizDoom-Health-Gathering"
+      },
+      {
+        "repo_id": "Max100ce/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "78e845164721f1ba9b6f35a10d5a091bb0f96f49",
+        "license": null,
+        "source_reported": {
+          "mean": 20.29,
+          "std": 2.06,
+          "score": 18.23,
+          "raw": "20.29 +/- 2.06"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Max100ce/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "ecemisildar/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "42ca3f22339a2e6577394e2940b654787809da82",
+        "license": null,
+        "source_reported": {
+          "mean": 19.94,
+          "std": 2.24,
+          "score": 17.700000000000003,
+          "raw": "19.94 +/- 2.24"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/ecemisildar/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "Rolo/doom_health_w128-epw64-r32_b4096-2b",
+        "revision": "203ab28c468c5563845d2415b1a61faeb4480924",
+        "license": null,
+        "source_reported": {
+          "mean": 19.77,
+          "std": 2.36,
+          "score": 17.41,
+          "raw": "19.77 +/- 2.36"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Rolo/doom_health_w128-epw64-r32_b4096-2b"
+      },
+      {
+        "repo_id": "chenoi/deepRL8-2-last",
+        "revision": "8d9183798efc9175bd55c9a9341a0cfc071da718",
+        "license": null,
+        "source_reported": {
+          "mean": 19.76,
+          "std": 2.52,
+          "score": 17.240000000000002,
+          "raw": "19.76 +/- 2.52"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/chenoi/deepRL8-2-last"
+      },
+      {
+        "repo_id": "97jmlr/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "bd19609ed92399638fdb21627182ee6936af6334",
+        "license": null,
+        "source_reported": {
+          "mean": 19.88,
+          "std": 3.38,
+          "score": 16.5,
+          "raw": "19.88 +/- 3.38"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/97jmlr/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "juanmi1234/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "5b5eb5722439a0b4453bcc0ee2ef1016afcaaca8",
+        "license": null,
+        "source_reported": {
+          "mean": 19.83,
+          "std": 3.52,
+          "score": 16.31,
+          "raw": "19.83 +/- 3.52"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/juanmi1234/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "PabloTa/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "de1f89c0daf2c94bfd95810383e531c66d515de7",
+        "license": null,
+        "source_reported": {
+          "mean": 19.01,
+          "std": 2.72,
+          "score": 16.290000000000003,
+          "raw": "19.01 +/- 2.72"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/PabloTa/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "stevaras2/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "91b30e8a58bee6905a18d11ea87ad45f4f1480b7",
+        "license": null,
+        "source_reported": {
+          "mean": 19.73,
+          "std": 3.8,
+          "score": 15.93,
+          "raw": "19.73 +/- 3.80"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/stevaras2/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "DhruvAwasthi/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "745ce4bbac58c06624d3dbbed7d777abfb827ee0",
+        "license": null,
+        "source_reported": {
+          "mean": 18.2,
+          "std": 2.86,
+          "score": 15.34,
+          "raw": "18.20 +/- 2.86"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/DhruvAwasthi/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "Roberto/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "5498eecea2793f1d7ebe4d74500c076564c09a7a",
+        "license": null,
+        "source_reported": {
+          "mean": 19.19,
+          "std": 4.01,
+          "score": 15.180000000000001,
+          "raw": "19.19 +/- 4.01"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/Roberto/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "bguisard/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "e90704695613edf3f1a29d7c699e22fba810c974",
+        "license": null,
+        "source_reported": {
+          "mean": 18.75,
+          "std": 3.84,
+          "score": 14.91,
+          "raw": "18.75 +/- 3.84"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/bguisard/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "chavicoski/vizdoom_health_gathering_supreme",
+        "revision": "eeb5b73453cb8433e311ee5ce0942c4158ee0d82",
+        "license": null,
+        "source_reported": {
+          "mean": 18.9,
+          "std": 4.08,
+          "score": 14.819999999999999,
+          "raw": "18.90 +/- 4.08"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/chavicoski/vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "eolang/DRL-vizdoome_health_gathering_supreme",
+        "revision": "ad5f7dfa10268627d46b3f68186d2e659f53ccfb",
+        "license": null,
+        "source_reported": {
+          "mean": 18.61,
+          "std": 4.52,
+          "score": 14.09,
+          "raw": "18.61 +/- 4.52"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/eolang/DRL-vizdoome_health_gathering_supreme"
+      },
+      {
+        "repo_id": "dn-gh/rl_course_vizdoom_health_gathering_supreme_2",
+        "revision": "98b6a449f1fa4effcb872e95f0788172da3a74c5",
+        "license": null,
+        "source_reported": {
+          "mean": 17.66,
+          "std": 3.7,
+          "score": 13.96,
+          "raw": "17.66 +/- 3.70"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/dn-gh/rl_course_vizdoom_health_gathering_supreme_2"
+      },
+      {
+        "repo_id": "jakubgajski/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "291a37025cdca86641c5e00e6feb8cdf6572ceb4",
+        "license": null,
+        "source_reported": {
+          "mean": 18.37,
+          "std": 4.7,
+          "score": 13.670000000000002,
+          "raw": "18.37 +/- 4.70"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/jakubgajski/rl_course_vizdoom_health_gathering_supreme"
+      },
+      {
+        "repo_id": "arrandi/rl_course_vizdoom_health_gathering_supreme",
+        "revision": "ff55cc31e07e11ce70de0557c662566a778c9a6f",
+        "license": null,
+        "source_reported": {
+          "mean": 18.04,
+          "std": 4.66,
+          "score": 13.379999999999999,
+          "raw": "18.04 +/- 4.66"
+        },
+        "locally_verified": false,
+        "course_eligibility_for_reuse": "not established",
+        "url": "https://huggingface.co/arrandi/rl_course_vizdoom_health_gathering_supreme"
+      }
+    ],
+    "explicitly_licensed_candidates": []
+  }
+]

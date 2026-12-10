@@ -1,0 +1,127 @@
+{
+  "_id": "64d72fa45f4814f7c31818bb",
+  "id": "caiAtSNU/a2c-PandaReachDense-v3",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "stable-baselines3",
+  "tags": [
+    "stable-baselines3",
+    "PandaReachDense-v3",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 2,
+  "likes": 0,
+  "modelId": "caiAtSNU/a2c-PandaReachDense-v3",
+  "author": "caiAtSNU",
+  "sha": "b7a95eec02875683a8132098f11051e4c192511d",
+  "lastModified": "2023-08-12T07:12:46.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "A2C",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "PandaReachDense-v3",
+            "type": "PandaReachDense-v3"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "-0.12 +/- 0.05",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "library_name": "stable-baselines3",
+    "tags": [
+      "PandaReachDense-v3",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "stable-baselines3"
+    ],
+    "model-index": [
+      {
+        "name": "A2C",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "PandaReachDense-v3",
+              "type": "PandaReachDense-v3"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "-0.12 +/- 0.05",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3.zip"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/_stable_baselines3_version"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/data"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/policy.optimizer.pth"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/policy.pth"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/pytorch_variables.pth"
+    },
+    {
+      "rfilename": "a2c-PandaReachDense-v3/system_info.txt"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "results.json"
+    },
+    {
+      "rfilename": "vec_normalize.pkl"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2023-08-12T07:07:16.000Z",
+  "usedStorage": 200633
+}

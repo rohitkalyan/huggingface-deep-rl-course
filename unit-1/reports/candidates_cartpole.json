@@ -1,0 +1,7802 @@
+[
+  {
+    "_id": "6b1ac36a5bd94a657cf312c5",
+    "id": "funxyz2/Reinforce-CartPole-v1",
+    "author": "funxyz2",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "399.80 +/- 153.93",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-10T15:21:24.000Z",
+    "likes": 1,
+    "trendingScore": 1,
+    "private": false,
+    "sha": "34c7f49d29203f7932cc35273684d6400050d094",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-12-10T15:21:14.000Z",
+    "modelId": "funxyz2/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62bee42aab5deb3ab78ce21f",
+    "id": "osanseviero/Reinforce-CartPole",
+    "author": "osanseviero",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "111.40 +/- 8.09",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-01T12:10:31.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "54e54c849afaf6ba32489bdc2d676d93468f410d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-01T12:10:18.000Z",
+    "modelId": "osanseviero/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c10806cda862bea042c1ff",
+    "id": "workRL/reinforcement",
+    "author": "workRL",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforcement",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "103.50 +/- 49.92",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T03:08:03.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f181d7096b981af1656c17d0a1d627edd86f10bf",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T03:07:50.000Z",
+    "modelId": "workRL/reinforcement",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c1131d60edb2dd77655d04",
+    "id": "devetle/Reinforce-CartPole-v1",
+    "author": "devetle",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T04:09:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ab2395fa29c6430361d34ddab97534e8c2e63ce9",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T03:55:09.000Z",
+    "modelId": "devetle/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c1b0c499c6c7738a5e0450",
+    "id": "epsil/Reinforce-cartpole",
+    "author": "epsil",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T15:08:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "956f90a08b6fcc83b929297cb85d07d8b6e2bab7",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T15:07:48.000Z",
+    "modelId": "epsil/Reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c1fd10212e6696bbffe0ee",
+    "id": "trtd56/Reinforce-cartpole-v1",
+    "author": "trtd56",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "109.00 +/- 10.07",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T20:33:33.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ad4296044f50c6cde2cf9aa0c0fa3c5afcca3d14",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T20:33:20.000Z",
+    "modelId": "trtd56/Reinforce-cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c3884546712ccc3e6272c6",
+    "id": "coledie/reinforce-CartPole-v1",
+    "author": "coledie",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "273.60 +/- 40.64",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-05T01:27:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9251f71a951e9fee579d78536cde0395761c8bb9",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-05T00:39:33.000Z",
+    "modelId": "coledie/reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c43bea1f45e8bdb2b28955",
+    "id": "a-doering/Reinforce-CartPole-v1",
+    "author": "a-doering",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "66.70 +/- 37.66",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-05T13:26:11.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "fb706d618d673ed7553123e4909aa758a63b7462",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-05T13:26:02.000Z",
+    "modelId": "a-doering/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c4799d154b420cb079dfbb",
+    "id": "pm390/Reinforce-catpole-01",
+    "author": "pm390",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-catpole-01",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "45.40 +/- 10.58",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-05T17:49:27.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "58ba4dff8aba0cda53c75c3eb20b755af6990a2e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-05T17:49:17.000Z",
+    "modelId": "pm390/Reinforce-catpole-01",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c587213a3a0bcf113e94b6",
+    "id": "Guillaume63/Reinforce-cartpole",
+    "author": "Guillaume63",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T13:06:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a4d6e2c2916d66eb98efcf37a1544eb1891d9d60",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-06T12:59:13.000Z",
+    "modelId": "Guillaume63/Reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c5f963d91ea73c0dad5d89",
+    "id": "Forkits/Reinforce-CartPole",
+    "author": "Forkits",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "95.30 +/- 33.98",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-07T20:30:43.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9e715bf54b7010263400d3b38a997c5893fa0eaf",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-06T21:06:43.000Z",
+    "modelId": "Forkits/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c6eac854a6f363131b8908",
+    "id": "mmazuecos/Reinforce-CartPole-v1",
+    "author": "mmazuecos",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "78.00 +/- 15.28",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-07T14:16:52.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "dcb58f273e6d98fea97745e064c88a1833ef26cd",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-07T14:16:40.000Z",
+    "modelId": "mmazuecos/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c7c6778efaa280219ddaf6",
+    "id": "igpaub/Reinforce-Cartpole-v1",
+    "author": "igpaub",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Cartpole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T05:54:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3a946f81db4b126dcb11372d13fece009d436699",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-08T05:53:59.000Z",
+    "modelId": "igpaub/Reinforce-Cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c82caaa9db9af239861770",
+    "id": "Guillaume63/Reinforce-cartpole_v1",
+    "author": "Guillaume63",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole_v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T13:10:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e3638cdb7faa38a92b501bce0bdea003bf5cd8cb",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-08T13:10:02.000Z",
+    "modelId": "Guillaume63/Reinforce-cartpole_v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c880c105305b3e46b835a0",
+    "id": "ramonzaca/Reinforce-CartPole-v1",
+    "author": "ramonzaca",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "491.20 +/- 26.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T21:55:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0be3db77d0299d3152b06cbadb01f92dc625d5dd",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-08T19:08:49.000Z",
+    "modelId": "ramonzaca/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c8f8351a6892949315a745",
+    "id": "liuxuefei01/CartPole",
+    "author": "liuxuefei01",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "CartPole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-09T03:38:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "443e0702808b8be048441c59e6662f82b0e5e01f",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-09T03:38:29.000Z",
+    "modelId": "liuxuefei01/CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cc4f11994b70ed9842817c",
+    "id": "AdiKompella/Reinforce-CartPole",
+    "author": "AdiKompella",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "276.70 +/- 57.60",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-11T16:26:05.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "c6161f3490d363db9485a8311d939cb96382814d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-11T16:25:53.000Z",
+    "modelId": "AdiKompella/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cc50dfabd6e726e4224d28",
+    "id": "ianspektor/reinforce-CartPole-v1",
+    "author": "ianspektor",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "359.42 +/- 89.49",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-11T17:36:19.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1b63684dddf1e32e134838fcb66adb5180485540",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-11T16:33:35.000Z",
+    "modelId": "ianspektor/reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cdecf7342b1d5dab9228fc",
+    "id": "AntiSquid/Reinforce-model-666",
+    "author": "AntiSquid",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-model-666",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "117.10 +/- 4.85",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-12T21:52:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a3907ad00565bd44b89c1d8c8c778871f92ecc2b",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-12T21:51:51.000Z",
+    "modelId": "AntiSquid/Reinforce-model-666",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cfc20580c9d4ceb2fee2d0",
+    "id": "sun1638650145/Reinforce-CartPole-v1",
+    "author": "sun1638650145",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-14T07:13:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4106bdde830005b5f3f8105b872187569bf8a2e4",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-14T07:13:09.000Z",
+    "modelId": "sun1638650145/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d06e36fb896639b29af75f",
+    "id": "meln1k/Reinforce-CartPole-v1",
+    "author": "meln1k",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-14T22:01:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a296d37d470d180ece39f4c2db43e7e327134b1f",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-14T19:27:50.000Z",
+    "modelId": "meln1k/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d58808b6ced8fbf3963c31",
+    "id": "bothrajat/CartPole",
+    "author": "bothrajat",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "CartPole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-18T16:19:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9cd4bfbb2cbef98f2ce6a3abb92ecc9c7da6ed57",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-18T16:19:20.000Z",
+    "modelId": "bothrajat/CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d7ba508edc52b363392110",
+    "id": "auriolar/Reinformce-CartPole-v1",
+    "author": "auriolar",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinformce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "47.00 +/- 7.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-20T08:18:32.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "02a82045839d2ebe142e6b2c58ce3cc24f7d4665",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-20T08:18:24.000Z",
+    "modelId": "auriolar/Reinformce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d818f243df7719860d3a6b",
+    "id": "dbarbedillo/Reinforce-CartPole-v1",
+    "author": "dbarbedillo",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "206.40 +/- 10.86",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-20T15:02:21.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ea24b89b89632ce8ec9006b63a0cc0ca06b3a3ed",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-20T15:02:10.000Z",
+    "modelId": "dbarbedillo/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d96f0e39a1c86eec70121f",
+    "id": "masterdezign/reinforce-CartPole-v1",
+    "author": "masterdezign",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "173.30 +/- 30.20",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-21T15:22:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "89c173aff385b8f13596ef0828805cf118d7cee5",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-21T15:21:50.000Z",
+    "modelId": "masterdezign/reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d9f222054779ae469f5652",
+    "id": "jsalvatier/Reinforce-cartpole1",
+    "author": "jsalvatier",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-22T00:41:21.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3e02220b3bc0708b12b8328e0e79945dc1d881f3",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-22T00:41:06.000Z",
+    "modelId": "jsalvatier/Reinforce-cartpole1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62dc71564e5b927494d71f5d",
+    "id": "SusBioRes-UBC/Reinforce-CarPole1",
+    "author": "SusBioRes-UBC",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CarPole1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "457.70 +/- 61.60",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-23T22:08:38.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "360d5630f6598e92ca466705ee07be9c3253b4a1",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-23T22:08:22.000Z",
+    "modelId": "SusBioRes-UBC/Reinforce-CarPole1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62dd2bb372d4eea1787bec26",
+    "id": "Chris1/reinforce-cartpole",
+    "author": "Chris1",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-cartpole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-24T11:23:41.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b8fa140d930ebe5173b428c1d04c7de8812ddc91",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-24T11:23:31.000Z",
+    "modelId": "Chris1/reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ded94c520a9fae78bcb690",
+    "id": "heriopaz/Reinforce-CartPole-v1",
+    "author": "heriopaz",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "459.10 +/- 75.15",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-25T17:56:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "75b94b484bd17bde8d3f15cfc0b3ba357924b238",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-25T17:56:28.000Z",
+    "modelId": "heriopaz/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62df01afa8ccfacec7136c00",
+    "id": "AdoubleLen/Reinforce",
+    "author": "AdoubleLen",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "93.20 +/- 24.82",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-25T21:10:49.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ab44f69fb9a7059f35dde2c6b62d643dd0cff5e0",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-25T20:48:47.000Z",
+    "modelId": "AdoubleLen/Reinforce",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62dff0222ee97cdcf96d8e5b",
+    "id": "AlexChe/Reinforce-0",
+    "author": "AlexChe",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "56.30 +/- 17.82",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-26T13:46:20.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "41e59d4b88d9d7f6a59ea41b3a970c150a65a49e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-26T13:46:10.000Z",
+    "modelId": "AlexChe/Reinforce-0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e167cf02a6c13e46774495",
+    "id": "mariastull/Reinforce-1",
+    "author": "mariastull",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.90 +/- 1.81",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-27T16:29:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0f7125433fd037fbf8fb1c946515d7861f03332c",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-27T16:29:03.000Z",
+    "modelId": "mariastull/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e2554c5c0c84966afa861b",
+    "id": "AlbertShu/Reinforce-v0",
+    "author": "AlbertShu",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "99.30 +/- 29.54",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-28T09:22:30.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4962d8b9248c46715a710acf33f65671daf80f29",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-28T09:22:20.000Z",
+    "modelId": "AlbertShu/Reinforce-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e260c129fa53b8979f53cb",
+    "id": "jianzhnie/Reinforce-CartPole-v1",
+    "author": "jianzhnie",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "81.61 +/- 7.99",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-28T13:59:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1765737962e164c32384e9bed1b5ab34606e01c7",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-28T10:11:13.000Z",
+    "modelId": "jianzhnie/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e28e3ef15e7fce909a92f1",
+    "id": "Dugerij/Reinforce-cartpoleModel",
+    "author": "Dugerij",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpoleModel",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "49.30 +/- 10.99",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-28T13:25:26.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4603ac92444f65671400f531dd7429a065314942",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-28T13:25:18.000Z",
+    "modelId": "Dugerij/Reinforce-cartpoleModel",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e3c3c9f3b208e2aed0a5a7",
+    "id": "AlbertShu/Reinforce-v1",
+    "author": "AlbertShu",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-29T11:26:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "cac953a1486ba7b17df6381c2f14656b64c562c8",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-29T11:26:01.000Z",
+    "modelId": "AlbertShu/Reinforce-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e66bb64c610ac61c982ae9",
+    "id": "Kinahem/Reinforce-0",
+    "author": "Kinahem",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.80 +/- 5.58",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T11:47:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bc57aa40de93c9335e2a3d6f92555bd6a79b3ed4",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T11:47:02.000Z",
+    "modelId": "Kinahem/Reinforce-0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e6705df5c72d78b538bd67",
+    "id": "Kinahem/Reinforce-1",
+    "author": "Kinahem",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "18.30 +/- 7.93",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T12:07:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f9f44dbecf821bddcb7a7fa3f3de13b36b0c908d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T12:06:53.000Z",
+    "modelId": "Kinahem/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e673c9b6edddd98c4ec72f",
+    "id": "QuickSilver007/Reinforce-CartPole-v1",
+    "author": "QuickSilver007",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "123.40 +/- 12.38",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T12:21:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "de51e0f2d89079533bbffc9d5189e0e4cf6a8c32",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T12:21:29.000Z",
+    "modelId": "QuickSilver007/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e675f98f1207daab80d844",
+    "id": "Kinahem/Reinforce-2",
+    "author": "Kinahem",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-2",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "456.90 +/- 91.48",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T12:59:38.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6e638666a6860245196ac9a3ba8fea27608398f2",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T12:30:49.000Z",
+    "modelId": "Kinahem/Reinforce-2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e67d6bbd18c96bb92bc0bd",
+    "id": "Kinahem/Reinforce-3",
+    "author": "Kinahem",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-3",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "471.20 +/- 86.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T13:02:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "eb0ce5ab2687ced2a73bdd2c89f5ec897092c231",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T13:02:35.000Z",
+    "modelId": "Kinahem/Reinforce-3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e737927bcdffbec95e92e0",
+    "id": "reachrkr/Cartpole-v1",
+    "author": "reachrkr",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Cartpole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "40.00 +/- 18.57",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-01T02:16:58.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e6b6d199eb3c4d50c114ce6878b61ec6fa7aa4c3",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T02:16:50.000Z",
+    "modelId": "reachrkr/Cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e7380866628e4e1154ae53",
+    "id": "reachrkr/Reinforce-Cartpole-v1",
+    "author": "reachrkr",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Cartpole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-14T01:43:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5e901b1cc5d8cced1aa5ac7d6a12f05ccb1f6f64",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T02:18:48.000Z",
+    "modelId": "reachrkr/Reinforce-Cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e7dd03270cc23975a39ad6",
+    "id": "turhancan97/Reinforce-1",
+    "author": "turhancan97",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "98.30 +/- 25.19",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-01T14:02:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4018a890d5c7221183508e15635028450aa97a17",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T14:02:43.000Z",
+    "modelId": "turhancan97/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e8e83417f45e603c6342ff",
+    "id": "th1s1s1t/Reinforce-cartbole-v1",
+    "author": "th1s1s1t",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartbole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "255.40 +/- 10.01",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-02T09:07:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8ecbe97a689d1c3fbadd5e6c7f13d9c708defe45",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-02T09:02:44.000Z",
+    "modelId": "th1s1s1t/Reinforce-cartbole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e90164553de55859d0edc7",
+    "id": "spacestar1705/Reinforce-CartPole-v1",
+    "author": "spacestar1705",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "92.70 +/- 7.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-02T10:58:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a53ba34fb1683450485ff40cbb7dcb701e15b20f",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-02T10:50:12.000Z",
+    "modelId": "spacestar1705/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62eca0062a90e036d840646c",
+    "id": "Saraswati/ppo-CartPole-v1",
+    "author": "Saraswati",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "41.90 +/- 9.87",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-12T14:34:55.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a59ec7ae17ee424f14740494f33ed414cbc36f29",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-05T04:43:50.000Z",
+    "modelId": "Saraswati/ppo-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ef5ea39e244e269868e7fd",
+    "id": "btsas/Reinforce-cartpole",
+    "author": "btsas",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "98.60 +/- 33.04",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-07T06:43:47.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1ee1e0082a64c4b964d1636919069d89e0ba9c33",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-07T06:41:39.000Z",
+    "modelId": "btsas/Reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f3660c202e7c18b0d67d38",
+    "id": "BekirTaha/Reinforce-CartPole-v1",
+    "author": "BekirTaha",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-10T10:20:26.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3f1beee6dfc2d399543df40912896b548b7858c8",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-10T08:02:20.000Z",
+    "modelId": "BekirTaha/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f414ce5586d13c86356c92",
+    "id": "alefarasin/Reinforce-CartPole-v1",
+    "author": "alefarasin",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "66.80 +/- 22.83",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-10T20:28:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "aae85f2e241cf32bdc76d88a680af0b2f81ed73d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-10T20:27:58.000Z",
+    "modelId": "alefarasin/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f54d9f111c3c34eb6bf232",
+    "id": "andres-hsn/Reinforce-AndresV0",
+    "author": "andres-hsn",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-AndresV0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "64.50 +/- 5.39",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-11T18:47:14.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "540af65368e634080507b272440b240b5cb0037e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-11T18:42:39.000Z",
+    "modelId": "andres-hsn/Reinforce-AndresV0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f77fa314fce4746712192a",
+    "id": "yogeshkulkarni/Reinforce-CartPole-v1",
+    "author": "yogeshkulkarni",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "54.50 +/- 6.42",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-13T10:41:25.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "345a6790dc8cca3dca731f19bffea955403b1577",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-13T10:40:35.000Z",
+    "modelId": "yogeshkulkarni/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62fe14f77a4e53610af85298",
+    "id": "Alex-yang/Reinforce-v01",
+    "author": "Alex-yang",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-v01",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-18T10:35:27.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "290879b88fef9c6c2153e322f285c0ca7f022dbe",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-18T10:31:19.000Z",
+    "modelId": "Alex-yang/Reinforce-v01",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ffcc883dd57dbf52455868",
+    "id": "Mahmoud7/Reinforce-CartPole8",
+    "author": "Mahmoud7",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole8",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "40.10 +/- 14.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-19T19:22:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ff0ab202b7ab8e97edba4b3e9c8002f1768f29a8",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-19T17:46:48.000Z",
+    "modelId": "Mahmoud7/Reinforce-CartPole8",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63049b9f41387c7f11768b40",
+    "id": "kws/Reinforce-2000steps",
+    "author": "kws",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-2000steps",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "213.70 +/- 9.52",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-23T09:21:17.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "7d2650599cd6459de4a13481492f56cff10bf938",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-23T09:19:27.000Z",
+    "modelId": "kws/Reinforce-2000steps",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6304a5559aef62c4013d4da8",
+    "id": "kws/Reinforce-Cartpolev1",
+    "author": "kws",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Cartpolev1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "316.50 +/- 22.55",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-23T10:01:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "fad2d6c80925781116bac4eb4042db8220ac3f89",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-23T10:00:53.000Z",
+    "modelId": "kws/Reinforce-Cartpolev1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63067064df993a789e680fc4",
+    "id": "dvalbuena1/Reinforce-CartPole",
+    "author": "dvalbuena1",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "209.20 +/- 17.72",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-24T18:41:30.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a119054327c4c99b9431ff114ed84e0e479adb8e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-24T18:39:32.000Z",
+    "modelId": "dvalbuena1/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630a2443faaea618ebc1c1cf",
+    "id": "danieladejumo/Reinforce-CartPole-v1",
+    "author": "danieladejumo",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "83.20 +/- 44.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-27T14:05:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ba4b9eff30204906cf3398a375bc5d9e5dc5d42e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-27T14:03:47.000Z",
+    "modelId": "danieladejumo/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630aebab450a9475bd1b45b7",
+    "id": "rebolforces/Reinforce-CartPole-v1-baseline",
+    "author": "rebolforces",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1-baseline",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "215.80 +/- 39.04",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-28T04:16:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a4fc0693f884794d14adcc709e782f2a0e23c4b1",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-28T04:14:35.000Z",
+    "modelId": "rebolforces/Reinforce-CartPole-v1-baseline",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630af8da11f1044516734ad7",
+    "id": "rebolforces/Reinforce-CartPole-v1-exp1",
+    "author": "rebolforces",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1-exp1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "458.90 +/- 80.57",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-28T05:11:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5f62b193b80ca506ecda80176ef9cddedadb9ffa",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-28T05:10:50.000Z",
+    "modelId": "rebolforces/Reinforce-CartPole-v1-exp1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630afe9e4bee441367b7716e",
+    "id": "rebolforces/Reinforce-CartPole-v1-exp2",
+    "author": "rebolforces",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1-exp2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-28T05:35:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "11b0e0780f64b05c5fb4ef1b9a38c76064a272bf",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-28T05:35:26.000Z",
+    "modelId": "rebolforces/Reinforce-CartPole-v1-exp2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630c7f2981ef9b1772a9efe7",
+    "id": "kingabzpro/Reinforce-CartPole-v1",
+    "author": "kingabzpro",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-29T08:58:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2830484235a6818f6bef65a3b8ad4eb1ddc974c8",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-29T08:56:09.000Z",
+    "modelId": "kingabzpro/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630cb597467bc15dec819a08",
+    "id": "AliMMZ/Reinforce-model1000",
+    "author": "AliMMZ",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-model1000",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "87.00 +/- 31.38",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-29T12:48:31.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b46eefa2366da264c55a453482ef4a1ea22a02d6",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-29T12:48:23.000Z",
+    "modelId": "AliMMZ/Reinforce-model1000",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630dfafc8df86f1e5becad9d",
+    "id": "jcmc/reinforce-carpole-op",
+    "author": "jcmc",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-carpole-op",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "81.40 +/- 25.41",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-30T11:58:30.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "eb80f85c94586a02d2e129c4871a9326677cb19d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-30T11:56:44.000Z",
+    "modelId": "jcmc/reinforce-carpole-op",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630f949ddd31b2a8dbe429a4",
+    "id": "Shivus/cartpole",
+    "author": "Shivus",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "cartpole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "139.50 +/- 32.14",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-31T17:07:14.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3ef6532bf88f3877fb1acf6c3833c7831ddbb86f",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-31T17:04:29.000Z",
+    "modelId": "Shivus/cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6310c04561cab0446e4a54d9",
+    "id": "butchland/Reinforce-Cartpole-v1",
+    "author": "butchland",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Cartpole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "95.80 +/- 22.48",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-01T14:40:46.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2aab1b70561e9a9fab698344e75bd418f87856a6",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-01T14:23:01.000Z",
+    "modelId": "butchland/Reinforce-Cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63118e1abc152fa3e815c1f9",
+    "id": "jaybeeja/Reinforce-CartPole",
+    "author": "jaybeeja",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "74.00 +/- 26.02",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-02T05:02:17.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "658b6fe5df1ddd5f25e29725a8a71a3ef61ce129",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-02T05:01:14.000Z",
+    "modelId": "jaybeeja/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6313cb6b3ef0644e256a1055",
+    "id": "danieladejumo/test_model",
+    "author": "danieladejumo",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "test_model",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "209.20 +/- 97.11",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-03T23:12:53.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a01c74b11e98d3ccf657ef5b0a03e45de27269d5",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-03T21:47:23.000Z",
+    "modelId": "danieladejumo/test_model",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63165e75e06cb6c5c428d1e9",
+    "id": "curt-tigges/Reinforce-Cartpole",
+    "author": "curt-tigges",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Cartpole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "72.60 +/- 13.69",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-05T20:40:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d1107d2ee438d1fd4abc7307fac35102de998233",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-05T20:39:17.000Z",
+    "modelId": "curt-tigges/Reinforce-Cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63166b7ef5e32157c5201e29",
+    "id": "Adapting/Reinforce",
+    "author": "Adapting",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "153.00 +/- 9.80",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-05T21:36:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4db86beea3b65326b56d9ff850da39a4dec2abfd",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-05T21:34:54.000Z",
+    "modelId": "Adapting/Reinforce",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "631df5f77beada30465ab77f",
+    "id": "unfinity/Reinforce-CartPole-v1",
+    "author": "unfinity",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "463.35 +/- 98.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-11T14:55:25.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e353ea3e2943ea40ad2afeea7c5640760fae4516",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-11T14:51:35.000Z",
+    "modelId": "unfinity/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "631f0ca6e488fcef857b976d",
+    "id": "aleks0309/Reinforce-CartPole",
+    "author": "aleks0309",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-12T11:29:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "38233976cd6bc344c01b668311f067ca4412a1e2",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-12T10:40:38.000Z",
+    "modelId": "aleks0309/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632163568c0da827c72e8156",
+    "id": "huijian222/Reinforce-simple-model-001",
+    "author": "huijian222",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-simple-model-001",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-14T05:37:19.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f22bfdebfa56bcb3f82ca2cdedf894400a39c629",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-14T05:15:02.000Z",
+    "modelId": "huijian222/Reinforce-simple-model-001",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6321fec4a418a789a2399e07",
+    "id": "jcastanyo/Reinforce-CP-v0",
+    "author": "jcastanyo",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CP-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "62.30 +/- 30.18",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-14T16:19:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4b06013e40c5172a3963d5f0e65149c75dd2235b",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-14T16:18:12.000Z",
+    "modelId": "jcastanyo/Reinforce-CP-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632211722c2436c310fa8b62",
+    "id": "jcastanyo/Reinforce-CP-v1",
+    "author": "jcastanyo",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CP-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "103.90 +/- 33.33",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-14T18:09:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2e0c9854c4476a4a6acb14c9c9c7ef96ec626b11",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-14T17:37:54.000Z",
+    "modelId": "jcastanyo/Reinforce-CP-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6322979e7bb41a713db1c766",
+    "id": "xusysh/Reinforce-test-1",
+    "author": "xusysh",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-test-1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "462.70 +/- 92.29",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-15T03:12:25.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ed2aef2d22dc0f8e74746e9ea82cf91833e1a4c7",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-15T03:10:22.000Z",
+    "modelId": "xusysh/Reinforce-test-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63259c7addb9ff68f466aaf9",
+    "id": "Eksperymenty/Reinforce-CartPole-v1",
+    "author": "Eksperymenty",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "445.10 +/- 56.96",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-17T10:09:00.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "93a39bfb4b9dbea91ec48b4b5b5b66cea23c7be1",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-17T10:07:54.000Z",
+    "modelId": "Eksperymenty/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632630f05cf955bfbbe335aa",
+    "id": "anechaev/Reinforce-U5CartPole",
+    "author": "anechaev",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-U5CartPole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "46.40 +/- 7.76",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-17T20:43:09.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "16b5c0009f8ee0167f51e2a0ed4f46c2fd7e653e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-17T20:41:20.000Z",
+    "modelId": "anechaev/Reinforce-U5CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632c8b576bcb864974cfa69d",
+    "id": "CoreyMorris/Reinforce-cartpole-v1",
+    "author": "CoreyMorris",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-22T16:21:40.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "eaf9a849f0f6ea11f67768a3ffa1390f0d7f14fb",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-22T16:20:39.000Z",
+    "modelId": "CoreyMorris/Reinforce-cartpole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632f332e34c562cb1d358394",
+    "id": "rram12/reinforce-cartpole",
+    "author": "rram12",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-cartpole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-24T16:42:14.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "575f67fa7991bf59493fd8c2fb6dba34503ca6cb",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-24T16:41:18.000Z",
+    "modelId": "rram12/reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63302e60f242a8532b72fe47",
+    "id": "rram12/reinforce-CartPole-v1",
+    "author": "rram12",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-25T10:33:17.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b3c627108f85a648492926e7ddc08780a46046fd",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-25T10:33:04.000Z",
+    "modelId": "rram12/reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "633271e26eae0bb0a0205108",
+    "id": "Ricardmc99/Reinforce-CartPole-v1",
+    "author": "Ricardmc99",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "90.30 +/- 49.35",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-27T03:46:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bf7d1e9a66f236b69b6dc5d0c7cdd9795862c1df",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-27T03:45:38.000Z",
+    "modelId": "Ricardmc99/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6332f68ca652574b0ceb41e7",
+    "id": "WasuratS/Reinforce-cartpole",
+    "author": "WasuratS",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "72.90 +/- 16.52",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-27T13:11:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a39699fb620d296b883f838320c71b9a0b046070",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-27T13:11:40.000Z",
+    "modelId": "WasuratS/Reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6333b81773c07e8aebb5e66f",
+    "id": "michael20at/Reinforce-01",
+    "author": "michael20at",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-01",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "104.90 +/- 110.59",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-28T02:58:34.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f9e4e42cde9a9262b0ff8ce2eae2eee76ff6d9c1",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-28T02:57:27.000Z",
+    "modelId": "michael20at/Reinforce-01",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6335f76a17cccb7421bc46d4",
+    "id": "matemato/Reinforce-cartpole",
+    "author": "matemato",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "96.80 +/- 19.03",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-29T19:53:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "33bcd2bddadffc200618fa1a5538f14460160171",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-29T19:52:10.000Z",
+    "modelId": "matemato/Reinforce-cartpole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6335f8f62db86a181ccc976b",
+    "id": "matemato/Reinforce-cartpole_2",
+    "author": "matemato",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole_2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-29T19:59:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "95d9b3c17be147425c40558f71012dc726602ecd",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-29T19:58:46.000Z",
+    "modelId": "matemato/Reinforce-cartpole_2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63392447322880a11fe885f5",
+    "id": "FIT17/Reinforce-CartPole-v1",
+    "author": "FIT17",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "127.50 +/- 35.97",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-02T05:41:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "33afb6b16408c827bab7d6faa77de1c3bd9f5e3a",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-02T05:40:23.000Z",
+    "modelId": "FIT17/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "633e7cda9c5b0b2e2408fbdf",
+    "id": "phunguyen01/Reinforce-cartpolev1",
+    "author": "phunguyen01",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpolev1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "52.80 +/- 15.64",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-06T07:07:52.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9a28e173e7ac47ef76cbcd8086eac8fc437e2bae",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-06T06:59:38.000Z",
+    "modelId": "phunguyen01/Reinforce-cartpolev1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63401ee9a18b735c74e804b2",
+    "id": "kaiolae/Reinforce-1",
+    "author": "kaiolae",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "117.50 +/- 10.45",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-07T12:44:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0b6bb7e06d2ec2550f81fec00ab2b4479243a83b",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-07T12:43:21.000Z",
+    "modelId": "kaiolae/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6344d2774143f38ac40483ca",
+    "id": "Alt41r/Pytorch_reinforcement",
+    "author": "Alt41r",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pytorch_reinforcement",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "465.30 +/- 104.10",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-11T02:38:57.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "43718789100d196cd22f13596c0e5f82b0a82329",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-11T02:18:31.000Z",
+    "modelId": "Alt41r/Pytorch_reinforcement",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63482a8c0744c555b628d3ca",
+    "id": "shuojiang/Reinforce-CartPole-v1",
+    "author": "shuojiang",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "71.30 +/- 30.34",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-13T15:12:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "714a81018945e54c44778e544847fbba9cc36a4b",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-13T15:11:08.000Z",
+    "modelId": "shuojiang/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "634cb3e9a5d4e109c6af3b5b",
+    "id": "Chris1/Reinforce-mod",
+    "author": "Chris1",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-mod",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-17T01:46:37.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "93f1029a6a5a297827727055f805c1b96d8decd8",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-17T01:46:17.000Z",
+    "modelId": "Chris1/Reinforce-mod",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "634d102b3235c618626aea0e",
+    "id": "hezzze/Reinforce-CartPole-v1",
+    "author": "hezzze",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "52.10 +/- 10.64",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-17T08:21:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f95b84fc3eb6a7c9df06fd52ff6fdb4886ca8e99",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-17T08:19:55.000Z",
+    "modelId": "hezzze/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6351083885bdb764f6aa0586",
+    "id": "auriolar/Reinforce-CartPole-v1",
+    "author": "auriolar",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "161.70 +/- 52.53",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-20T08:37:22.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6a62f3702f4b126cfb6bcc01f0ed4b0f190c521e",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-20T08:35:04.000Z",
+    "modelId": "auriolar/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "635841031d66b442317c1117",
+    "id": "JJRohan/Reinforce-CartPole",
+    "author": "JJRohan",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "37.20 +/- 16.28",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-25T20:07:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e439e6db8a85a931e175fbd51d2935e5e0b28278",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-25T20:03:15.000Z",
+    "modelId": "JJRohan/Reinforce-CartPole",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "635ad2f7b13777d661fc09e6",
+    "id": "PraveenKishore/Reinforce-CartPole-v1",
+    "author": "PraveenKishore",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "94.10 +/- 36.62",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-27T18:59:10.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b7e6ca2217e2c114b3494c8c064fa90d32c2432d",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-27T18:50:31.000Z",
+    "modelId": "PraveenKishore/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63616bc03c7147fae7e28bf0",
+    "id": "motmono/Reinforcement-CartPole-v1",
+    "author": "motmono",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforcement-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "500.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-01T18:56:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "114de647a90d406c42368fea08c39c21f5641802",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-01T18:56:00.000Z",
+    "modelId": "motmono/Reinforcement-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6369c25d85fef3ca96e891de",
+    "id": "bguan/Reinforce-CartPole-v1",
+    "author": "bguan",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "440.00 +/- 88.54",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-08T05:55:49.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0d318e1f3a2b7f4efdc11054474667a56197495f",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-08T02:43:41.000Z",
+    "modelId": "bguan/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636befec181c81c337ede00c",
+    "id": "damilare-akin/Reinforce-1",
+    "author": "damilare-akin",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "156.20 +/- 43.02",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-09T18:23:28.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3e5945ca731bc1b145be89201d178d76aa5811eb",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-09T18:22:36.000Z",
+    "modelId": "damilare-akin/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636cbd0d181c81c337f52d4b",
+    "id": "Galeros/Reinforce-cartpole0001",
+    "author": "Galeros",
+    "cardData": {
+      "tags": [
+        "CartPole-v1",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-cartpole0001",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "CartPole-v1",
+                "type": "CartPole-v1"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "101.90 +/- 9.57",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-10T09:10:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8c0b4c0b305ec0e07e68635552da40de31391c14",
+    "downloads": 0,
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-10T08:57:49.000Z",
+    "modelId": "Galeros/Reinforce-cartpole0001",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  }
+]

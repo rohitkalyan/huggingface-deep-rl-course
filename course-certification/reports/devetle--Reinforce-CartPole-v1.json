@@ -1,0 +1,106 @@
+{
+  "_id": "62c1131d60edb2dd77655d04",
+  "id": "devetle/Reinforce-CartPole-v1",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "tags": [
+    "CartPole-v1",
+    "reinforce",
+    "reinforcement-learning",
+    "custom-implementation",
+    "deep-rl-class",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "devetle/Reinforce-CartPole-v1",
+  "author": "devetle",
+  "sha": "ab2395fa29c6430361d34ddab97534e8c2e63ce9",
+  "lastModified": "2022-07-03T04:09:29.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "Reinforce-CartPole-v1",
+      "results": [
+        {
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "500.00 +/- 0.00",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ],
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "CartPole-v1",
+            "type": "CartPole-v1"
+          }
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "tags": [
+      "CartPole-v1",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class"
+    ],
+    "model-index": [
+      {
+        "name": "Reinforce-CartPole-v1",
+        "results": [
+          {
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "500.00 +/- 0.00",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ],
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "CartPole-v1",
+              "type": "CartPole-v1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "hyperparameters.json"
+    },
+    {
+      "rfilename": "model.pt"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "results.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2022-07-03T03:55:09.000Z",
+  "usedStorage": 91086
+}

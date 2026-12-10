@@ -1,0 +1,610 @@
+[
+  {
+    "_id": "6475f36cab17a37d0b1d93a1",
+    "id": "QuickSilver007/rlv2unit7_cpu1_poca-SoccerTwos",
+    "author": "QuickSilver007",
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2023-05-30T13:05:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2135298e3b7948bef6f4f3ca016cdb8bc15accc4",
+    "downloads": 21,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-05-30T13:00:28.000Z",
+    "modelId": "QuickSilver007/rlv2unit7_cpu1_poca-SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499930.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499930.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999974.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999974.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499879.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499879.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999972.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999972.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000058.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000058.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1685423706.LAPTOP-9D8VO4OH.2308.0"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "65e4f13c68234ef5d6a19d8d",
+    "id": "YusufTree/poca-SoccerTwos",
+    "author": "YusufTree",
+    "cardData": {
+      "task": "reinforcement-learning",
+      "library_name": "ml-agents",
+      "tags": [
+        "ML-Agents-SoccerTwos",
+        "reinforcement-learning"
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2024-03-03T21:57:07.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "71a041ede0ecdc1a0c15ae2b935407f70b4c8258",
+    "downloads": 2,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-SoccerTwos",
+      "reinforcement-learning",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2024-03-03T21:53:00.000Z",
+    "modelId": "YusufTree/poca-SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      }
+    ]
+  },
+  {
+    "_id": "6a0f4e5ae4650e0326e1d4a4",
+    "id": "RyanAA/poca-SoccerTwos",
+    "author": "RyanAA",
+    "cardData": {
+      "tags": [
+        "ML-Agents-SoccerTwos",
+        "Reinforcement Learning",
+        "ml-agents",
+        "ONNX",
+        "reinforcement-learning",
+        "unity",
+        "unity-ml-agents",
+        "poca",
+        "self-play",
+        "soccer",
+        "deep-reinforcement-learning"
+      ],
+      "library_name": "ml-agents",
+      "pipeline_tag": "reinforcement-learning",
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2026-05-22T03:49:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8c758d20418d38dfdfedf89f7cf210540ca1406c",
+    "downloads": 28,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "ML-Agents-SoccerTwos",
+      "Reinforcement Learning",
+      "ONNX",
+      "reinforcement-learning",
+      "unity",
+      "unity-ml-agents",
+      "poca",
+      "self-play",
+      "soccer",
+      "deep-reinforcement-learning",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-05-21T18:26:34.000Z",
+    "modelId": "RyanAA/poca-SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos-7999962.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-7999962.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-8499986.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-8499986.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-8999980.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-8999980.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-9499994.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-9499994.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-9538586.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-9538586.pt"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "checkpoint.pt"
+      },
+      {
+        "rfilename": "events.out.tfevents.1779336998.6f78ef9ea6e0.27255.0"
+      }
+    ]
+  },
+  {
+    "_id": "6aa20cbc0bb1d8ccc8a4168b",
+    "id": "bestdive/poca-SoccerTwos",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ],
+      "model-index": [
+        {
+          "name": "poca-SoccerTwos",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-SoccerTwos",
+                "type": "ML-Agents-SoccerTwos"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-0.04633200287818909 +/- 0.9566068004261077",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:51:49.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6b25f7eed583779631be0e81f2bef45da0781b7a",
+    "downloads": 4,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-10T01:49:48.000Z",
+    "modelId": "bestdive/poca-SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "evaluate_soccer.py"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "training-config.yaml"
+      },
+      {
+        "rfilename": "training.log"
+      }
+    ]
+  },
+  {
+    "_id": "6aebe7e99d5b93544cb59904",
+    "id": "poplolioi11/deep-rl-unit7-soccer-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "ML-Agents-SoccerTwos",
+        "SoccerTwos",
+        "reinforcement-learning",
+        "deep-reinforcement-learning",
+        "poca",
+        "self-play"
+      ],
+      "model-index": [
+        {
+          "name": "MA-POCA SoccerTwos - Chen-Yu Chu",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "type": "ML-Agents-SoccerTwos",
+                "name": "ML-Agents-SoccerTwos"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "-0.0903049998 +/- 0.7199755927",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T02:20:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "417a0a731ecae7ca3ed74c0bad7d4018d80ada5e",
+    "downloads": 10,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-SoccerTwos",
+      "SoccerTwos",
+      "reinforcement-learning",
+      "deep-reinforcement-learning",
+      "poca",
+      "self-play",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-05T02:20:25.000Z",
+    "modelId": "poplolioi11/deep-rl-unit7-soccer-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "checksums.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "episodes.csv"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "provenance.json"
+      }
+    ]
+  },
+  {
+    "_id": "68e116ee67144f28026e9e75",
+    "id": "emiliogodigital/unit7-mlagents-soccertwos",
+    "author": "emiliogodigital",
+    "cardData": {
+      "tags": [
+        "ml-agents",
+        "mlagents",
+        "unity",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ],
+      "library_name": "mlagents",
+      "license": "apache-2.0",
+      "pipeline_tag": "reinforcement-learning"
+    },
+    "gated": false,
+    "lastModified": "2025-10-04T13:04:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e2c59e23e35e00a30d9be7606b02a45bf86aad27",
+    "downloads": 0,
+    "tags": [
+      "mlagents",
+      "tensorboard",
+      "onnx",
+      "ml-agents",
+      "unity",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "mlagents",
+    "createdAt": "2025-10-04T12:45:34.000Z",
+    "modelId": "emiliogodigital/unit7-mlagents-soccertwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-3499942.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-3499942.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-3999957.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-3999957.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-4499940.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-4499940.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-4999976.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-4999976.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-5273624.onnx"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/SoccerTwos-5273624.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "soccertwos/SoccerTwos/events.out.tfevents.1759259092.DESKTOP-I7RJMGC.17236.0"
+      },
+      {
+        "rfilename": "soccertwos/configuration.yaml"
+      },
+      {
+        "rfilename": "soccertwos/run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "soccertwos/run_logs/timers.json"
+      },
+      {
+        "rfilename": "soccertwos/run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ae73d2f4495a5843b4ac3c6",
+    "id": "Vladprime/poca-SoccerTwos",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "ml-agents",
+        "ML-Agents-SoccerTwos",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "SoccerTwos",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-SoccerTwos",
+                "type": "ML-Agents-SoccerTwos"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "-0.1039 +/- 0.5858",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:23:20.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f3e645bc18798cd19fd266b098f2e1147c651e29",
+    "downloads": 7,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-01T13:22:55.000Z",
+    "modelId": "Vladprime/poca-SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "SoccerTwos-checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "config.yaml"
+      },
+      {
+        "rfilename": "events.out.tfevents.1793539140.e5108cd25e8e.12661.0"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train-unity.py"
+      }
+    ]
+  }
+]

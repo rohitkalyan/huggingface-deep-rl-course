@@ -1,0 +1,124 @@
+{
+  "_id": "6aebe26e2f84a4407d175028",
+  "id": "poplolioi11/deep-rl-unit5-pyramids-20261105",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "ml-agents",
+  "tags": [
+    "ml-agents",
+    "onnx",
+    "ML-Agents-Pyramids",
+    "Pyramids",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "ppo",
+    "rnd",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 16,
+  "likes": 0,
+  "modelId": "poplolioi11/deep-rl-unit5-pyramids-20261105",
+  "author": "poplolioi11",
+  "sha": "4edb096f5eab66ea6049dd7cde06aed17dfa264b",
+  "lastModified": "2026-11-05T01:57:15.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "PPO RND Pyramids - Chen-Yu Chu",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "Reinforcement Learning"
+          },
+          "dataset": {
+            "type": "ML-Agents-Pyramids",
+            "name": "ML-Agents-Pyramids"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "name": "mean_reward",
+              "value": "1.7518500171 +/- 0.0869417648",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "library_name": "ml-agents",
+    "tags": [
+      "ml-agents",
+      "ML-Agents-Pyramids",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "rnd"
+    ],
+    "model-index": [
+      {
+        "name": "PPO RND Pyramids - Chen-Yu Chu",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "Reinforcement Learning"
+            },
+            "dataset": {
+              "type": "ML-Agents-Pyramids",
+              "name": "ML-Agents-Pyramids"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "name": "mean_reward",
+                "value": "1.7518500171 +/- 0.0869417648",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "Pyramids.onnx"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "checksums.json"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "episodes.csv"
+    },
+    {
+      "rfilename": "evaluation.json"
+    },
+    {
+      "rfilename": "provenance.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-05T01:57:02.000Z",
+  "usedStorage": 1420238
+}

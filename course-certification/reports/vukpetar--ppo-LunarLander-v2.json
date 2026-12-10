@@ -1,0 +1,124 @@
+{
+  "_id": "62781b947e0358911d9127d7",
+  "id": "vukpetar/ppo-LunarLander-v2",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "stable-baselines3",
+  "tags": [
+    "stable-baselines3",
+    "LunarLander-v2",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 4,
+  "likes": 0,
+  "modelId": "vukpetar/ppo-LunarLander-v2",
+  "author": "vukpetar",
+  "sha": "21d7c264a0ae97df8889f28651c09144df816b3f",
+  "lastModified": "2022-05-11T17:16:06.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "PPO",
+      "results": [
+        {
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "311.40 +/- 10.16",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ],
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "LunarLander-v2",
+            "type": "LunarLander-v2"
+          }
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "library_name": "stable-baselines3",
+    "tags": [
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "stable-baselines3"
+    ],
+    "model-index": [
+      {
+        "name": "PPO",
+        "results": [
+          {
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "311.40 +/- 10.16",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ],
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "LunarLander-v2",
+              "type": "LunarLander-v2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2.zip"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/data"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/policy.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/system_info.txt"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "results.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2022-05-08T19:35:48.000Z",
+  "usedStorage": 6039943
+}

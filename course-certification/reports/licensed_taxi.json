@@ -1,0 +1,368 @@
+[
+  {
+    "_id": "679cba1dae1d498e3ac6fb72",
+    "id": "Barearojojuan/q-taxi-v3",
+    "author": "Barearojojuan",
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "Taxi-v3",
+        "q-learning",
+        "reinforcement-learning",
+        "custom-implementation"
+      ],
+      "model-index": [
+        {
+          "name": "q-Taxi-v3",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "7.56 +/- 2.71",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Taxi-v3",
+                "type": "Taxi-v3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-01-31T12:06:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "26abe0cf32e0bff495657c31ebed3622311ec38f",
+    "downloads": 0,
+    "tags": [
+      "Taxi-v3",
+      "q-learning",
+      "reinforcement-learning",
+      "custom-implementation",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2025-01-31T11:55:09.000Z",
+    "modelId": "Barearojojuan/q-taxi-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "model_metadata.json"
+      },
+      {
+        "rfilename": "qtable.pkl"
+      }
+    ]
+  },
+  {
+    "_id": "690be40e0326245fed35443b",
+    "id": "jAbreu24/q-Taxi-v3-optimized",
+    "author": "jAbreu24",
+    "cardData": {
+      "library_name": "gymnasium",
+      "tags": [
+        "q-learning",
+        "reinforcement-learning",
+        "Taxi-v3"
+      ],
+      "model_type": "q-table",
+      "language": [
+        "en"
+      ],
+      "datasets": [
+        "gymnasium/Taxi-v3"
+      ],
+      "license": "mit"
+    },
+    "gated": false,
+    "lastModified": "2025-11-05T23:58:53.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1b9c6ff7b80b531e8e46ea2775161cd7eff0f1e8",
+    "downloads": 0,
+    "tags": [
+      "gymnasium",
+      "q-learning",
+      "reinforcement-learning",
+      "Taxi-v3",
+      "en",
+      "dataset:gymnasium/Taxi-v3",
+      "license:mit",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "gymnasium",
+    "createdAt": "2025-11-05T23:55:58.000Z",
+    "modelId": "jAbreu24/q-Taxi-v3-optimized",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "qtable.json"
+      },
+      {
+        "rfilename": "replay.mp4"
+      }
+    ]
+  },
+  {
+    "_id": "6aa1fee0021a4e4b734a9d4d",
+    "id": "bestdive/q-learning-Taxi-v3",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "q-learning",
+        "Taxi-v3"
+      ],
+      "model-index": [
+        {
+          "name": "q-learning-Taxi-v3",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Taxi-v3",
+                "type": "Taxi-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "7.965 +/- 2.565107210235081",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T00:51:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ea0b64dfdca481f53037e38c441cf90507386068",
+    "downloads": 0,
+    "tags": [
+      "reinforcement-learning",
+      "q-learning",
+      "Taxi-v3",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-09-10T00:50:40.000Z",
+    "modelId": "bestdive/q-learning-Taxi-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "qtable.npy"
+      },
+      {
+        "rfilename": "train_taxi.py"
+      }
+    ]
+  },
+  {
+    "_id": "6aebc32c2f84a4407d135a46",
+    "id": "poplolioi11/deep-rl-unit2-taxi-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "library_name": "q-learning",
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "Taxi-v3",
+        "q-learning"
+      ],
+      "model-index": [
+        {
+          "name": "unit2-taxi",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Taxi-v3",
+                "type": "Taxi-v3"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "7.86100000 +/- 2.49312635",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-04T23:43:43.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "78461c3ecc9bef8b55bf70a3cf15d71f6ac56bbc",
+    "downloads": 0,
+    "tags": [
+      "q-learning",
+      "reinforcement-learning",
+      "Taxi-v3",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "q-learning",
+    "createdAt": "2026-11-04T23:43:40.000Z",
+    "modelId": "poplolioi11/deep-rl-unit2-taxi-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "eval_results.json"
+      },
+      {
+        "rfilename": "q_table.npy"
+      },
+      {
+        "rfilename": "training_config.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ae72a46c69d9f3a6706fc7f",
+    "id": "Vladprime/q-learning-Taxi-v3",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "q-learning",
+        "Taxi-v3",
+        "custom-implementation"
+      ],
+      "model-index": [
+        {
+          "name": "q-learning-Taxi-v3",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "Taxi-v3",
+                "type": "Taxi-v3",
+                "args": {}
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "7.8610 +/- 2.4931",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T12:04:38.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4111d890754392950d6d12c1e954717bff33d7e5",
+    "downloads": 5,
+    "tags": [
+      "reinforcement-learning",
+      "q-learning",
+      "Taxi-v3",
+      "custom-implementation",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-11-01T12:02:14.000Z",
+    "modelId": "Vladprime/q-learning-Taxi-v3",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "q-learning.pkl"
+      },
+      {
+        "rfilename": "qtable.npy"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "requirements.txt"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train.py"
+      }
+    ]
+  }
+]

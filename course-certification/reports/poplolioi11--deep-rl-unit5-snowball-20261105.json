@@ -1,0 +1,122 @@
+{
+  "_id": "6aebd0b75223a590f0abaec4",
+  "id": "poplolioi11/deep-rl-unit5-snowball-20261105",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "ml-agents",
+  "tags": [
+    "ml-agents",
+    "onnx",
+    "ML-Agents-SnowballTarget",
+    "SnowballTarget",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "ppo",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 12,
+  "likes": 0,
+  "modelId": "poplolioi11/deep-rl-unit5-snowball-20261105",
+  "author": "poplolioi11",
+  "sha": "6acad7971951a0ac56863c5bb07e89a2129f44db",
+  "lastModified": "2026-11-05T00:41:31.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "PPO SnowballTarget - Chen-Yu Chu",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "Reinforcement Learning"
+          },
+          "dataset": {
+            "type": "ML-Agents-SnowballTarget",
+            "name": "ML-Agents-SnowballTarget"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "name": "mean_reward",
+              "value": "25.8545454545 +/- 2.9721016856",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "library_name": "ml-agents",
+    "tags": [
+      "ml-agents",
+      "ML-Agents-SnowballTarget",
+      "SnowballTarget",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo"
+    ],
+    "model-index": [
+      {
+        "name": "PPO SnowballTarget - Chen-Yu Chu",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "Reinforcement Learning"
+            },
+            "dataset": {
+              "type": "ML-Agents-SnowballTarget",
+              "name": "ML-Agents-SnowballTarget"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "name": "mean_reward",
+                "value": "25.8545454545 +/- 2.9721016856",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "SnowballTarget.onnx"
+    },
+    {
+      "rfilename": "checksums.json"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "episodes.csv"
+    },
+    {
+      "rfilename": "evaluation.json"
+    },
+    {
+      "rfilename": "provenance.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-05T00:41:27.000Z",
+  "usedStorage": 650646
+}

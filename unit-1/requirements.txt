@@ -1,0 +1,16 @@
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+numpy==1.26.4
+torch==2.5.1
+Box2D==2.3.10
+pygame==2.6.1
+huggingface-sb3==3.0
+huggingface-hub==0.26.5
+moviepy==1.0.3
+imageio-ffmpeg==0.5.1
+tensorboard
+matplotlib
+PyYAML
+pytest
+psutil
+swig

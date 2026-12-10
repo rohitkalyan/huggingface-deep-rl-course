@@ -1,0 +1,2206 @@
+[
+  {
+    "_id": "64c6e967e4e2212a4f2ba0d3",
+    "id": "manuu01/SoccerTwos",
+    "author": "manuu01",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "SoccerTwos",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-08-09T13:28:00.000Z",
+    "likes": 1,
+    "private": false,
+    "sha": "e06ab6acd722dae546b29686276eb91e68bb0d20",
+    "downloads": 225,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "SoccerTwos",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-07-30T22:51:19.000Z",
+    "modelId": "manuu01/SoccerTwos",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-0.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-0.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1001580.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1001580.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1001682.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1001682.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10348472.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499932.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499932.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999982.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999982.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11397816.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11397816.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11499962.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11499962.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11999948.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11999948.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12499998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12499998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12500022.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12500022.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12999992.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12999992.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499965.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499965.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999943.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999943.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499348.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499348.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499626.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499626.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999958.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999958.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000116.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000116.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1500626.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1500626.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15499926.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15499926.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15999985.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15999985.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16000076.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16000076.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16499968.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16499968.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16999840.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16999840.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17000414.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17000414.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17041472.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17041472.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1751370.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1751370.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17879860.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17879860.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999130.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999130.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999160.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999160.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2001130.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2001130.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-201726.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-201726.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-201906.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-201906.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2251936.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2251936.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2499184.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2499184.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2750550.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2750550.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2999941.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2999941.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499730.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499730.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3501730.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3501730.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999970.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999970.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4250002.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4250002.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499846.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499846.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4763422.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4763422.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499284.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499284.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499856.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499856.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999824.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999824.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-500284.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-500284.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5499812.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5499812.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5750116.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5750116.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5999846.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5999846.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6499934.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6499934.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6500056.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6500056.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6999984.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6999984.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7000018.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7000018.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7499987.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7499987.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7999862.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7999862.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8000190.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8000190.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8499950.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8499950.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8500054.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8500054.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8951810.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8951810.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999993.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999993.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499966.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499966.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999580.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999580.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999682.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999682.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999992.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999992.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690756234.5de238aea122.11381.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690800382.720334159a77.6248.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690802701.720334159a77.15840.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690804446.720334159a77.23069.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690831907.28f97f24b86c.6029.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690834015.28f97f24b86c.14521.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690836062.28f97f24b86c.22794.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690836135.28f97f24b86c.23143.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690838278.28f97f24b86c.31821.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690840323.28f97f24b86c.40069.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690875390.93ce20cc1c4b.2018.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690878627.93ce20cc1c4b.15043.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690878658.93ce20cc1c4b.15246.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690881736.93ce20cc1c4b.27609.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690883856.93ce20cc1c4b.36172.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690888273.93ce20cc1c4b.53918.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690891422.93ce20cc1c4b.66636.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690979442.cd7f5c1d4207.1794.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1690983639.cd7f5c1d4207.18652.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691321393.51fdecdbc575.1819.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691323073.51fdecdbc575.8620.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691328393.51fdecdbc575.29941.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691333800.51fdecdbc575.51790.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691410109.d33d669e7b9d.1474.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691413447.d33d669e7b9d.14923.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691420993.d33d669e7b9d.45218.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691426274.d33d669e7b9d.66586.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691502301.b7bdf8ec71f6.25795.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691502652.b7bdf8ec71f6.27264.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1691587294.5d3260be6dee.5217.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "63ecc1ebdc54770ffebba41b",
+    "id": "z4x/poca-SoccerTwos-1e8",
+    "author": "z4x",
+    "cardData": {
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2023-02-15T11:23:18.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "fd49c7768907280adaf6ea7d65e2e1296b6737cc",
+    "downloads": 210,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-02-15T11:28:43.000Z",
+    "modelId": "z4x/poca-SoccerTwos-1e8",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-100000144.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-100000144.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21663992.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21663992.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21679964.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21679964.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21695987.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21695987.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21711981.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21711981.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21727832.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21727832.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21743982.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21743982.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21759992.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21759992.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21763204.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-21763204.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46879888.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46879888.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46959866.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46959866.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47039696.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47039696.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47039698.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47039698.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47119208.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47119208.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47119579.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47119579.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47199206.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47199206.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47199838.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47199838.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47279740.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47279740.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47279960.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47279960.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47359430.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47359430.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47359994.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47359994.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47439048.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47439048.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47439408.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47439408.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47519384.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47519384.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47519538.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47519538.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47599312.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47599312.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47599704.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47599704.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47679046.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47679046.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47679156.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47679156.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47759090.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47759090.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47759326.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47759326.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47839598.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47839598.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47839716.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47839716.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47919368.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47919368.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47919690.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47919690.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47999558.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47999558.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47999800.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-47999800.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-48001558.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-48001558.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-48001800.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-48001800.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-98499874.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-98499874.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-98999904.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-98999904.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-99499966.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-99499966.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-99999958.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-99999958.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1676316305.7a1b67fc1bc6.24166.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1676412615.7a1b67fc1bc6.27341.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1676412668.7a1b67fc1bc6.27483.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "68f4cf76ef3ccdb161562e43",
+    "id": "debisoft/poca-SoccerTwos-2",
+    "author": "debisoft",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "SoccerTwos",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2025-10-21T12:07:36.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "06bf8bbd03252187764603d70d7b1ed71c2c766e",
+    "downloads": 187,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "SoccerTwos",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2025-10-19T11:45:58.000Z",
+    "modelId": "debisoft/poca-SoccerTwos-2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10000006.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10000006.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10000006.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10000402.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10000402.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10016.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10016.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10016.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499979.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499979.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499979.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10668.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10668.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10668.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999894.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999894.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999894.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11000230.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11000230.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11000230.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11434294.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11499920.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-11999936.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12000140.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12499988.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-12999984.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499936.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499993.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499993.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13896.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13896.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999896.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999896.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999936.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499944.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499990.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499990.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499524.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499586.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499754.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999767.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999767.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999988.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000056.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000056.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15499976.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15999966.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16499966.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-16999786.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17499995.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-17999930.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18499998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18499998.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18499998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18999956.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18999956.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-18999956.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19499970.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19499970.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19499970.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999148.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999880.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1999960.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19999974.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19999974.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-19999974.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-20000112.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-20000112.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-20000112.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2499571.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2499738.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2499876.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2999010.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2999910.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-2999990.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499654.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499654.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499654.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499974.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499974.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499974.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499983.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499983.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499996.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499996.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3499996.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999904.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999904.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999930.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999930.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999930.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999942.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999942.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999942.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999948.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999948.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-3999948.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499966.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499966.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499966.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499970.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499970.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499970.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499986.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499986.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499986.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499990.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4499990.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499500.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499604.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999230.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999230.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999230.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499970.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999976.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999976.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999976.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999985.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999985.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999994.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999994.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-4999994.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000014.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000014.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000016.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000016.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000016.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000172.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000172.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5000172.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5001230.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5001230.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5001230.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5499964.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5999978.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6499986.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6999976.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7499961.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7999992.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8499928.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8499928.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8499977.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999842.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999842.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999966.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499972.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499972.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499986.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999354.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999698.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999842.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999844.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999844.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999979.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999979.onnx.data"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999979.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760874249.ada-B550-AORUS-ELITE.51658.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760885013.ada-B550-AORUS-ELITE.61788.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760893761.ada-B550-AORUS-ELITE.68521.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760893797.ada-B550-AORUS-ELITE.68700.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760902011.ada-B550-AORUS-ELITE.76545.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760904227.ada-B550-AORUS-ELITE.78868.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760904929.ada-B550-AORUS-ELITE.79811.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760905889.ada-B550-AORUS-ELITE.80963.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760928650.ada-B550-AORUS-ELITE.111432.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760939499.ada-B550-AORUS-ELITE.131386.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760977212.ada-B550-AORUS-ELITE.201423.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1760986795.ada-B550-AORUS-ELITE.221713.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1761020401.ada-B550-AORUS-ELITE.282300.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1761030264.ada-B550-AORUS-ELITE.301477.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1761039534.ada-B550-AORUS-ELITE.320808.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "63ec12e8a86bb0294d404e75",
+    "id": "jason1i/poca-SoccerTwos-Extra-Wish2",
+    "author": "jason1i",
+    "cardData": {
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2023-02-14T23:02:26.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "98a87b056c961d5ecd70903eb21cf70ffc723620",
+    "downloads": 186,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-02-14T23:02:00.000Z",
+    "modelId": "jason1i/poca-SoccerTwos-Extra-Wish2",
+    "siblings": [
+      {
+        "rfilename": ".DS_Store"
+      },
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499496.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10499496.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999634.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-10999634.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499895.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499895.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499959.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499959.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499988.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499988.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499997.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13499997.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999899.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999899.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999952.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999952.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999982.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-13999982.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499857.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499857.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499928.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499928.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499962.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499962.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999843.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999843.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999886.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999886.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999912.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999912.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999974.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999974.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000016.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000016.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000020.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000020.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000042.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000042.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000124.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15000124.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38499818.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38499818.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38499984.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38499984.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38999936.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38999936.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38999972.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-38999972.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39499969.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39499969.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39499990.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39499990.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39999866.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39999866.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39999984.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-39999984.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-40000052.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-40000052.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-40000166.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-40000166.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-41499998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-41499998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-41999996.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-41999996.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-42499794.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-42499794.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-42999942.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-42999942.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-43499898.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-43499898.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5499856.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5499856.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5999754.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-5999754.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6499512.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6499512.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6999684.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-6999684.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7000684.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-7000684.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999878.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-8999878.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499418.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9499418.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999958.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-9999958.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1676264833.Jasons-iMac.87426.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "66d912f454209e9101be3050",
+    "id": "brettgoehre/poca-SoccerTwosMemory",
+    "author": "brettgoehre",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "SoccerTwos",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-SoccerTwos"
+      ]
+    },
+    "gated": false,
+    "lastModified": "2024-09-27T11:31:36.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "251cbf44b3a5d16bbe3397a60dffb23c7b647183",
+    "downloads": 171,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "SoccerTwos",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-SoccerTwos",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2024-09-05T02:09:56.000Z",
+    "modelId": "brettgoehre/poca-SoccerTwosMemory",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SoccerTwos-15170308.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-15170308.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-189230528.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-189230528.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-499360.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-499360.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-70913316.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-70913316.pt"
+      },
+      {
+        "rfilename": "SoccerTwos-999356.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos-999356.pt"
+      },
+      {
+        "rfilename": "SoccerTwos.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-116482066.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-116482066.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-126999998.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-126999998.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-137499987.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-137499987.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499980.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14499980.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499394.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-1499394.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999996.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-14999996.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15170308.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15170308.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15535538.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-15535538.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-167999965.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-167999965.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-178499920.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-178499920.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-189129132.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-189129132.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-223397410.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-223397410.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-28499990.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-28499990.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-28999994.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-28999994.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-32499941.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-32499941.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-33499879.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-33499879.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46999952.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-46999952.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-49499986.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-49499986.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499360.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-499360.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-51999780.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-51999780.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-54189194.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-54189194.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-54557354.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-54557354.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-64894090.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-64894090.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-68999996.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-68999996.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-69499966.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-69499966.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-70913316.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-70913316.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-80999976.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-80999976.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999356.onnx"
+      },
+      {
+        "rfilename": "SoccerTwos/SoccerTwos-999356.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/checkpoint.pt"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725478844.Bretts-MacBook-Pro.local.72766.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725486116.Bretts-MacBook-Pro.local.3446.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725499029.Bretts-MBP.home.48420.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725565599.Bretts-MBP.home.72879.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725565930.Bretts-MBP.home.79581.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725566514.Bretts-MBP.home.90870.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725586368.Bretts-MBP.home.58964.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725586500.Bretts-MBP.home.61791.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725586834.Bretts-MBP.home.67951.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725586939.Bretts-MBP.home.69888.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725587481.Bretts-MBP.home.79481.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725587524.Bretts-MBP.home.80316.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725639231.Bretts-MacBook-Pro.local.54985.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725639265.Bretts-MacBook-Pro.local.55651.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725741373.Bretts-MacBook-Pro.local.57198.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725835611.Bretts-MacBook-Pro.local.69008.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725838368.Bretts-MacBook-Pro.local.16545.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725841180.Bretts-MacBook-Pro.local.63471.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725843195.Bretts-MacBook-Pro.local.98870.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725893437.Bretts-MacBook-Pro.local.89189.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725907664.Bretts-MacBook-Pro.local.17177.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725935564.Bretts-MBP.home.11827.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725978590.Bretts-MacBook-Pro.local.83048.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1725991963.Bretts-MacBook-Pro.local.9961.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726018316.Bretts-MBP.home.81084.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726062834.Bretts-MacBook-Pro.local.87413.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726080022.Bretts-MacBook-Pro.local.90333.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726173529.Bretts-MacBook-Pro.local.97078.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726243071.Bretts-MacBook-Pro.local.13986.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726694323.Bretts-MBP.home.5690.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726703874.Bretts-MBP.home.24914.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726748864.Bretts-MacBook-Pro.local.53210.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726760366.Bretts-MacBook-Pro.local.51947.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726768788.Bretts-MBP.home.45043.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726804282.Bretts-MBP.home.27094.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726852029.Bretts-MBP.home.31082.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726856751.Bretts-MBP.home.93804.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726859736.Bretts-MBP.home.96805.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726870995.Bretts-MBP.home.56206.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726884863.Bretts-MBP.home.94944.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726918210.Bretts-MBP.home.52092.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1726955165.Bretts-MBP.home.22508.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727111709.Bretts-MacBook-Pro.local.92763.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727126120.Bretts-MacBook-Pro.local.36468.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727188532.Bretts-MBP.home.93120.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727224624.Bretts-MBP.home.16631.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727225357.Bretts-MBP.home.43555.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727225429.Bretts-MBP.home.46162.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727225516.Bretts-MBP.home.49521.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727290137.Bretts-MacBook-Pro.local.51952.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727357935.Bretts-MBP.home.86795.0"
+      },
+      {
+        "rfilename": "SoccerTwos/events.out.tfevents.1727436604.Bretts-MBP.home.63405.0"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  }
+]

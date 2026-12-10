@@ -1,0 +1,133 @@
+{
+  "_id": "62989c7343898d5a4f7b8bf9",
+  "id": "sb3/ppo-LunarLander-v2",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "stable-baselines3",
+  "tags": [
+    "stable-baselines3",
+    "LunarLander-v2",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 112,
+  "likes": 0,
+  "modelId": "sb3/ppo-LunarLander-v2",
+  "author": "sb3",
+  "sha": "0961e4e83c29ec7dd52be7dd08f7c045cb23bda3",
+  "lastModified": "2022-10-11T15:10:44.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "PPO",
+      "results": [
+        {
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "233.56 +/- 53.89",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ],
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "LunarLander-v2",
+            "type": "LunarLander-v2"
+          }
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "library_name": "stable-baselines3",
+    "tags": [
+      "LunarLander-v2",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "stable-baselines3"
+    ],
+    "model-index": [
+      {
+        "name": "PPO",
+        "results": [
+          {
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "233.56 +/- 53.89",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ],
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "LunarLander-v2",
+              "type": "LunarLander-v2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "args.yml"
+    },
+    {
+      "rfilename": "config.yml"
+    },
+    {
+      "rfilename": "env_kwargs.yml"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2.zip"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/_stable_baselines3_version"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/data"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/policy.optimizer.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/policy.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/pytorch_variables.pth"
+    },
+    {
+      "rfilename": "ppo-LunarLander-v2/system_info.txt"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "results.json"
+    },
+    {
+      "rfilename": "train_eval_metrics.zip"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2022-06-02T11:18:11.000Z",
+  "usedStorage": 1731667
+}

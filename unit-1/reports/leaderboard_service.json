@@ -1,0 +1,81 @@
+{
+  "_id": "6273e852f6d63a28483f9773",
+  "id": "huggingface-projects/Deep-Reinforcement-Learning-Leaderboard",
+  "sdk": "gradio",
+  "likes": 408,
+  "tags": [
+    "gradio",
+    "region:us"
+  ],
+  "private": false,
+  "author": "huggingface-projects",
+  "sha": "664b434721dab55b8760f5a8d42017bd3c6fba9d",
+  "lastModified": "2026-08-18T17:08:50.000Z",
+  "cardData": {
+    "title": "Deep Reinforcement Learning Leaderboard",
+    "emoji": "\ud83d\ude80",
+    "colorFrom": "green",
+    "colorTo": "indigo",
+    "sdk": "gradio",
+    "sdk_version": "5.12.0",
+    "app_file": "app.py",
+    "pinned": false,
+    "startup_duration_timeout": "2h"
+  },
+  "subdomain": "huggingface-projects-deep-reinforcement-learning-f300b37",
+  "gated": false,
+  "disabled": false,
+  "host": "https://huggingface-projects-deep-reinforcement-learning-f300b37.hf.space",
+  "models": [
+    "sb3/ppo-CartPole-v1"
+  ],
+  "datasets": [
+    "huggingface-projects/drlc-leaderboard-data"
+  ],
+  "region": "us",
+  "visibility": "public",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": ".gitignore"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "app.py"
+    },
+    {
+      "rfilename": "requirements.txt"
+    },
+    {
+      "rfilename": "utils.py"
+    }
+  ],
+  "createdAt": "2022-05-05T15:08:02.000Z",
+  "usedStorage": 0,
+  "runtime": {
+    "stage": "RUNNING",
+    "hardware": {
+      "current": "cpu-upgrade",
+      "requested": "cpu-upgrade"
+    },
+    "gcTimeout": 86400,
+    "replicas": {
+      "current": 1,
+      "requested": 1
+    },
+    "devMode": false,
+    "domains": [
+      {
+        "domain": "huggingface-projects-deep-reinforcement-learning-f300b37.hf.space",
+        "stage": "READY"
+      }
+    ],
+    "sha": "664b434721dab55b8760f5a8d42017bd3c6fba9d",
+    "pySpacesVersion": "0.51.1"
+  },
+  "agentInstructions": "https://huggingface.co/spaces/huggingface-projects/Deep-Reinforcement-Learning-Leaderboard/agents.md"
+}

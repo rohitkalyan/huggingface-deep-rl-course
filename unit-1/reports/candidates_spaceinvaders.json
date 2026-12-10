@@ -1,0 +1,135 @@
+{
+  "_id": "6298ffd843e990340bed9252",
+  "id": "sb3/dqn-SpaceInvadersNoFrameskip-v4",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "stable-baselines3",
+  "tags": [
+    "stable-baselines3",
+    "SpaceInvadersNoFrameskip-v4",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 182,
+  "likes": 4,
+  "modelId": "sb3/dqn-SpaceInvadersNoFrameskip-v4",
+  "author": "sb3",
+  "sha": "422bd55fb883b1db2df5fa7c67b06eef0f0faf4b",
+  "lastModified": "2022-10-11T15:17:43.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "DQN",
+      "results": [
+        {
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "680.00 +/- 231.26",
+              "name": "mean_reward",
+              "verified": false
+            }
+          ],
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "SpaceInvadersNoFrameskip-v4",
+            "type": "SpaceInvadersNoFrameskip-v4"
+          }
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "library_name": "stable-baselines3",
+    "tags": [
+      "SpaceInvadersNoFrameskip-v4",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "stable-baselines3"
+    ],
+    "model-index": [
+      {
+        "name": "DQN",
+        "results": [
+          {
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "680.00 +/- 231.26",
+                "name": "mean_reward",
+                "verified": false
+              }
+            ],
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "SpaceInvadersNoFrameskip-v4",
+              "type": "SpaceInvadersNoFrameskip-v4"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "args.yml"
+    },
+    {
+      "rfilename": "config.yml"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4.zip"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/_stable_baselines3_version"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/data"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/policy.optimizer.pth"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/policy.pth"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/pytorch_variables.pth"
+    },
+    {
+      "rfilename": "dqn-SpaceInvadersNoFrameskip-v4/system_info.txt"
+    },
+    {
+      "rfilename": "env_kwargs.yml"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "results.json"
+    },
+    {
+      "rfilename": "train_eval_metrics.zip"
+    }
+  ],
+  "spaces": [
+    "ThomasSimonini/Compare-Reinforcement-Learning-Agents"
+  ],
+  "createdAt": "2022-06-02T18:22:16.000Z",
+  "usedStorage": 54856327
+}

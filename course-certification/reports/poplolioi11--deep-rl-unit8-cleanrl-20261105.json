@@ -1,0 +1,104 @@
+{
+  "_id": "6aebc33bbed4d80f1280e74e",
+  "id": "poplolioi11/deep-rl-unit8-cleanrl-20261105",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "deep-rl-course",
+  "tags": [
+    "deep-rl-course",
+    "reinforcement-learning",
+    "LunarLander-v2",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "poplolioi11/deep-rl-unit8-cleanrl-20261105",
+  "author": "poplolioi11",
+  "sha": "6fc796547df9409cdba8b9eee7aa34d4cea57392",
+  "lastModified": "2026-11-04T23:44:00.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "unit8-cleanrl",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "LunarLander-v2",
+            "type": "LunarLander-v2"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "value": "184.63032204 +/- 69.15158086",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "library_name": "deep-rl-course",
+    "license": "mit",
+    "tags": [
+      "reinforcement-learning",
+      "LunarLander-v2",
+      "deep-rl-course"
+    ],
+    "model-index": [
+      {
+        "name": "unit8-cleanrl",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "LunarLander-v2",
+              "type": "LunarLander-v2"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "value": "184.63032204 +/- 69.15158086",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "eval_results.json"
+    },
+    {
+      "rfilename": "policy.pt"
+    },
+    {
+      "rfilename": "training_config.json"
+    },
+    {
+      "rfilename": "weight_shapes.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-04T23:43:55.000Z",
+  "usedStorage": 43309
+}

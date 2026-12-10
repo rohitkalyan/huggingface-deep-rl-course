@@ -1,0 +1,172 @@
+
+Upload 4 LFS files:   0%|          | 0/4 [00:00<?, ?it/s]
+
+policy.optimizer.pth:   0%|          | 0.00/87.9k [00:00<?, ?B/s][A
+
+
+pytorch_variables.pth:   0%|          | 0.00/431 [00:00<?, ?B/s][A[A
+
+
+
+ppo-LunarLander-v1.zip:   0%|          | 0.00/147k [00:00<?, ?B/s][A[A[A
+
+
+
+
+policy.pth:   0%|          | 0.00/43.3k [00:00<?, ?B/s][A[A[A[A
+
+
+
+ppo-LunarLander-v1.zip:  11%|#1        | 16.4k/147k [00:00<00:04, 30.2kB/s][A[A[A
+
+
+
+
+policy.pth:  38%|###7      | 16.4k/43.3k [00:00<00:00, 29.5kB/s][A[A[A[A
+
+policy.optimizer.pth:  19%|#8        | 16.4k/87.9k [00:00<00:02, 29.2kB/s][A
+
+
+pytorch_variables.pth: 100%|##########| 431/431 [00:00<00:00, 771B/s][A[A
+
+
+
+ppo-LunarLander-v1.zip:  89%|########9 | 131k/147k [00:00<00:00, 262kB/s]  [A[A[A
+
+policy.optimizer.pth: 100%|##########| 87.9k/87.9k [00:00<00:00, 167kB/s] [A
+pytorch_variables.pth: 100%|##########| 431/431 [00:00<00:00, 580B/s]
+
+policy.pth: 100%|##########| 43.3k/43.3k [00:00<00:00, 56.3kB/s]
+
+policy.optimizer.pth: 100%|##########| 87.9k/87.9k [00:00<00:00, 101kB/s]
+
+ppo-LunarLander-v1.zip: 100%|##########| 147k/147k [00:00<00:00, 168kB/s]
+
+Upload 4 LFS files:  25%|##5       | 1/4 [00:01<00:04,  1.34s/it]
+Upload 4 LFS files:  75%|#######5  | 3/4 [00:01<00:00,  2.04it/s]
+Upload 4 LFS files: 100%|##########| 4/4 [00:01<00:00,  2.71it/s]
+PUBLISHED rohitkalyan619/ppo-LunarLander-v2 633aff60422d8570d3b5895c494132c9e39acd63
+
+qtable.npy:   0%|          | 0.00/24.1k [00:00<?, ?B/s]
+qtable.npy:  68%|######7   | 16.4k/24.1k [00:00<00:00, 53.3kB/s]
+qtable.npy: 100%|##########| 24.1k/24.1k [00:00<00:00, 52.0kB/s]
+PUBLISHED rohitkalyan619/q-learning-Taxi-v3 420de486edddcbf7c41e484d41a30d0376855957
+
+model.zip:   0%|          | 0.00/27.3M [00:00<?, ?B/s]
+model.zip:   3%|3         | 885k/27.3M [00:00<00:02, 8.80MB/s]
+model.zip:  14%|#4        | 3.82M/27.3M [00:00<00:01, 20.8MB/s]
+model.zip:  22%|##1       | 5.90M/27.3M [00:00<00:01, 16.7MB/s]
+model.zip:  28%|##8       | 7.65M/27.3M [00:00<00:01, 16.6MB/s]
+model.zip:  34%|###4      | 9.37M/27.3M [00:00<00:01, 16.3MB/s]
+model.zip:  40%|####      | 11.0M/27.3M [00:00<00:01, 15.6MB/s]
+model.zip:  46%|####6     | 12.6M/27.3M [00:00<00:00, 15.1MB/s]
+model.zip:  52%|#####1    | 14.1M/27.3M [00:00<00:00, 13.2MB/s]
+model.zip:  57%|#####6    | 15.5M/27.3M [00:01<00:01, 10.9MB/s]
+model.zip:  61%|######1   | 16.7M/27.3M [00:01<00:01, 8.25MB/s]
+model.zip:  71%|#######   | 19.2M/27.3M [00:01<00:00, 11.6MB/s]
+model.zip:  76%|#######6  | 20.8M/27.3M [00:01<00:00, 12.2MB/s]
+model.zip:  82%|########1 | 22.3M/27.3M [00:01<00:00, 12.2MB/s]
+model.zip:  87%|########7 | 23.8M/27.3M [00:01<00:00, 12.9MB/s]
+model.zip:  93%|#########3| 25.4M/27.3M [00:01<00:00, 12.9MB/s]
+model.zip:  98%|#########8| 26.8M/27.3M [00:02<00:00, 12.1MB/s]
+model.zip: 100%|##########| 27.3M/27.3M [00:02<00:00, 11.6MB/s]
+PUBLISHED rohitkalyan619/dqn-SpaceInvadersNoFrameskip-v4 5c2b5b67149e835e0ef61bd8963babfbe7af5fd9
+
+model.pt:   0%|          | 0.00/2.50k [00:00<?, ?B/s]
+model.pt: 100%|##########| 2.50k/2.50k [00:00<00:00, 22.4kB/s]
+PUBLISHED rohitkalyan619/reinforce-CartPole-v1 721725adcd81fe1b75ef30fa887fa11908fb4133
+
+policy_state_dict.pt:   0%|          | 0.00/39.6k [00:00<?, ?B/s]
+policy_state_dict.pt: 100%|##########| 39.6k/39.6k [00:00<00:00, 215kB/s]
+PUBLISHED rohitkalyan619/reinforce-Pixelcopter-PLE-v0 433ad4e80dd56cd2ddf8d26bb4ca52eb503b374e
+
+SnowballTarget.onnx:   0%|          | 0.00/651k [00:00<?, ?B/s]
+SnowballTarget.onnx: 100%|##########| 651k/651k [00:00<00:00, 1.62MB/s]
+PUBLISHED rohitkalyan619/ppo-SnowballTarget 7c75d2ce348084c064452e2b5178a9984de9b494
+
+Pyramids.onnx:   0%|          | 0.00/1.42M [00:00<?, ?B/s]
+Pyramids.onnx: 100%|##########| 1.42M/1.42M [00:00<00:00, 4.08MB/s]
+PUBLISHED rohitkalyan619/ppo-Pyramids 9204fe4cdc0449d7ee1e8b5c54ddda81ae14f708
+
+Upload 2 LFS files:   0%|          | 0/2 [00:00<?, ?it/s]
+
+a2c-PandaReachDense-v3.zip:   0%|          | 0.00/114k [00:00<?, ?B/s][A
+
+
+vec_normalize.pkl:   0%|          | 0.00/2.88k [00:00<?, ?B/s][A[A
+
+
+vec_normalize.pkl: 100%|##########| 2.88k/2.88k [00:00<00:00, 7.30kB/s][A[A
+
+a2c-PandaReachDense-v3.zip:  14%|#4        | 16.4k/114k [00:00<00:02, 40.1kB/s][A
+vec_normalize.pkl: 100%|##########| 2.88k/2.88k [00:00<00:00, 5.63kB/s]
+
+a2c-PandaReachDense-v3.zip: 100%|##########| 114k/114k [00:00<00:00, 192kB/s]  
+
+Upload 2 LFS files:  50%|#####     | 1/2 [00:01<00:01,  1.02s/it]
+Upload 2 LFS files: 100%|##########| 2/2 [00:01<00:00,  1.81it/s]
+PUBLISHED rohitkalyan619/a2c-PandaReachDense-v3 bbdb53869c29d04bef655ac87876c5325c0da216
+
+Upload 2 LFS files:   0%|          | 0/2 [00:00<?, ?it/s]
+
+SoccerTwos-checkpoint.pt:   0%|          | 0.00/3.01M [00:00<?, ?B/s][A
+
+
+SoccerTwos.onnx:   0%|          | 0.00/253k [00:00<?, ?B/s][A[A
+
+SoccerTwos-checkpoint.pt:   1%|          | 16.4k/3.01M [00:00<01:06, 45.3kB/s][A
+
+
+SoccerTwos.onnx:   6%|6         | 16.4k/253k [00:00<00:05, 45.7kB/s][A[A
+
+SoccerTwos-checkpoint.pt:   4%|4         | 131k/3.01M [00:00<00:08, 346kB/s]  [A
+
+
+SoccerTwos.onnx:  52%|#####1    | 131k/253k [00:00<00:00, 337kB/s]  [A[A
+
+SoccerTwos-checkpoint.pt:  30%|##9       | 901k/3.01M [00:00<00:00, 2.35MB/s][A
+SoccerTwos.onnx: 100%|##########| 253k/253k [00:00<00:00, 374kB/s]
+
+SoccerTwos-checkpoint.pt: 100%|##########| 3.01M/3.01M [00:00<00:00, 3.16MB/s]
+
+Upload 2 LFS files:  50%|#####     | 1/2 [00:01<00:01,  1.12s/it]
+Upload 2 LFS files: 100%|##########| 2/2 [00:01<00:00,  1.46it/s]
+Upload 2 LFS files: 100%|##########| 2/2 [00:01<00:00,  1.46it/s]
+PUBLISHED rohitkalyan619/poca-SoccerTwos b5ac01343f375ad6e7a6eec77bb04bf47c496d20
+
+policy.pt:   0%|          | 0.00/43.3k [00:00<?, ?B/s]
+policy.pt: 100%|##########| 43.3k/43.3k [00:00<00:00, 191kB/s]
+PUBLISHED rohitkalyan619/ppo-custom-LunarLander-v2 763e7758267c078a15b2fbd961920cb0aa0a056b
+
+checkpoint_000000978_4005888.pth:   0%|          | 0.00/34.9M [00:00<?, ?B/s]
+checkpoint_000000978_4005888.pth:   9%|8         | 3.10M/34.9M [00:00<00:01, 28.4MB/s]
+checkpoint_000000978_4005888.pth:  17%|#7        | 5.95M/34.9M [00:00<00:01, 14.7MB/s]
+checkpoint_000000978_4005888.pth:  22%|##2       | 7.75M/34.9M [00:00<00:02, 10.2MB/s]
+checkpoint_000000978_4005888.pth:  26%|##5       | 9.03M/34.9M [00:00<00:02, 10.3MB/s]
+checkpoint_000000978_4005888.pth:  29%|##9       | 10.2M/34.9M [00:00<00:02, 10.4MB/s]
+checkpoint_000000978_4005888.pth:  33%|###3      | 11.5M/34.9M [00:00<00:02, 10.8MB/s]
+checkpoint_000000978_4005888.pth:  36%|###6      | 12.7M/34.9M [00:01<00:02, 10.3MB/s]
+checkpoint_000000978_4005888.pth:  40%|###9      | 13.8M/34.9M [00:01<00:02, 10.1MB/s]
+checkpoint_000000978_4005888.pth:  44%|####3     | 15.2M/34.9M [00:01<00:01, 11.0MB/s]
+checkpoint_000000978_4005888.pth:  47%|####6     | 16.4M/34.9M [00:01<00:02, 6.77MB/s]
+checkpoint_000000978_4005888.pth:  53%|#####2    | 18.5M/34.9M [00:02<00:02, 6.07MB/s]
+checkpoint_000000978_4005888.pth:  55%|#####5    | 19.3M/34.9M [00:02<00:03, 5.00MB/s]
+checkpoint_000000978_4005888.pth:  58%|#####7    | 20.2M/34.9M [00:02<00:02, 5.53MB/s]
+checkpoint_000000978_4005888.pth:  60%|#####9    | 20.9M/34.9M [00:02<00:02, 4.82MB/s]
+checkpoint_000000978_4005888.pth:  62%|######1   | 21.6M/34.9M [00:02<00:02, 5.16MB/s]
+checkpoint_000000978_4005888.pth:  64%|######3   | 22.3M/34.9M [00:03<00:03, 3.33MB/s]
+checkpoint_000000978_4005888.pth:  65%|######5   | 22.7M/34.9M [00:03<00:03, 3.45MB/s]
+checkpoint_000000978_4005888.pth:  67%|######7   | 23.5M/34.9M [00:03<00:02, 4.08MB/s]
+checkpoint_000000978_4005888.pth:  69%|######9   | 24.2M/34.9M [00:03<00:02, 4.75MB/s]
+checkpoint_000000978_4005888.pth:  72%|#######1  | 25.0M/34.9M [00:03<00:01, 5.25MB/s]
+checkpoint_000000978_4005888.pth:  74%|#######3  | 25.8M/34.9M [00:03<00:01, 5.87MB/s]
+checkpoint_000000978_4005888.pth:  76%|#######6  | 26.7M/34.9M [00:03<00:01, 6.44MB/s]
+checkpoint_000000978_4005888.pth:  79%|#######8  | 27.4M/34.9M [00:03<00:01, 6.57MB/s]
+checkpoint_000000978_4005888.pth:  81%|########1 | 28.4M/34.9M [00:04<00:00, 7.13MB/s]
+checkpoint_000000978_4005888.pth:  84%|########3 | 29.3M/34.9M [00:04<00:00, 7.21MB/s]
+checkpoint_000000978_4005888.pth:  86%|########6 | 30.2M/34.9M [00:04<00:00, 7.66MB/s]
+checkpoint_000000978_4005888.pth:  89%|########9 | 31.1M/34.9M [00:04<00:00, 7.75MB/s]
+checkpoint_000000978_4005888.pth:  92%|#########1| 32.0M/34.9M [00:04<00:00, 4.67MB/s]
+checkpoint_000000978_4005888.pth: 100%|#########9| 34.8M/34.9M [00:04<00:00, 8.84MB/s]
+checkpoint_000000978_4005888.pth: 100%|##########| 34.9M/34.9M [00:05<00:00, 6.69MB/s]
+PUBLISHED rohitkalyan619/APPO-doom_health_gathering_supreme 6244ff1cfbcd39b84edb2a3884b9812410e06d97

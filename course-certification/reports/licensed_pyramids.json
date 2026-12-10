@@ -1,0 +1,719 @@
+[
+  {
+    "_id": "6aa2098395579aabd88f78a1",
+    "id": "bestdive/ppo-Pyramids",
+    "author": "bestdive",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-Pyramids",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-Pyramids",
+                "type": "ML-Agents-Pyramids"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-0.9999999310821295 +/- 0.0",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T01:36:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "162021c920fb28f8f2f215ab0fae8c6385d91bc7",
+    "downloads": 4,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-10T01:36:03.000Z",
+    "modelId": "bestdive/ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "evaluate_unity.py"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "training-config.yaml"
+      },
+      {
+        "rfilename": "training.log"
+      }
+    ]
+  },
+  {
+    "_id": "6aebe26e2f84a4407d175028",
+    "id": "poplolioi11/deep-rl-unit5-pyramids-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "ml-agents",
+      "tags": [
+        "ml-agents",
+        "ML-Agents-Pyramids",
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ppo",
+        "rnd"
+      ],
+      "model-index": [
+        {
+          "name": "PPO RND Pyramids - Chen-Yu Chu",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "type": "ML-Agents-Pyramids",
+                "name": "ML-Agents-Pyramids"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "1.7518500171 +/- 0.0869417648",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T01:57:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4edb096f5eab66ea6049dd7cde06aed17dfa264b",
+    "downloads": 16,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "ML-Agents-Pyramids",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ppo",
+      "rnd",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-05T01:57:02.000Z",
+    "modelId": "poplolioi11/deep-rl-unit5-pyramids-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "checksums.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "episodes.csv"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "provenance.json"
+      }
+    ]
+  },
+  {
+    "_id": "62b2c10d4ea3eff279c97acc",
+    "id": "unity/ML-Agents-Pyramids",
+    "author": "unity",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2022-06-22T08:24:13.000Z",
+    "likes": 2,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6c3a2491ef4dd1820507381ee228b7aaabad6e35",
+    "downloads": 24,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2022-06-22T07:13:17.000Z",
+    "modelId": "unity/ML-Agents-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "64de643ded50cecb05ecd228",
+    "id": "Francesco-A/ppo-Pyramids-v1",
+    "author": "Francesco-A",
+    "cardData": {
+      "library_name": "ml-agents",
+      "tags": [
+        "Pyramids",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "license": "apache-2.0"
+    },
+    "gated": false,
+    "lastModified": "2023-08-17T18:35:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2a24662ea0848a3bc8cd14e4f5e5788122032398",
+    "downloads": 28,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "Pyramids",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2023-08-17T18:17:33.000Z",
+    "modelId": "Francesco-A/ppo-Pyramids-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1000023.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-1000023.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499992.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-499992.pt"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999895.onnx"
+      },
+      {
+        "rfilename": "Pyramids/Pyramids-999895.pt"
+      },
+      {
+        "rfilename": "Pyramids/checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids/events.out.tfevents.1692293334.0ec4f5a84876.3115.0"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "configuration.yaml"
+      },
+      {
+        "rfilename": "run_logs/Player-0.log"
+      },
+      {
+        "rfilename": "run_logs/timers.json"
+      },
+      {
+        "rfilename": "run_logs/training_status.json"
+      }
+    ]
+  },
+  {
+    "_id": "6ab766ec42535b9c6009713b",
+    "id": "KapuluruSashank/ML-Agents-Pyramids",
+    "author": "KapuluruSashank",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2026-09-26T06:32:14.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4dd284e3b9af56242aadeace018722832b244cc4",
+    "downloads": 2,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-26T06:32:12.000Z",
+    "modelId": "KapuluruSashank/ML-Agents-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ab7673b26ca99d03a5a5fb5",
+    "id": "doublechocolatecup/ML-Agents-Pyramids",
+    "author": "doublechocolatecup",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2026-09-26T06:33:32.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3b909008399c29fa0321749dd9fb0c066d2fedb2",
+    "downloads": 3,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-26T06:33:31.000Z",
+    "modelId": "doublechocolatecup/ML-Agents-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6abcccd1ad6a940b699fce4d",
+    "id": "Kundanikapinjala/ppo-Pyramids",
+    "author": "Kundanikapinjala",
+    "cardData": {
+      "license": "apache-2.0",
+      "library_name": "ml-agents",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-Pyramids",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-Pyramids",
+                "type": "ML-Agents-Pyramids"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "1.75 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-30T08:48:31.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "063eae4d68df51696df8715dfa8dca9fde5b941c",
+    "downloads": 3,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-09-30T08:48:17.000Z",
+    "modelId": "Kundanikapinjala/ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6abf61ab9a6d34d58ece07e4",
+    "id": "sushmitha3141/ML-Agents-Pyramids",
+    "author": "sushmitha3141",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2026-10-02T07:47:56.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "af10da49f84d0e758ea4a1383cc0858c58daf2da",
+    "downloads": 4,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-10-02T07:47:55.000Z",
+    "modelId": "sushmitha3141/ML-Agents-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ac281189057bb51ee482c6b",
+    "id": "premsainelluri/ppo-Pyramids",
+    "author": "premsainelluri",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2026-10-04T16:38:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2e886b583ff8d62a6fcc80d840a18340b4947d3f",
+    "downloads": 3,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-10-04T16:38:48.000Z",
+    "modelId": "premsainelluri/ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ac358d36957bbc65c2b6b15",
+    "id": "SREE064/ppo-Pyramids",
+    "author": "SREE064",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "unity-ml-agents",
+        "ml-agents",
+        "deep-reinforcement-learning",
+        "reinforcement-learning",
+        "ML-Agents-Pyramids"
+      ],
+      "library_name": "ml-agents"
+    },
+    "gated": false,
+    "lastModified": "2026-10-05T07:59:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5a2147996b6b37b3cf32d2e0edefca9b9582b7c1",
+    "downloads": 5,
+    "tags": [
+      "ml-agents",
+      "onnx",
+      "unity-ml-agents",
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-10-05T07:59:15.000Z",
+    "modelId": "SREE064/ppo-Pyramids",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      }
+    ]
+  },
+  {
+    "_id": "6ae73cb82fad7e92d93a6caa",
+    "id": "Vladprime/ppo-PyramidsRND",
+    "author": "Vladprime",
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "reinforcement-learning",
+        "ml-agents",
+        "ML-Agents-Pyramids",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pyramids",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "Reinforcement Learning"
+              },
+              "dataset": {
+                "name": "ML-Agents-Pyramids",
+                "type": "ML-Agents-Pyramids"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "name": "mean_reward",
+                  "value": "-0.8986 +/- 0.4869",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-01T13:21:33.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "795b5aaa8d55dfcd1eb9051aedea12ebd95692f5",
+    "downloads": 4,
+    "tags": [
+      "ml-agents",
+      "tensorboard",
+      "onnx",
+      "reinforcement-learning",
+      "ML-Agents-Pyramids",
+      "deep-rl-class",
+      "license:apache-2.0",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "ml-agents",
+    "createdAt": "2026-11-01T13:20:56.000Z",
+    "modelId": "Vladprime/ppo-PyramidsRND",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "Pyramids-checkpoint.pt"
+      },
+      {
+        "rfilename": "Pyramids.onnx"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS.json"
+      },
+      {
+        "rfilename": "config.yaml"
+      },
+      {
+        "rfilename": "events.out.tfevents.1793538415.e5108cd25e8e.9652.0"
+      },
+      {
+        "rfilename": "results.json"
+      },
+      {
+        "rfilename": "train-unity.py"
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "_id": "6aa1fee0021a4e4b734a9d4d",
+  "id": "bestdive/q-learning-Taxi-v3",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "tags": [
+    "reinforcement-learning",
+    "q-learning",
+    "Taxi-v3",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "bestdive/q-learning-Taxi-v3",
+  "author": "bestdive",
+  "sha": "ea0b64dfdca481f53037e38c441cf90507386068",
+  "lastModified": "2026-09-10T00:51:54.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "q-learning-Taxi-v3",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "reinforcement-learning"
+          },
+          "dataset": {
+            "name": "Taxi-v3",
+            "type": "Taxi-v3"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "name": "mean_reward",
+              "value": "7.965 +/- 2.565107210235081",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "tags": [
+      "reinforcement-learning",
+      "q-learning",
+      "Taxi-v3"
+    ],
+    "model-index": [
+      {
+        "name": "q-learning-Taxi-v3",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "reinforcement-learning"
+            },
+            "dataset": {
+              "name": "Taxi-v3",
+              "type": "Taxi-v3"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "name": "mean_reward",
+                "value": "7.965 +/- 2.565107210235081",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "evaluation.json"
+    },
+    {
+      "rfilename": "qtable.npy"
+    },
+    {
+      "rfilename": "train_taxi.py"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-09-10T00:50:40.000Z",
+  "usedStorage": 24128
+}

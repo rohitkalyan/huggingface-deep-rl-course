@@ -1,0 +1,116 @@
+{
+  "_id": "6aebd05768dc3d2248275cce",
+  "id": "poplolioi11/deep-rl-unit4-pixelcopter-20261105",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "library_name": "reinforce",
+  "tags": [
+    "reinforce",
+    "deep-reinforcement-learning",
+    "reinforcement-learning",
+    "deep-rl-course",
+    "Pixelcopter-PLE-v0",
+    "license:mit",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "poplolioi11/deep-rl-unit4-pixelcopter-20261105",
+  "author": "poplolioi11",
+  "sha": "d0a4620ddaa520b71e31b36068cc98e2f1cf2edd",
+  "lastModified": "2026-11-05T00:39:54.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "REINFORCE Pixelcopter-PLE-v0 by Chen-Yu Chu",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "Reinforcement Learning"
+          },
+          "dataset": {
+            "name": "Pixelcopter-PLE-v0",
+            "type": "Pixelcopter-PLE-v0"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "name": "mean_reward",
+              "value": "61.89 +/- 51.86210466226761",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "library_name": "reinforce",
+    "tags": [
+      "deep-reinforcement-learning",
+      "reinforcement-learning",
+      "deep-rl-course",
+      "reinforce",
+      "Pixelcopter-PLE-v0"
+    ],
+    "model-index": [
+      {
+        "name": "REINFORCE Pixelcopter-PLE-v0 by Chen-Yu Chu",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "Reinforcement Learning"
+            },
+            "dataset": {
+              "name": "Pixelcopter-PLE-v0",
+              "type": "Pixelcopter-PLE-v0"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "name": "mean_reward",
+                "value": "61.89 +/- 51.86210466226761",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "architecture.json"
+    },
+    {
+      "rfilename": "evaluation.csv"
+    },
+    {
+      "rfilename": "policy_state_dict.pt"
+    },
+    {
+      "rfilename": "results.json"
+    },
+    {
+      "rfilename": "trained.mp4"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-05T00:39:51.000Z",
+  "usedStorage": 39565
+}

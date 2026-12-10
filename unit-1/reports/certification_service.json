@@ -1,0 +1,89 @@
+{
+  "_id": "63de7d636ddb7f3a88c43e2e",
+  "id": "huggingface-projects/Deep-RL-Course-Certification",
+  "sdk": "gradio",
+  "likes": 79,
+  "tags": [
+    "gradio",
+    "region:us"
+  ],
+  "private": false,
+  "author": "huggingface-projects",
+  "sha": "46163dc422341745d98a6c90adc6f462c93acdea",
+  "lastModified": "2025-07-11T16:15:48.000Z",
+  "cardData": {
+    "title": "Deep RL Course Certification",
+    "emoji": "\ud83c\udf93",
+    "colorFrom": "red",
+    "colorTo": "yellow",
+    "sdk": "gradio",
+    "sdk_version": "5.36.2",
+    "app_file": "app.py",
+    "pinned": false
+  },
+  "subdomain": "huggingface-projects-deep-rl-course-certification",
+  "gated": false,
+  "disabled": false,
+  "host": "https://huggingface-projects-deep-rl-course-certification.hf.space",
+  "datasets": [
+    "huggingface-projects/Deep-RL-Course-Certification"
+  ],
+  "region": "us",
+  "visibility": "public",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Quattrocento-Bold.ttf"
+    },
+    {
+      "rfilename": "Quattrocento-Regular.ttf"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "app.py"
+    },
+    {
+      "rfilename": "certificate_models/certificate-completion.png"
+    },
+    {
+      "rfilename": "certificate_models/certificate-excellence.png"
+    },
+    {
+      "rfilename": "fail.pdf"
+    },
+    {
+      "rfilename": "requirements.txt"
+    },
+    {
+      "rfilename": "utils.py"
+    }
+  ],
+  "createdAt": "2023-02-04T15:44:35.000Z",
+  "usedStorage": 0,
+  "runtime": {
+    "stage": "RUNNING",
+    "hardware": {
+      "current": "cpu-basic",
+      "requested": "cpu-basic"
+    },
+    "gcTimeout": 86400,
+    "replicas": {
+      "current": 1,
+      "requested": 1
+    },
+    "devMode": false,
+    "domains": [
+      {
+        "domain": "huggingface-projects-deep-rl-course-certification.hf.space",
+        "stage": "READY"
+      }
+    ],
+    "sha": "46163dc422341745d98a6c90adc6f462c93acdea",
+    "pySpacesVersion": "0.48.1"
+  },
+  "agentInstructions": "https://huggingface.co/spaces/huggingface-projects/Deep-RL-Course-Certification/agents.md"
+}

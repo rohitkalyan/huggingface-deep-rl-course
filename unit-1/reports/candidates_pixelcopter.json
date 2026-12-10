@@ -1,0 +1,7799 @@
+[
+  {
+    "_id": "6b147178feeecf1787e0219a",
+    "id": "Isics/Reinforce-Pixelcopter-PLE-v0",
+    "author": "Isics",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "29.00 +/- 23.56",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-06T11:12:29.000Z",
+    "likes": 1,
+    "trendingScore": 1,
+    "private": false,
+    "sha": "0b7a7dcb2a66756a21662b94910327ca58710d9b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-12-05T20:18:00.000Z",
+    "modelId": "Isics/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6b172941154abb090e376f10",
+    "id": "gizemgokten/Reinforce-Pixelcopter-PLE-v0",
+    "author": "gizemgokten",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "19.00 +/- 11.54",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-12-07T22:06:36.000Z",
+    "likes": 1,
+    "trendingScore": 1,
+    "private": false,
+    "sha": "12dc098faca8057fbddfca239472e1f7d9333db8",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2026-12-07T21:46:41.000Z",
+    "modelId": "gizemgokten/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62bce29a7eb4c95cf200600b",
+    "id": "ThomasSimonini/Reinforce-Pix",
+    "author": "ThomasSimonini",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pix",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "8.00 +/- 4.88",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-06-30T00:11:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "220088eff6b175a75c86b1ae9e09d66efe2f44b2",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-06-29T23:39:06.000Z",
+    "modelId": "ThomasSimonini/Reinforce-Pix",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62bd5b0e01dc22b4d21fbf4f",
+    "id": "ThomasSimonini/Reinforce-Pixelcopter-PLE-v0",
+    "author": "ThomasSimonini",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.00 +/- 16.24",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-06-30T08:13:08.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2b08949d1efc40be4504d49380263ddb25f6de4f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-06-30T08:13:02.000Z",
+    "modelId": "ThomasSimonini/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62bef772e80cec527082f871",
+    "id": "osanseviero/Reinforce-Pixelcopter-PLE-v0",
+    "author": "osanseviero",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.20 +/- 14.18",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-01T13:32:44.000Z",
+    "likes": 1,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3a2be20029d078362118a7a7493c42680d126d5f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-01T13:32:34.000Z",
+    "modelId": "osanseviero/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c11af63e7b8a5067d87c6f",
+    "id": "workRL/Reinforce-Pixelcopter",
+    "author": "workRL",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "14.20 +/- 12.94",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T04:28:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0dcb1af12f9a071346191eff7d65bf2f5c99c2a2",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T04:28:38.000Z",
+    "modelId": "workRL/Reinforce-Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c12967ab50897f2c6dc000",
+    "id": "devetle/Reinforce-Pixelcopter-PLE-v0",
+    "author": "devetle",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "19.60 +/- 8.51",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T05:30:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e3f10cc24cd919b388e84875761c0e3f6c500371",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T05:30:15.000Z",
+    "modelId": "devetle/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c1b5d0fc1922be7b9d411a",
+    "id": "epsil/Reinforce-pixelcopter",
+    "author": "epsil",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "14.20 +/- 10.57",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T15:29:30.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "28e5564c5a81074b9cf228cd919515b6541bd833",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T15:29:20.000Z",
+    "modelId": "epsil/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c212bfe181094cdae38f7e",
+    "id": "trtd56/Reinforce-Pixelcopter-v1",
+    "author": "trtd56",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.40 +/- 18.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-03T22:06:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5f06b62548c9ced38c4384d5450464cc8de265f0",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-03T22:05:51.000Z",
+    "modelId": "trtd56/Reinforce-Pixelcopter-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c47d24b5c138398d81d1f3",
+    "id": "coledie/reinforce-Pixelcopter-PLE-v0",
+    "author": "coledie",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.20 +/- 18.85",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-05T18:37:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3ea7e3feb025a946f6fa82d6a299995c45776147",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-05T18:04:20.000Z",
+    "modelId": "coledie/reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c48c0f12d8d14a054eb853",
+    "id": "pm390/Reinforce-pixelcopter-01",
+    "author": "pm390",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter-01",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.00 +/- 9.06",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-05T19:08:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bac5f15767b048246c192308cf924aa068b90728",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-05T19:07:59.000Z",
+    "modelId": "pm390/Reinforce-pixelcopter-01",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c6f0ed54a6f363131bdf68",
+    "id": "mmazuecos/Reinforce-Pixelcopter-PLE-v0",
+    "author": "mmazuecos",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-2.70 +/- 0.46",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-07T14:43:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f8cbbb9b5b943bcf05da548790bce33f33a32995",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-07T14:42:53.000Z",
+    "modelId": "mmazuecos/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c8421d8f7b56081b157f6d",
+    "id": "Guillaume63/Reinforce-helicopter",
+    "author": "Guillaume63",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-helicopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "15.60 +/- 16.11",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T14:41:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8afccc24733e6104dd0a288dfe387dafe10e6dd0",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-08T14:41:33.000Z",
+    "modelId": "Guillaume63/Reinforce-helicopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62c84e8c05305b3e46b5c37a",
+    "id": "Forkits/Reinforce-Pixelcopter",
+    "author": "Forkits",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "10.60 +/- 6.80",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-08T16:29:09.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2c9f044916518c035f43caf3e76120561ed2e0ef",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-08T15:34:36.000Z",
+    "modelId": "Forkits/Reinforce-Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cae5776193ba3ced79729d",
+    "id": "ramonzaca/Reinforce-Pixelcopter-PLE-v0",
+    "author": "ramonzaca",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.80 +/- 16.76",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-10T14:45:11.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "66068a04d104f46e82beaa11972cb005e8fc9f96",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-10T14:43:03.000Z",
+    "modelId": "ramonzaca/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cbd25802e7a64f339d1f10",
+    "id": "igpaub/Reinforce-Pixelcopter-PLE-v0",
+    "author": "igpaub",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.00 +/- 11.95",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-11T07:33:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "05b5b0150f921a3f345a4c0cd572bcb14e901e6f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-11T07:33:44.000Z",
+    "modelId": "igpaub/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cc6240f753f79139293ade",
+    "id": "AdiKompella/Reinforce-Pixelcopter-PLE-v0",
+    "author": "AdiKompella",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.70 +/- 11.50",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-11T17:48:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bc6b6ba5760482bc4cc40557a9f09b91d2570d57",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-11T17:47:44.000Z",
+    "modelId": "AdiKompella/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62cd1d6e1175d4c95537899e",
+    "id": "sun1638650145/Reinforce-Pixelcopter-PLE-v0",
+    "author": "sun1638650145",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.30 +/- 9.12",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-12T07:06:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "89910065d4211995802d2fa054f2764e41e4402b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-12T07:06:22.000Z",
+    "modelId": "sun1638650145/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ce01e8f27cc94a759a6163",
+    "id": "AntiSquid/Reinforce-pix-5",
+    "author": "AntiSquid",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pix-5",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "20.30 +/- 17.44",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-12T23:21:37.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5bcfa45b8f8536147226fa5a5df5e29eaa14972f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-12T23:21:12.000Z",
+    "modelId": "AntiSquid/Reinforce-pix-5",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d423ddd5943ccb4715ac8e",
+    "id": "meln1k/Reinforce-Pixelcopter-PLE-v0",
+    "author": "meln1k",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "9.60 +/- 8.33",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-17T16:16:38.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "64e42bf300b474b99dcac0fdeb06d75fa85ea1d8",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-17T14:59:41.000Z",
+    "modelId": "meln1k/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d48caf4b0933c48f432843",
+    "id": "NikitaErmolaev/Reinforce-PixelCopter",
+    "author": "NikitaErmolaev",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "9.30 +/- 8.80",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-17T22:27:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ccdc4ef76ecd039f95ad868208aebe5731f9b880",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-17T22:26:55.000Z",
+    "modelId": "NikitaErmolaev/Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d7cf2f8edc52b36339b260",
+    "id": "auriolar/Reinforce-Pixelcopter-PLE-v0",
+    "author": "auriolar",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "29.80 +/- 36.27",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-20T10:44:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "140a87b6db87b2dc04f882590b12ff2435700785",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-20T09:47:27.000Z",
+    "modelId": "auriolar/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62d829cfa041848420fda8b3",
+    "id": "dbarbedillo/Reinforce-Pixelcopter-PLE-v0",
+    "author": "dbarbedillo",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.20 +/- 8.16",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-20T16:14:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "bbed6bca6eb1d683184212f09a2f30313da81ec5",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-20T16:14:07.000Z",
+    "modelId": "dbarbedillo/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62dd688e169bd1d2ef2f47f8",
+    "id": "Chris1/reinforce-pixelcopter",
+    "author": "Chris1",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-2.60 +/- 1.56",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-24T20:27:28.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f16dc274a8b0b0184688c2204f54d72789da55c2",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-24T15:43:10.000Z",
+    "modelId": "Chris1/reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62deeecf38192ae1f08dcca0",
+    "id": "heriopaz/Reinforce-Pixelcopter-PLE-v0",
+    "author": "heriopaz",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.50 +/- 12.64",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-25T19:28:22.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b00108e289f09e7b88f6e3be9deebb3ad2f6cd6b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-25T19:28:15.000Z",
+    "modelId": "heriopaz/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62dff63854d4194c3fcd0341",
+    "id": "AlexChe/Reinforce-1",
+    "author": "AlexChe",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.40 +/- 7.09",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-26T14:12:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "784a8e73a01517f40631438c5ad810cd1424dfcf",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-26T14:12:08.000Z",
+    "modelId": "AlexChe/Reinforce-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e13a033eb0730f62164697",
+    "id": "masterdezign/Reinforce-Pixelcopter-PLE-v0",
+    "author": "masterdezign",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.30 +/- 10.25",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-27T13:13:47.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "29fe5454979878f481368a8f007d3bdd9c6911fb",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-27T13:13:39.000Z",
+    "modelId": "masterdezign/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e18f03edb0462c8d567b18",
+    "id": "mariastull/Reinforce-2",
+    "author": "mariastull",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-2",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-5.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-27T19:17:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "abc0677f0741c11d9b6dc574782373d63d60b66a",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-27T19:16:19.000Z",
+    "modelId": "mariastull/Reinforce-2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e2a113a133a252b5cff40c",
+    "id": "Dugerij/Reinforce-pixelcopter",
+    "author": "Dugerij",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.00 +/- 12.95",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-28T14:45:45.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "202da798a46cc13f07a492730b8fc9f7ed3409c6",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-28T14:45:39.000Z",
+    "modelId": "Dugerij/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e68a41f18bd3c3b532b953",
+    "id": "QuickSilver007/Reinforce-Pixelcopter-PLE-v0",
+    "author": "QuickSilver007",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "21.60 +/- 15.87",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-07-31T13:57:28.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "c6e6033341c20422c9a18deb16298095ffbdb553",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-07-31T13:57:21.000Z",
+    "modelId": "QuickSilver007/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e74c7582fed3495ea0b973",
+    "id": "reachrkr/Reinforce-Pixelcopter-PLE-v0",
+    "author": "reachrkr",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "21.10 +/- 13.89",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-14T01:48:11.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e4a6ea1e0b4b234038c033363bdd9a4b3c06b4f4",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T03:45:57.000Z",
+    "modelId": "reachrkr/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e7ee24a3f06349156cf2e5",
+    "id": "Forkits/Reinforce-Pixelcopter-PLE-v0",
+    "author": "Forkits",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.50 +/- 15.79",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-01T15:15:58.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3e3daf17d0e38681b5a8043e4f847a8d88a54953",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T15:15:48.000Z",
+    "modelId": "Forkits/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e802e731f1e66813af3243",
+    "id": "turhancan97/Reinforce-2",
+    "author": "turhancan97",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-2",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "9.40 +/- 13.66",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-01T16:45:20.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "68ade6fa1b4f7e6041194c2b377b643c1fa73d4b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-01T16:44:23.000Z",
+    "modelId": "turhancan97/Reinforce-2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62e91c644545c672deacf17e",
+    "id": "spacestar1705/Reinforce-PixelCopter-PLE-v0",
+    "author": "spacestar1705",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "10.60 +/- 9.50",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-03T09:30:13.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "43e384404a77883d8e7c64a16f12c4278aedfd04",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-02T12:45:24.000Z",
+    "modelId": "spacestar1705/Reinforce-PixelCopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ea6414a9496e43522a2183",
+    "id": "Saraswati/Reinforce-CartPole-v1",
+    "author": "Saraswati",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-CartPole-v1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "8.30 +/- 4.96",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-04T09:09:12.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "8b50377f546bcba93f4dfb6a291f949a89033813",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-03T12:03:32.000Z",
+    "modelId": "Saraswati/Reinforce-CartPole-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ef71a157871fd66bb12621",
+    "id": "btsas/Reinforce-pixelcopter",
+    "author": "btsas",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.40 +/- 11.94",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-07T08:02:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "00f4b7c82ef63dd60d3e7dc4042ac51e50173e1e",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-07T08:02:41.000Z",
+    "modelId": "btsas/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f081844abe60aa32ee9e02",
+    "id": "jjjjjjjjjj/Reinforce-PixelCopterV1",
+    "author": "jjjjjjjjjj",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopterV1",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "18.50 +/- 12.47",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-08T03:32:35.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2a80bd5fd65bda0b5de932dac08f2b13331dc228",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-08T03:22:44.000Z",
+    "modelId": "jjjjjjjjjj/Reinforce-PixelCopterV1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f39cfa261bc5fb2e06e857",
+    "id": "BekirTaha/Reinforce-Pixelcopter-PLE-v0",
+    "author": "BekirTaha",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.60 +/- 26.37",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-10T11:56:50.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "10380113045fe340ece870955fcec350e7bdbe8d",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-10T11:56:42.000Z",
+    "modelId": "BekirTaha/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f41df891d3a1d1e4fae2ec",
+    "id": "alefarasin/Reinforce-Pixelcopter-PLE-v0",
+    "author": "alefarasin",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "8.40 +/- 8.03",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-10T21:07:10.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5ff114bdb8ed6b4da66239863ff5de62ab401e23",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-10T21:07:04.000Z",
+    "modelId": "alefarasin/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f46356d3057da2dff75ca5",
+    "id": "Saraswati/ppo-PixelCopter",
+    "author": "Saraswati",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "ppo-PixelCopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "18.70 +/- 15.13",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-12T16:03:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b116c5f8412b925597a85b43068b4be0b2fa643d",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-11T02:03:02.000Z",
+    "modelId": "Saraswati/ppo-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62f791b93b991129e93fa08b",
+    "id": "yogeshkulkarni/Reinforce-Pixelcopter-PLE-v0",
+    "author": "yogeshkulkarni",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "14.80 +/- 9.60",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-13T11:57:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "846da3dcf7632d23ff0a8d13363f6fca5ac4b0c4",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-13T11:57:45.000Z",
+    "modelId": "yogeshkulkarni/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "62ffe461ce3c00cd2ca57ec1",
+    "id": "Mahmoud7/Reinforce-PixelCopter",
+    "author": "Mahmoud7",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter",
+          "results": [
+            {
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "7.70 +/- 11.04",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ],
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-19T19:28:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ffdf92ea33c10c4bfe83904da626a4e2470ce750",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-19T19:28:33.000Z",
+    "modelId": "Mahmoud7/Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6304a12f6dbbb80f163653e0",
+    "id": "kws/Reinforce-Pixelcopter",
+    "author": "kws",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "54.40 +/- 34.76",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-27T05:06:24.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ef50c2906ce41f1941174e76419fc113a70beb0d",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-23T09:43:11.000Z",
+    "modelId": "kws/Reinforce-Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63068f5dd37ce67e0e512aa7",
+    "id": "dvalbuena1/Reinforce-Pixelcopter",
+    "author": "dvalbuena1",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.70 +/- 7.89",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-24T20:51:51.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "612be179931d7e8f259064e3dbaf54218db4f27b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-24T20:51:41.000Z",
+    "modelId": "dvalbuena1/Reinforce-Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630a40dd11f10445166c96fd",
+    "id": "danieladejumo/Reinforce-Pixelcopter-PLE-v0",
+    "author": "danieladejumo",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "9.30 +/- 8.66",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-27T16:05:55.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a116cc8d5b36ce015fe7221746ae78f81227b9c3",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-27T16:05:49.000Z",
+    "modelId": "danieladejumo/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630c95554ca0a22768b69acf",
+    "id": "kingabzpro/Reinforce-Pixelcopter-PLE-v0",
+    "author": "kingabzpro",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "31.30 +/- 20.84",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-10T13:35:09.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ee9de69fbc54ede64695a441a7ddc2a4849a1cf8",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-29T10:30:45.000Z",
+    "modelId": "kingabzpro/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "630dfd7ad818ed99de89140a",
+    "id": "jcmc/reinforce-Pixelcopter",
+    "author": "jcmc",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-Pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "8.80 +/- 7.30",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-08-30T12:36:49.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "05c6888b6c378d11744129df747c44932ec1f679",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-08-30T12:07:22.000Z",
+    "modelId": "jcmc/reinforce-Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63148a6c5f47a18962765723",
+    "id": "rebolforces/Reinforces-Pixelcopter-PLE-v0",
+    "author": "rebolforces",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforces-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "24.30 +/- 22.86",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-04T11:31:34.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d8c867c17a670af2a2ef4f6c353ff6c16f488f94",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-04T11:22:20.000Z",
+    "modelId": "rebolforces/Reinforces-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6322e1ae501bb844193da932",
+    "id": "xusysh/Reinforce-PixelCopter-test-1",
+    "author": "xusysh",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter-test-1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.00 +/- 10.35",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-15T08:26:29.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "fecc27dfa2a81b5afd628e908798e107f7589091",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-15T08:26:22.000Z",
+    "modelId": "xusysh/Reinforce-PixelCopter-test-1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6322f479510aa62b8126e8f0",
+    "id": "huijian222/pixelcopter-simple-50000eps",
+    "author": "huijian222",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "pixelcopter-simple-50000eps",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "5.10 +/- 4.91",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-15T15:10:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "7234addf7fee4e0a71b970d6e28c7956db5269e6",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-15T09:46:33.000Z",
+    "modelId": "huijian222/pixelcopter-simple-50000eps",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6325ad33b8e57aab1a7146cb",
+    "id": "Eksperymenty/Pixelcopter-PLE-v0",
+    "author": "Eksperymenty",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.50 +/- 12.63",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-17T11:19:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "fe6b8ff4879c134083a26e34a08ebe750a345c0d",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-17T11:19:15.000Z",
+    "modelId": "Eksperymenty/Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632646032a0af3bd45259454",
+    "id": "anechaev/Reinforce-U5Pixelcopter",
+    "author": "anechaev",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-U5Pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.10 +/- 15.09",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-17T22:11:25.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "93b6638f7df950af4d0786074cacd383d62fc5a0",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-17T22:11:15.000Z",
+    "modelId": "anechaev/Reinforce-U5Pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "632f48b5062c0ae2e301cbbb",
+    "id": "rram12/pixelcopter",
+    "author": "rram12",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "19.80 +/- 13.74",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-24T18:13:16.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "38003673af469e5ce4df3f820356b1c05a68f08e",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-24T18:13:09.000Z",
+    "modelId": "rram12/pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "633041eac375586dc3ae5b3f",
+    "id": "rram12/Pixelcopter-PLE-v0",
+    "author": "rram12",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "7.10 +/- 5.39",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-25T11:56:34.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "fc2f1b6d9fa8c26c4ce486e18c4e2a895252b155",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-25T11:56:26.000Z",
+    "modelId": "rram12/Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "633302c3d9fa8a060161d092",
+    "id": "WasuratS/Reinforce-Pixelcopter-PLE-v0",
+    "author": "WasuratS",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "14.70 +/- 12.44",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-04-13T04:23:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3ce8d385f15ea9e8f70ab9de2e937389321f991f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-27T14:03:47.000Z",
+    "modelId": "WasuratS/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6333cdbf1503d82344556a6c",
+    "id": "michael20at/Reinforce-Pixelcopter1",
+    "author": "michael20at",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "15.90 +/- 13.19",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-09-28T04:30:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6992789e36886972c50151941eb37b8c5c35e0da",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-09-28T04:29:51.000Z",
+    "modelId": "michael20at/Reinforce-Pixelcopter1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "633924cb07f5708a1acfcf02",
+    "id": "FIT17/Reinforce-Pixelcopter-PLE-v0",
+    "author": "FIT17",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-0.20 +/- 1.83",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-02T05:42:42.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "1437577f1e43df4d744fb218f60a0657dda365fe",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-02T05:42:35.000Z",
+    "modelId": "FIT17/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63483d1850fe0799927b8747",
+    "id": "shuojiang/Reinforce-Pixelcopter-PLE-v0",
+    "author": "shuojiang",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "14.40 +/- 14.31",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-13T16:30:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "9a771bf1218819fcfc701a41cf22aa0821fac079",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-13T16:30:16.000Z",
+    "modelId": "shuojiang/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "634d2556a252e0c53f99e342",
+    "id": "hezzze/Reinforce-Pixelcopter-PLE-v0",
+    "author": "hezzze",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.60 +/- 15.66",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-10-17T09:50:24.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "86054feb9f03dcfbeef05f24f095cb9a34890c36",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-10-17T09:50:14.000Z",
+    "modelId": "hezzze/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636165b3472131c3bc54d22b",
+    "id": "motmono/Reinforce-PixelCopterPLEv0",
+    "author": "motmono",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopterPLEv0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.70 +/- 11.40",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-01T18:33:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2a856ee106d9a385b32b9d6018c68759213ad8ab",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-01T18:30:11.000Z",
+    "modelId": "motmono/Reinforce-PixelCopterPLEv0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636a0323dc2801a6958b0e14",
+    "id": "bguan/Reinforce-Pixelcopter-PLE-v0",
+    "author": "bguan",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.00 +/- 11.92",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-08T07:20:11.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "62efe55efd206beed40bcb42923c8187e37966a6",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-08T07:20:03.000Z",
+    "modelId": "bguan/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636cd148720cd391cb2b806e",
+    "id": "Galeros/Reinforce-pixelcopter0001",
+    "author": "Galeros",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter0001",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "18.90 +/- 8.83",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-31T19:58:03.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "2ffae6888afa0d170e019e53685502ae499dccee",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-10T10:24:08.000Z",
+    "modelId": "Galeros/Reinforce-pixelcopter0001",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "636ede14c8bbb1fcb38355f9",
+    "id": "Terence3927/Reinforce-Pixelcopter-PLE-v0",
+    "author": "Terence3927",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.30 +/- 11.67",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-11T23:43:28.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "503e93f1ba6635ef8faa4d9beb4154bc7bfd994e",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-11T23:43:16.000Z",
+    "modelId": "Terence3927/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63711aa3345f97d07b27c964",
+    "id": "reza-aditya/Reinforce-Pixelcopter-PLE-v0",
+    "author": "reza-aditya",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "15.00 +/- 11.07",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-15T15:59:09.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "929719068e583f6d4c6873888627c8b93f748aae",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-13T16:26:11.000Z",
+    "modelId": "reza-aditya/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63715e403d1bd47a4ec3a8f2",
+    "id": "phildav/Reinforce-pixelcopter",
+    "author": "phildav",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.10 +/- 21.04",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-13T21:14:48.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "cfef28bbf06e5427de69deb505bc6d5db699e797",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-13T21:14:40.000Z",
+    "modelId": "phildav/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63737fecd398fce0dd471f29",
+    "id": "OSalem99/Pixelcopter-PLE-v0",
+    "author": "OSalem99",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.50 +/- 7.03",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-15T12:03:00.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "f3814c0869523685eace59cbae57ab2ebe10c46e",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-15T12:02:52.000Z",
+    "modelId": "OSalem99/Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "637410282b908db63370e1c2",
+    "id": "SimingSiming/Reinforce-PixelCopter-v2",
+    "author": "SimingSiming",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter-v2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "18.50 +/- 21.02",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-02T04:21:24.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "5015666c1965a36ed46090c864aec6785912386e",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-15T22:18:16.000Z",
+    "modelId": "SimingSiming/Reinforce-PixelCopter-v2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "637a49bb0ae7090a54ea7a8e",
+    "id": "Harrier/Reinforce-Pixelcopter-0",
+    "author": "Harrier",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "15.50 +/- 11.93",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-20T15:37:40.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "808964367bac014b7cff6acb927264ea0864fbcc",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-20T15:37:31.000Z",
+    "modelId": "Harrier/Reinforce-Pixelcopter-0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "637d1160b61b6d662aee7f8d",
+    "id": "motmono/Modified-Reinforce-PixelCopter",
+    "author": "motmono",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Modified-Reinforce-PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.10 +/- 10.73",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-11-22T18:16:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "13d8e3b742def729d298cc23dce8c8b68fb26d9a",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-11-22T18:13:52.000Z",
+    "modelId": "motmono/Modified-Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "638a474d7a6e183d258d63ea",
+    "id": "michal-lukomski/Reinforce-02",
+    "author": "michal-lukomski",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-02",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.30 +/- 10.41",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-02T18:43:33.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6f6083b869b32b961fe6acfbab6fe5426b43034a",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-02T18:43:25.000Z",
+    "modelId": "michal-lukomski/Reinforce-02",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "638a9adb7a6e183d258fae4e",
+    "id": "sayby/Reinforce-pixelcopter",
+    "author": "sayby",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "21.00 +/- 12.85",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-03T00:41:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6853936c878beadfc1961e340f3668fa6bd704e7",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-03T00:39:55.000Z",
+    "modelId": "sayby/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "638b793272d5e4aa012192ca",
+    "id": "Oleg78/PixelCopter",
+    "author": "Oleg78",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "17.10 +/- 15.39",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-03T16:33:05.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "c32f2c9c33cbc884ba8e418c9156f6c788c60d67",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-03T16:28:34.000Z",
+    "modelId": "Oleg78/PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "639232756285eb815d44729d",
+    "id": "avisubedi/Reinforce-Pixelcopter-PLE-v0",
+    "author": "avisubedi",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.90 +/- 14.43",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-08T22:55:06.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e27515e233c7170cca2989f9bc1419ed96fa46bd",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-08T18:52:37.000Z",
+    "modelId": "avisubedi/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "6398926787be36898e80523d",
+    "id": "alicjak/Reinforce-Pixelcopter-PLE-v0",
+    "author": "alicjak",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "15.10 +/- 14.30",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-13T14:55:43.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "e3cde17b66facfee9fdda9c24a1bfe935cb087c3",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-13T14:55:35.000Z",
+    "modelId": "alicjak/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63a2ffa1dca41424cb89dccf",
+    "id": "feabries/Reinforce-Pixelcopter-Basic",
+    "author": "feabries",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-Basic",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "16.20 +/- 20.08",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-21T15:51:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d275b2e76f1f777c2102e688a803074e3e0762ea",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-21T12:44:17.000Z",
+    "modelId": "feabries/Reinforce-Pixelcopter-Basic",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63a5143abccd2ef5265b85e3",
+    "id": "AinTziLLo/Reinforce-elicop-01",
+    "author": "AinTziLLo",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-elicop-01",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "7.30 +/- 5.31",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-23T02:36:52.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a3822fa7065ffc9fbe933026ca258cc12560f104",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-23T02:36:42.000Z",
+    "modelId": "AinTziLLo/Reinforce-elicop-01",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63a574c1ea2c3290d2665628",
+    "id": "hanq0212/RL_course_unit4_part1",
+    "author": "hanq0212",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "RL_course_unit4_part1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "-5.00 +/- 0.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-23T09:39:18.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ecd98ea7972c4292b0388566987268beb5c271cb",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-23T09:28:33.000Z",
+    "modelId": "hanq0212/RL_course_unit4_part1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63a58629832a400580050a41",
+    "id": "hanq0212/RL_course_unit4_part2",
+    "author": "hanq0212",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "RL_course_unit4_part2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "12.00 +/- 13.19",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-23T11:58:54.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3cdb26dcaf80674e0c7681cd7b9b0f48d09d114f",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-23T10:42:49.000Z",
+    "modelId": "hanq0212/RL_course_unit4_part2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63ab3ed3d6cafe97c89a4a0f",
+    "id": "akanametov/Reinforce-Pixelcopter-PLE-v0",
+    "author": "akanametov",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "10.90 +/- 9.07",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-27T18:52:12.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "392420fab98372558d96bc33445ff2cb9c265c28",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-27T18:52:03.000Z",
+    "modelId": "akanametov/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63ac47e0004d761d3f057b6f",
+    "id": "sujit27/Reinforce-pixelcopter",
+    "author": "sujit27",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "4.30 +/- 5.51",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2022-12-28T13:43:03.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0909fbfba4d6bf33aff0ef9b9b0ce65db302c67b",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2022-12-28T13:42:56.000Z",
+    "modelId": "sujit27/Reinforce-pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b5b6689223c073fe8cc31b",
+    "id": "cyeet/reinforce-Pixelcopter-PLE-v0",
+    "author": "cyeet",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "33.50 +/- 18.01",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-04T19:08:30.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d95c624695151c413666014eee6187f25095e534",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-04T17:24:56.000Z",
+    "modelId": "cyeet/reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b5eee2c5a5432fd85e33a3",
+    "id": "RajMoodley/Reinforce-PixelCopter",
+    "author": "RajMoodley",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "26.70 +/- 34.37",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-04T21:26:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0c0854834e325127978a21a84bafaa22f4a04c00",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-04T21:25:54.000Z",
+    "modelId": "RajMoodley/Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b5fced9223c073fe920a4a",
+    "id": "Arch4ngel/Pixelcopter-PLE-v0",
+    "author": "Arch4ngel",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "34.90 +/- 25.60",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-04T01:22:41.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "d39ec9f108f5b1cf2cafec269079cdbaf056e9e6",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-04T22:25:49.000Z",
+    "modelId": "Arch4ngel/Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6072c58b5e43bddf40c11",
+    "id": "Clawoo/Reinforce-PixelCopter",
+    "author": "Clawoo",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "54.60 +/- 29.98",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T13:56:36.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "77cd14c316d9303160511202233dbaeeb6cdaf03",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-04T23:09:32.000Z",
+    "modelId": "Clawoo/Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b630acc5a5432fd862105a",
+    "id": "sgoodfriend/Reinforce-Pixelcopter-PLE-v0",
+    "author": "sgoodfriend",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "34.20 +/- 26.32",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T02:06:45.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "252c3280638336d2c1ebe75dba41db681c5154a0",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T02:06:36.000Z",
+    "modelId": "sgoodfriend/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b68f604db83aa949a07e23",
+    "id": "Antiraedus/pixelcopter",
+    "author": "Antiraedus",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "13.70 +/- 7.89",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T09:08:34.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "70324a01361daddee5271761df122802583390ff",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T08:50:40.000Z",
+    "modelId": "Antiraedus/pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6a8e7b24a3784b06ac782",
+    "id": "tolgadev/Pixelcopter-PLE-v0",
+    "author": "tolgadev",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "42.93 +/- 43.43",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T10:43:02.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "ff6415660f43227f54a5dec712ab99aed98b585d",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T10:39:35.000Z",
+    "modelId": "tolgadev/Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6af671397a7ef70909c7d",
+    "id": "Dharkelf/Reinforce-2",
+    "author": "Dharkelf",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-2",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "10.30 +/- 10.08",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T11:07:56.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6a3dbc6aacedccd5f0bb2b5679db3f35cd6800b1",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T11:07:19.000Z",
+    "modelId": "Dharkelf/Reinforce-2",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6b8911397a7ef709120b2",
+    "id": "FBM/Reinforce-Pixelcopter-PLE-v0",
+    "author": "FBM",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "68.30 +/- 43.00",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-03-29T11:08:26.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "6cfb2832182ea25e97805973935a49573a27e9a1",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T11:46:25.000Z",
+    "modelId": "FBM/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6c84e1397a7ef70920621",
+    "id": "threite/Reinforce-Pixelcopter-PLE-v0",
+    "author": "threite",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "24.20 +/- 17.47",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-09T19:08:41.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "178682aca786d8f44850d8e1a97e8151537b75ed",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T12:53:34.000Z",
+    "modelId": "threite/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6cde24db83aa949a40eed",
+    "id": "andrei-saceleanu/Reinforce-PixelCopter",
+    "author": "andrei-saceleanu",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "20.00 +/- 14.95",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T15:37:44.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "27ab2d9168c6f28c1c94e1ad208f6789d9460fb3",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T13:17:22.000Z",
+    "modelId": "andrei-saceleanu/Reinforce-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6d34e1397a7ef7092b4ef",
+    "id": "rishipatel92/Reinforce__Copter.101",
+    "author": "rishipatel92",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce__Copter.101",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "11.20 +/- 12.46",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T13:41:04.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0eb030971ea2236b4edd2190eae75bcb3050deec",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T13:40:30.000Z",
+    "modelId": "rishipatel92/Reinforce__Copter.101",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6e6d00d21367c0f61fd75",
+    "id": "Unterwexi/pixelcopter",
+    "author": "Unterwexi",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "pixelcopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "35.10 +/- 31.34",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T15:04:34.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "75c22bec2966813b68938e6cb4f3fcc6029aa131",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T15:03:44.000Z",
+    "modelId": "Unterwexi/pixelcopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6f4f2a473cd7f8e89e28d",
+    "id": "0xid/Reinforce-Pixelcopter-PLE-v0",
+    "author": "0xid",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "55.60 +/- 41.02",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T16:04:12.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "b5e014fc078e2f2c2aba07095769815c3b6130d2",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T16:04:02.000Z",
+    "modelId": "0xid/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6f53da473cd7f8e89e817",
+    "id": "Musha-the-Yusha/Reinforce-Pixel_Copter",
+    "author": "Musha-the-Yusha",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixel_Copter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "58.70 +/- 46.67",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-06T09:01:23.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "0f6a99736e2d0a1b10cb1cbfaceced40aebcfd71",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T16:05:17.000Z",
+    "modelId": "Musha-the-Yusha/Reinforce-Pixel_Copter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b6fec538471ff4c082abac",
+    "id": "Nnarruqt/Reinforce-PixelCpt",
+    "author": "Nnarruqt",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-PixelCpt",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "35.50 +/- 27.47",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T16:46:28.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3b0921922ac13badf3857f21409890b695870eaf",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T16:45:57.000Z",
+    "modelId": "Nnarruqt/Reinforce-PixelCpt",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b72340ec5c995fdecfc083",
+    "id": "ScrappyCoco666/Reinforce-Pixelcopter-v1",
+    "author": "ScrappyCoco666",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-v1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "35.30 +/- 18.54",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T19:21:41.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "a9c3d4d9e52cb1a3e2f9540b4416918a27704d88",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T19:21:36.000Z",
+    "modelId": "ScrappyCoco666/Reinforce-Pixelcopter-v1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b724e20c4c99dba58cd37d",
+    "id": "Addwater/rl-course-unit4-PixelCopter",
+    "author": "Addwater",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "rl-course-unit4-PixelCopter",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "33.50 +/- 36.34",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-06T03:09:47.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "3ce7e9e09b09cbea74155da7fcf4969d5824b208",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T19:28:34.000Z",
+    "modelId": "Addwater/rl-course-unit4-PixelCopter",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b73a0e7d28b0beae748ae0",
+    "id": "mtlulka/Reinforce-Pixelcopter-PLE-v0",
+    "author": "mtlulka",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "36.40 +/- 32.48",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T20:59:01.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "424addc38457ab1b50fbff949e727d0ed9b8edf2",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T20:58:54.000Z",
+    "modelId": "mtlulka/Reinforce-Pixelcopter-PLE-v0",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  },
+  {
+    "_id": "63b744860c4c99dba58eb01e",
+    "id": "mtlulka/Reinforce-Pixelcopter-PLE-v0_m1",
+    "author": "mtlulka",
+    "cardData": {
+      "tags": [
+        "Pixelcopter-PLE-v0",
+        "reinforce",
+        "reinforcement-learning",
+        "custom-implementation",
+        "deep-rl-class"
+      ],
+      "model-index": [
+        {
+          "name": "Reinforce-Pixelcopter-PLE-v0_m1",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "Pixelcopter-PLE-v0",
+                "type": "Pixelcopter-PLE-v0"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "10.80 +/- 14.68",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2023-01-05T21:43:39.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "4d7d51e777f0b670fbfec5b7a54acf95708d4655",
+    "downloads": 0,
+    "tags": [
+      "Pixelcopter-PLE-v0",
+      "reinforce",
+      "reinforcement-learning",
+      "custom-implementation",
+      "deep-rl-class",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "createdAt": "2023-01-05T21:43:34.000Z",
+    "modelId": "mtlulka/Reinforce-Pixelcopter-PLE-v0_m1",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "hyperparameters.json"
+      },
+      {
+        "rfilename": "model.pt"
+      },
+      {
+        "rfilename": "replay.mp4"
+      },
+      {
+        "rfilename": "results.json"
+      }
+    ]
+  }
+]

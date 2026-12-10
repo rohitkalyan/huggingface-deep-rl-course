@@ -1,0 +1,117 @@
+{
+  "_id": "6ae738af1cef0d52d1675d84",
+  "id": "Vladprime/reinforce-CartPole-v1",
+  "private": false,
+  "pipeline_tag": "reinforcement-learning",
+  "tags": [
+    "reinforce",
+    "reinforcement-learning",
+    "CartPole-v1",
+    "custom-implementation",
+    "deep-rl-class",
+    "license:apache-2.0",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "Vladprime/reinforce-CartPole-v1",
+  "author": "Vladprime",
+  "sha": "afa9ede6a73dd965ee2340b31261771bb7857d7b",
+  "lastModified": "2026-11-01T13:05:17.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "reinforce-CartPole-v1",
+      "results": [
+        {
+          "task": {
+            "type": "reinforcement-learning",
+            "name": "Reinforcement Learning"
+          },
+          "dataset": {
+            "name": "CartPole-v1",
+            "type": "CartPole-v1"
+          },
+          "metrics": [
+            {
+              "type": "mean_reward",
+              "name": "mean_reward",
+              "value": "497.7700 +/- 12.5127",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "tags": [
+      "reinforce",
+      "reinforcement-learning",
+      "CartPole-v1",
+      "custom-implementation",
+      "deep-rl-class"
+    ],
+    "model-index": [
+      {
+        "name": "reinforce-CartPole-v1",
+        "results": [
+          {
+            "task": {
+              "type": "reinforcement-learning",
+              "name": "Reinforcement Learning"
+            },
+            "dataset": {
+              "name": "CartPole-v1",
+              "type": "CartPole-v1"
+            },
+            "metrics": [
+              {
+                "type": "mean_reward",
+                "name": "mean_reward",
+                "value": "497.7700 +/- 12.5127",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "SHA256SUMS.json"
+    },
+    {
+      "rfilename": "model.pt"
+    },
+    {
+      "rfilename": "replay.mp4"
+    },
+    {
+      "rfilename": "requirements.txt"
+    },
+    {
+      "rfilename": "results.json"
+    },
+    {
+      "rfilename": "train.py"
+    },
+    {
+      "rfilename": "validation-history.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-11-01T13:03:43.000Z",
+  "usedStorage": 2496
+}

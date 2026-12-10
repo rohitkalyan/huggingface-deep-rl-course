@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "6aa214a204d159ca4023909b",
+    "id": "bestdive/dqn-SpaceInvadersNoFrameskip-v4",
+    "author": "bestdive",
+    "cardData": {
+      "library_name": "stable-baselines3",
+      "license": "mit",
+      "tags": [
+        "reinforcement-learning",
+        "stable-baselines3",
+        "SpaceInvadersNoFrameskip-v4",
+        "deep-rl-course"
+      ],
+      "model-index": [
+        {
+          "name": "dqn-SpaceInvadersNoFrameskip-v4",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "type": "SpaceInvadersNoFrameskip-v4",
+                "name": "SpaceInvadersNoFrameskip-v4"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "392.20 +/- 100.08",
+                  "name": "mean_reward",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-09-10T02:25:15.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "26ff30d5f946ef980bd5f5cd0caf20d4bba68f8f",
+    "downloads": 4,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "SpaceInvadersNoFrameskip-v4",
+      "deep-rl-course",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-09-10T02:23:30.000Z",
+    "modelId": "bestdive/dqn-SpaceInvadersNoFrameskip-v4",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "atari-gpu-training.log"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "model.zip"
+      },
+      {
+        "rfilename": "train_atari_gpu.py"
+      },
+      {
+        "rfilename": "train_atari_initial.py"
+      }
+    ]
+  },
+  {
+    "_id": "6aebd056812ed14d9f562718",
+    "id": "poplolioi11/deep-rl-unit3-atari-20261105",
+    "author": "poplolioi11",
+    "cardData": {
+      "license": "mit",
+      "library_name": "stable-baselines3",
+      "tags": [
+        "reinforcement-learning",
+        "SpaceInvadersNoFrameskip-v4",
+        "stable-baselines3",
+        "dqn"
+      ],
+      "model-index": [
+        {
+          "name": "DQN SpaceInvadersNoFrameskip-v4",
+          "results": [
+            {
+              "task": {
+                "type": "reinforcement-learning",
+                "name": "reinforcement-learning"
+              },
+              "dataset": {
+                "name": "SpaceInvadersNoFrameskip-v4",
+                "type": "SpaceInvadersNoFrameskip-v4"
+              },
+              "metrics": [
+                {
+                  "type": "mean_reward",
+                  "value": "265.60000000 +/- 47.46198479",
+                  "verified": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gated": false,
+    "lastModified": "2026-11-05T00:39:57.000Z",
+    "likes": 0,
+    "trendingScore": 0,
+    "private": false,
+    "sha": "302d7225cd5a75fcdb562845bc2c6c3ea72d9e88",
+    "downloads": 14,
+    "tags": [
+      "stable-baselines3",
+      "reinforcement-learning",
+      "SpaceInvadersNoFrameskip-v4",
+      "dqn",
+      "license:mit",
+      "model-index",
+      "region:us"
+    ],
+    "pipeline_tag": "reinforcement-learning",
+    "library_name": "stable-baselines3",
+    "createdAt": "2026-11-05T00:39:50.000Z",
+    "modelId": "poplolioi11/deep-rl-unit3-atari-20261105",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "evaluation-episodes.csv"
+      },
+      {
+        "rfilename": "evaluation.json"
+      },
+      {
+        "rfilename": "model.zip"
+      },
+      {
+        "rfilename": "replay-last-frame.png"
+      },
+      {
+        "rfilename": "replay.mp4"
+      }
+    ]
+  }
+]
